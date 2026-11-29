@@ -1,0 +1,63 @@
+{
+ "data": "2026-11-30",
+ "versao": 1,
+ "regras": "v2",
+ "volume": "v3",
+ "contexto": "29/11: story blue Vendas, carrossel cloud Estoque, reel night Financeiro. Último post previsto (29/11 18:30) night → 30/11 abre em blue. Carrossel e reel fora de Estoque e Financeiro. 30/11 é segunda-feira (dia de pedir os 2 vídeos de gente real). Sem vídeo de gente real (marca/telas não existe). 28/11 teve teste, 29/11 não → 30/11 tem teste: 2º story em vídeo. Fontes da CLT abertas no Planalto nesta execução; o tema do pedido de demissão, adiado em 29/11 por falta de fonte, entra hoje.",
+ "teste": {
+  "peca": "p1",
+  "descricao": "Story em vídeo (10,9 s, 3 cenas, palavras entrando e som desde o quadro 0) em vez de PNG, mesmo CTA de resposta. 2º de 5 posts. Base PNG com 24h+: 20, 15, 16, 15, 16 (média 16,4); 1º vídeo (28/11) 19 preliminar."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "formato": "story",
+   "fundo": "blue",
+   "modulo": "Contratos",
+   "horario_ig": "08:40",
+   "horario_fb": "08:45",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Contratos: contratos de serviço com renovação automática (internet, sistema, alarme, manutenção) — achar o vencimento e o prazo de aviso e marcar o último dia para avisar antes de janeiro (mini-dica de 1 passo, sem número externo)",
+    "cliente_ideal": "Dono de PME com vários contratos de serviço assinados há anos, que só percebe a renovação quando o boleto do ano novo chega",
+    "objetivo": "lead (resposta RENOVA)",
+    "cta": "Responda este story com RENOVA e eu te mando o checklist dos contratos que renovam sozinhos",
+    "teste_do_envio": "Mandaria para quem cuida do administrativo, para levantar os contratos ainda esta semana"
+   }
+  },
+  {
+   "id": "p2",
+   "formato": "carrossel",
+   "fundo": "cloud",
+   "modulo": "Pessoas",
+   "linkedin": true,
+   "horario_ig": "12:15",
+   "horario_fb": "12:30",
+   "horario_li": "12:45",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Pessoas: funcionário pediu demissão — aviso de 30 dias (CLT, art. 487, II), desconto se não cumprir (art. 487, §2º), acerto em até 10 dias do fim do contrato (art. 477, §6º) e multa de um salário pelo atraso (art. 477, §8º)",
+    "cliente_ideal": "Dono de comércio ou serviço com 3 a 20 funcionários, sem RH, que recebe pedidos de demissão no fim de ano e não sabe que prazo começou a correr",
+    "objetivo": "salvamento",
+    "cta": "Comente AVISO que eu te mando o checklist do pedido de demissão",
+    "teste_do_envio": "Mandaria para o sócio ou para o contador, para combinar quem marca os prazos quando alguém pede para sair"
+   }
+  },
+  {
+   "id": "p3",
+   "formato": "reel",
+   "fundo": "night",
+   "modulo": "Vendas",
+   "horario_ig": "18:30",
+   "horario_fb": "18:45",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: meta de dezembro por dia — meta do mês ÷ dias de loja aberta; no dia 10, comparar acumulado × esperado e recalcular a meta dos dias que faltam (valores de exemplo)",
+    "cliente_ideal": "Dono de loja que tem uma meta de dezembro na cabeça mas só descobre no dia 20 que está atrasado",
+    "objetivo": "lead (comentário META)",
+    "cta": "Comente META que eu te mando a planilha da meta por dia de dezembro",
+    "teste_do_envio": "Mandaria para o gerente ou o vendedor-chave, para acompanharem juntos a meta do dia"
+   }
+  }
+ ]
+}

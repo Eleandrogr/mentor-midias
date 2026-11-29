@@ -1,0 +1,48 @@
+{
+ "dados": [
+  {
+   "peca": "p2",
+   "dado": "Aviso prévio de 30 dias (quem recebe por quinzena ou mês, ou tem mais de 12 meses de serviço)",
+   "fonte": "CLT (Decreto-Lei 5.452/1943), art. 487, II",
+   "frase": "\"trinta dias aos que perceberem por quinzena ou mês, ou que tenham mais de 12 (doze) meses de serviço na empresa.\" — conferido no Planalto em 29/11/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "peca": "p2",
+   "dado": "Falta de aviso pelo empregado: desconto dos salários do prazo",
+   "fonte": "CLT, art. 487, §2º",
+   "frase": "\"A falta de aviso prévio por parte do empregado dá ao empregador o direito de descontar os salários correspondentes ao prazo respectivo.\" — conferido no Planalto em 29/11/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "peca": "p2",
+   "dado": "Acerto em até 10 dias do término do contrato",
+   "fonte": "CLT, art. 477, §6º (redação da Lei 13.467/2017)",
+   "frase": "\"deverão ser efetuados até dez dias contados a partir do término do contrato.\" — conferido no Planalto em 29/11/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "peca": "p2",
+   "dado": "Multa pelo atraso do acerto equivalente a um salário",
+   "fonte": "CLT, art. 477, §8º",
+   "frase": "\"multa de 160 BTN, por trabalhador, bem assim ao pagamento da multa a favor do empregado, em valor equivalente ao seu salário\" (salvo quando o trabalhador der causa à mora) — conferido no Planalto em 29/11/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  }
+ ],
+ "observacao": "A página do Planalto traz '(Vide Lei nº 12.506, de 2011)' no capítulo do aviso prévio (aviso proporcional). Não abri essa lei nesta execução; o post usa só os 30 dias do art. 487, II, e o ponto foi para o CONFIRME.",
+ "exemplos": [
+  {
+   "peca": "p1",
+   "valores": "contrato de manutenção do ar, vence 31/12, aviso 30 dias antes (exemplo)"
+  },
+  {
+   "peca": "p2",
+   "valores": "pedido 01/12, fim do aviso 31/12, acerto até 10/01 (exemplo)"
+  },
+  {
+   "peca": "p3",
+   "valores": "R$ 60.000 ÷ 24 = R$ 2.500; 10 × 2.500 = 25.000; 60.000 − 21.000 = 39.000; 39.000 ÷ 14 = 2.785,71 ≈ R$ 2.786",
+   "conferido": "conta refeita na planilha-meta-diaria-dezembro.xlsx (LibreOffice): 2.500; 21.000; 25.000; −4.000; 2.785,71"
+  }
+ ]
+}

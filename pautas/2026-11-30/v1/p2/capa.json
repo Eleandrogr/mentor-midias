@@ -1,0 +1,7 @@
+{
+ "fundo": "cloud",
+ "titulo": "Meu funcionário pediu demissão. E agora?",
+ "apoio": "Os 2 prazos que eu marco no mesmo dia.",
+ "previa": {"tipo": "barras", "series": [{"rotulo": "Aviso de quem pede", "valor": 30, "destaque": true}, {"rotulo": "Prazo do acerto", "valor": 10}], "sufixo": " dias"},
+ "chamada": "Arraste para ver os prazos"
+}

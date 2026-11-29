@@ -1,0 +1,61 @@
+{
+ "p1": {
+  "big_ideas": {
+   "segura": "lista de contratos para revisar",
+   "ousada": "o próprio contrato aparece na tela com um carimbo 'RENOVA SOZINHO' batendo em cima",
+   "estranha": "um boleto de janeiro caindo do céu",
+   "escolhida": "ousada",
+   "por_que": "a segura não para o dedo; a estranha não ensina o que fazer"
+  },
+  "quebra_de_padrao": "carimbo inclinado que invade a borda do cartão do contrato",
+  "formato": "story em vídeo 10,9 s (reel.py), teste 2/5",
+  "fundo_inicial": "blue",
+  "destaque": "Night sobre azul",
+  "semente_trilha": 3341
+ },
+ "p2": {
+  "big_ideas": {
+   "segura": "lista do que fazer quando alguém pede demissão",
+   "ousada": "linha do tempo com 3 datas: o pedido, o fim do aviso e o prazo do acerto, a última pulsando",
+   "estranha": "calendário com o funcionário saindo pela porta",
+   "escolhida": "ousada",
+   "por_que": "a linha do tempo mostra os 2 prazos de uma vez; a estranha pede ilustração que não temos"
+  },
+  "quebra_de_padrao": "a capa compara dois prazos em barras (30 × 10 dias), sem número gigante",
+  "formato": "carrossel: capa PNG + 2 slides animados + checklist + CTA",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Meu funcionário pediu demissão. E agora?",
+   "previa": "barras 30 dias (aviso) × 10 dias (acerto)"
+  },
+  "slides": [
+   "capa cloud",
+   "s2 night animado: linha do tempo 01/12 → 31/12 → 10/01 (exemplo) + fonte CLT",
+   "s3 blue animado: cumpre / não cumpre (desconto) / atraso do acerto (multa) + fonte",
+   "s4 cloud checklist 5 passos",
+   "s5 blue CTA AVISO"
+  ],
+  "semente_trilha": 3342
+ },
+ "p3": {
+  "big_ideas": {
+   "segura": "explicar meta diária",
+   "ousada": "a meta do mês vira um bloco 'Meta do dia R$ 2.500' e, no dia 10, duas barras mostram o atraso e a nova meta",
+   "estranha": "termômetro de Natal enchendo",
+   "escolhida": "ousada",
+   "por_que": "a comparação esperado × vendido mostra o atraso em 1 segundo; o termômetro não dá a conta"
+  },
+  "quebra_de_padrao": "a meta nova (R$ 2.786) aparece maior que a original, na máscara",
+  "formato": "reel 16,6 s",
+  "fundo_inicial": "night",
+  "cenas": [
+   "night: 'Dezembro começa amanhã. Quanto vendo por dia?' + barra Meta de dezembro R$ 60.000 (exemplo)",
+   "blue: R$ 60.000 ÷ 24 dias = R$ 2.500",
+   "cloud: esperado R$ 25.000 × vendido R$ 21.000; nova meta R$ 2.786",
+   "night: 4 passos",
+   "cloud: CTA META"
+  ],
+  "semente_trilha": 3343
+ }
+}
