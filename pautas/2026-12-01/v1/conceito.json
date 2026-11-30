@@ -1,0 +1,78 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Pergunta do dia sobre o caixa de dezembro com lista de saídas",
+   "ousada": "Cartão de 'saídas de dezembro' que sangra para fora do quadro, como uma agenda que não cabe na tela",
+   "estranha": "Story que parece extrato bancário de dezembro já debitado",
+   "escolhida": "ousada",
+   "por_que": "a segura não para o dedo; o extrato inventaria valores e confundiria com dado real"
+  },
+  "quebra_de_padrao": "cartão das saídas sangra pela direita (decorativo; o texto de leitura fica dentro da área segura)",
+  "formato": "story PNG",
+  "fundo_inicial": "blue",
+  "semente_trilha": 3351
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com pergunta e slide com os dois casos do art. 418",
+   "ousada": "A resposta antes da pergunta: slide 2 abre com o selo 'A resposta primeiro' e a regra em uma linha",
+   "estranha": "Carrossel como cabo de guerra entre cliente e dono pelo sinal",
+   "escolhida": "ousada",
+   "por_que": "o cabo de guerra pede ilustração que não temos na marca; a segura repete o formato de 30/11"
+  },
+  "quebra_de_padrao": "resposta antes da pergunta no slide 2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "O cliente desistiu da encomenda. Devolvo o sinal?",
+   "apoio": "Depende de quem desistiu. A lei já responde.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Ele desiste: fico com",
+      "valor": 1
+     },
+     {
+      "rotulo": "Eu desisto: devolvo",
+      "valor": 2,
+      "destaque": true
+     }
+    ],
+    "sufixo": "× sinal"
+   },
+   "chamada": "Arraste para ver quem fica com o quê"
+  },
+  "slides": [
+   "s2 night animado: A resposta primeiro / Quem desiste perde o sinal / 2 cartões (cliente desiste: fico com o sinal; eu não entrego: devolvo o sinal + o mesmo valor) / Fonte: Código Civil, art. 418",
+   "s3 blue animado: Na conta, fica assim / encomenda R$ 2.000, sinal R$ 600 / barras R$ 600 × R$ 1.200 / arrependimento escrito: mesma conta, sem indenização extra / fonte arts. 418 e 420",
+   "s4 cloud estático: checklist do pedido com sinal (salvável)",
+   "s5 blue estático: CTA SINAL"
+  ],
+  "semente_trilha": 3352
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Conta da sobra com barras",
+   "ousada": "Barra 'Sobrou' em cyan crescendo no quadro 0 e a decisão 'Não recompro' antes do CTA",
+   "estranha": "Reel narrado pela caixa de estoque que sobrou",
+   "escolhida": "ousada",
+   "por_que": "a estranha precisa de voz/gente real que não temos; a segura não tem virada"
+  },
+  "quebra_de_padrao": "a decisão ('Não recompro') aparece como frase isolada pulsando, sem número em destaque",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "cenas": [
+   "1 night gancho: Sobrou da Black Friday. Recompro para o Natal? + barras comprei 120 / vendi 40 / sobrou 80",
+   "2 blue: Quanto vendo até o Natal? 2 por dia × 20 dias = 40 peças",
+   "3 cloud (máscara): sobra 80 × venda 40 → Não recompro. Ainda sobram 40 em janeiro",
+   "4 night: na prática, 4 passos",
+   "5 cloud: CTA SOBRA"
+  ],
+  "semente_trilha": 3353
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "O cliente desistiu da encomenda. Devolvo o sinal?",
+ "apoio": "Depende de quem desistiu. A lei já responde.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Ele desiste: fico com",
+    "valor": 1
+   },
+   {
+    "rotulo": "Eu desisto: devolvo",
+    "valor": 2,
+    "destaque": true
+   }
+  ],
+  "sufixo": "× sinal"
+ },
+ "chamada": "Arraste para ver quem fica com o quê"
+}

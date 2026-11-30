@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-01",
+ "versao": 1,
+ "regras": "v2",
+ "volume": "v3",
+ "contexto": "30/11: story blue Contratos, carrossel cloud Pessoas, reel night Vendas. Último post previsto (30/11 18:30) night → 01/12 abre em blue. Carrossel e reel fora de Pessoas e Vendas. Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor (marca/telas-site não existe). 30/11 teve teste (story em vídeo 2/5) → 01/12 sem teste; story volta ao PNG (base de comparação). Fontes abertas no Planalto nesta execução: Código Civil arts. 417-420 e Lei 4.749/1965 art. 1º. O prazo do DAS no dia 20 foi descartado: o art. 21, III da LC 123 diz outra coisa e a norma do CGSN não foi aberta.",
+ "teste": null,
+ "pecas": [
+  {"id": "p1", "formato": "story", "fundo": "blue", "modulo": "Financeiro", "horario_ig": "08:40", "horario_fb": "08:45",
+   "brief": {"angulo": "educativo", "tema": "Financeiro: 1º dia de dezembro — anotar hoje as saídas grandes do mês com data (2ª parcela do 13º até 20/12, boletos das compras da Black Friday, aluguel e contas fixas)", "cliente_ideal": "Dono de comércio ou serviço com funcionários, que entra em dezembro sem saber quanto do caixa já está comprometido até o dia 20", "objetivo": "lead (resposta DEZEMBRO)", "cta": "Responda este story com DEZEMBRO e eu te mando o checklist das saídas de dezembro", "teste_do_envio": "Mandaria para o sócio ou para quem paga as contas, para fecharem a lista de saídas hoje"}},
+  {"id": "p2", "formato": "carrossel", "fundo": "cloud", "modulo": "Contratos", "linkedin": true, "horario_ig": "12:15", "horario_fb": "12:30", "horario_li": "12:45",
+   "brief": {"angulo": "educativo", "tema": "Contratos: sinal (arras) em encomenda de fim de ano — quem deu e desistiu perde o sinal; quem recebeu e não cumpriu devolve o sinal mais o equivalente, corrigido (Código Civil, art. 418); com direito de arrependimento escrito, mesma conta e sem indenização extra (art. 420); o sinal abate do total (art. 417)", "cliente_ideal": "Dono de confeitaria, marcenaria, gráfica, buffet ou loja de móveis sob medida que pega encomendas de Natal com sinal combinado no WhatsApp", "objetivo": "salvamento", "cta": "Comente SINAL que eu te mando o modelo de pedido de encomenda com sinal", "teste_do_envio": "Mandaria para quem atende as encomendas no balcão ou no WhatsApp, para começarem a escrever o sinal no pedido"}},
+  {"id": "p3", "formato": "reel", "fundo": "night", "modulo": "Estoque", "horario_ig": "18:30", "horario_fb": "18:45",
+   "brief": {"angulo": "dor", "tema": "Estoque: sobra da Black Friday antes do pedido de Natal — venda por dia × dias até 24/12 comparada com a sobra; se a sobra é maior, não recomprar (valores de exemplo)", "cliente_ideal": "Dono de loja que comprou a mais para a Black Friday e está para fechar o pedido de Natal no automático", "objetivo": "lead (comentário SOBRA)", "cta": "Comente SOBRA que eu te mando a planilha da sobra de estoque", "teste_do_envio": "Mandaria para quem faz as compras, antes de fechar o pedido de Natal"}}
+ ]
+}
