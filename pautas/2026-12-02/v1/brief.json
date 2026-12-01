@@ -1,0 +1,40 @@
+{
+ "contexto": "01/12: story blue Financeiro, carrossel cloud Contratos, reel night Estoque. Último post previsto (01/12 18:30) night → 02/12 abre em blue. Carrossel e reel fora de Contratos e Estoque. 01/12 sem teste → 02/12 é dia de teste: 3º story em vídeo (hipótese aberta, 2 de 5). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Copom de dezembro ainda não ocorreu: Selic vigente 13,75% (ata da 282ª reunião).",
+ "p1": {
+  "formato": "story",
+  "modulo": "Pessoas",
+  "fundo": "blue",
+  "angulo": "educativo",
+  "tema": "Pessoas: escala de 24 e 31/12 fechada hoje, com rodízio (quem trabalha no 24 folga no 31)",
+  "cliente_ideal": "Dono de loja ou serviço com 3 a 15 funcionários que ainda não decidiu quem trabalha na véspera de Natal e de Ano-Novo",
+  "objetivo": "lead (resposta ESCALA)",
+  "cta": "Responda este story com ESCALA e eu te mando o modelo de escala de fim de ano",
+  "teste_do_envio": "Mandaria para o gerente da loja, para fecharem a escala hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "modulo": "Financeiro",
+  "fundo": "cloud",
+  "angulo": "educativo",
+  "tema": "Financeiro: desconto para pagar à vista o fornecedor × deixar o dinheiro rendendo (Selic 13,75% a.a. ≈ 1,1% ao mês)",
+  "cliente_ideal": "Dono de comércio que recebeu proposta de desconto do fornecedor para antecipar o boleto e não sabe se vale tirar do caixa em dezembro",
+  "objetivo": "salvamento",
+  "cta": "Comente VISTA que eu te mando a planilha que compara à vista e a prazo",
+  "teste_do_envio": "Mandaria para o sócio ou para quem faz as compras, antes de aceitar a próxima proposta"
+ },
+ "p3": {
+  "formato": "reel",
+  "modulo": "Vendas",
+  "fundo": "night",
+  "angulo": "dor",
+  "tema": "Vendas: preço do kit de Natal — desconto + embalagem derrubam o lucro (exemplo: de R$ 40 para R$ 24, −40%)",
+  "cliente_ideal": "Dono de loja de presentes, mercado ou empório montando kits de Natal com desconto sobre os itens avulsos",
+  "objetivo": "alcance",
+  "cta": "Comente KIT que eu te mando a planilha do preço do kit de Natal",
+  "teste_do_envio": "Mandaria para quem monta os kits na loja, antes de etiquetar"
+ },
+ "teste": {
+  "peca": "p1",
+  "descricao": "Story em vídeo (10,9 s) em vez de PNG — 3º post de 5 da hipótese"
+ }
+}

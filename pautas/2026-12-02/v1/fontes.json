@@ -1,0 +1,13 @@
+{
+ "p1": [],
+ "p2": [
+  {
+   "dado": "Selic mantida em 13,75% ao ano (≈1,08% ao mês, conta composta)",
+   "fonte": "Banco Central do Brasil, Ata da 282ª reunião do Copom (3 e 4/11/2026), §17",
+   "frase": "\"O Copom decidiu manter a taxa Selic em 13,75% a.a., e entende que essa decisão é compatível com a estratégia de convergência da inflação...\" — PDF aberto nesta execução (01/12/2026)",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+  }
+ ],
+ "p3": [],
+ "conferencia": "PDF do BCB aberto nesta execução; conta mensal: 1,1375^(1/12)−1 = 1,079%; R$ 9.700 × 1,079% = R$ 104,70; kit: 90−60−6 = 24; 24/40 = 0,6 (−40%); 10×40/24 = 16,7 → 17 kits (planilhas recalculadas no LibreOffice)"
+}

@@ -1,0 +1,65 @@
+{
+ "p1": {
+  "big_ideas": {
+   "segura": "pergunta + checklist em PNG",
+   "ousada": "escala em branco com 'quem?' tracejado e selo SEM NOME entrando no quadro 0",
+   "estranha": "calendário que se apaga dia a dia até 24/12",
+   "escolhida": "ousada",
+   "por_que": "mostra a falta (nome vazio) em vez de explicar; a estranha pede mais de 15 s"
+  },
+  "quebra_de_padrao": "cartão com campos vazios tracejados",
+  "formato": "story vídeo",
+  "fundo_inicial": "blue",
+  "semente_trilha": 3361
+ },
+ "p2": {
+  "big_ideas": {
+   "segura": "tabela com as duas opções",
+   "ousada": "a resposta primeiro (faixa cyan) e barras Selic × desconto",
+   "estranha": "boleto que encolhe 3% na tela",
+   "escolhida": "ousada",
+   "por_que": "responde o gancho no slide 2 e o gráfico prova; a estranha não mostra a comparação"
+  },
+  "quebra_de_padrao": "resposta antes da conta",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "O fornecedor me deu 3% para pagar à vista. Vale?",
+   "apoio": "Num boleto de R$ 10 mil (exemplo), comparei com o rendimento.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Rende em 30 dias",
+      "valor": 105
+     },
+     {
+      "rotulo": "Economizo à vista",
+      "valor": 300,
+      "destaque": true
+     }
+    ],
+    "sufixo": ""
+   },
+   "chamada": "Arraste para ver a conta"
+  },
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3362
+ },
+ "p3": {
+  "big_ideas": {
+   "segura": "conta em texto",
+   "ousada": "cartão do kit somando os itens e etiqueta 'Kit por R$ 90' estourando, depois o lucro encolhendo",
+   "estranha": "embalagem de presente que 'come' a barra do lucro",
+   "escolhida": "ousada",
+   "por_que": "o produto e a conta aparecem juntos no quadro 0"
+  },
+  "quebra_de_padrao": "etiqueta de preço com zoom e pulso",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3363
+ },
+ "aprendizados": [
+  "story mantido (confiança média)",
+  "cena 1 com gráfico agindo no quadro 0 (problemas_de_gancho)"
+ ]
+}
