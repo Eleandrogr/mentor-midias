@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "O fornecedor me deu 3% para pagar à vista. Vale?",
+ "apoio": "Num boleto de R$ 10 mil (exemplo), comparei com o rendimento.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Rende em 30 dias",
+    "valor": 105
+   },
+   {
+    "rotulo": "Economizo à vista",
+    "valor": 300,
+    "destaque": true
+   }
+  ],
+  "sufixo": ""
+ },
+ "chamada": "Arraste para ver a conta"
+}
