@@ -1,0 +1,28 @@
+{
+ "p1": [],
+ "p2": [
+  {
+   "dado": "ME/EPP do Simples Nacional contribuinte do ICMS deve registrar os estoques existentes no término de cada ano-calendário no Livro Registro de Inventário",
+   "fonte": "Resolução CGSN nº 140/2018, art. 63, II (texto citado na Resposta à Consulta nº 058/2023 da Sefaz-MT)",
+   "ano": 2018,
+   "frase": "\"Art. 63. Observado o disposto no art. 64, a ME ou EPP optante pelo Simples Nacional deverá adotar para os registros e controles das operações e prestações por ela realizadas: (...) II - Livro Registro de Inventário, no qual deverão constar registrados os estoques existentes no término de cada ano-calendário, caso seja contribuinte do ICMS;\" — página aberta em 02/12/2026",
+   "url": "https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/36ce171f1a04fe0904258a2a0074d75b"
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Empregado = pessoa física que presta serviço não eventual, sob dependência do empregador e mediante salário",
+   "fonte": "CLT (Decreto-Lei 5.452/1943), art. 3º, caput",
+   "ano": 1943,
+   "frase": "\"Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário.\" — página do Planalto aberta em 02/12/2026",
+   "url": "https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Empregador admite, assalaria e dirige a prestação pessoal de serviço",
+   "fonte": "CLT, art. 2º, caput",
+   "ano": 1943,
+   "frase": "\"Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço.\"",
+   "url": "https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  }
+ ]
+}

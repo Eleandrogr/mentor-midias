@@ -1,0 +1,14 @@
+{
+ "fundo": "cloud",
+ "titulo": "Dia 31 eu preciso contar o estoque?",
+ "apoio": "Sistema e prateleira quase nunca batem (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {"rotulo": "Sistema diz", "valor": 120},
+   {"rotulo": "Na prateleira", "valor": 104, "destaque": true}
+  ],
+  "sufixo": " un"
+ },
+ "chamada": "Arraste para ver o que a regra diz"
+}

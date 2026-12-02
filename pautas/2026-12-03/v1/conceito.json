@@ -1,0 +1,143 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Pergunta + 3 passos para abrir o relatório de dezembro de 2025",
+   "ousada": "Cartão de dezembro passado semana a semana com os valores em 'R$ ?': a lacuna é o gancho",
+   "estranha": "Story como 'carta para o eu de dezembro de 2025'",
+   "escolhida": "ousada",
+   "por_que": "a lacuna visual mostra a dor sem precisar de número; a carta foge do tom prático do story"
+  },
+  "quebra_de_padrao": "valores do cartão substituídos por 'R$ ?' com a semana do Natal destacada",
+  "formato": "story",
+  "fundo_inicial": "blue",
+  "capa": null,
+  "semente_trilha": null
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com pergunta e checklist do inventário",
+   "ousada": "Capa com a prévia 'Sistema diz 120 × Prateleira tem 104' (exemplo): a diferença que aparece no dia 31",
+   "estranha": "Capa como prancheta de contagem rabiscada",
+   "escolhida": "ousada",
+   "por_que": "a prévia em barras mostra o problema real (sistema ≠ prateleira); a prancheta exigiria foto que não temos"
+  },
+  "quebra_de_padrao": "slide 2 dá a resposta primeiro ('Sim, se você paga ICMS') antes da explicação",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Dia 31 eu preciso contar o estoque?",
+   "apoio": "Sistema e prateleira quase nunca batem (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Sistema diz",
+      "valor": 120
+     },
+     {
+      "rotulo": "Na prateleira",
+      "valor": 104,
+      "destaque": true
+     }
+    ],
+    "sufixo": " un"
+   },
+   "chamada": "Arraste para ver o que a regra diz"
+  },
+  "cenas": [
+   {
+    "n": 2,
+    "papel": "dado + fonte (animado, night)",
+    "elementos": [
+     "selo 'A resposta primeiro'",
+     "título 'Se paga ICMS, sim'",
+     "cartões: Simples Nacional → contribuinte do ICMS → Livro Registro de Inventário (estoque de 31/12)",
+     "Na prática",
+     "Fonte: Resolução CGSN 140/2018, art. 63, II"
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "a diferença custa (animado, blue)",
+    "elementos": [
+     "barras sistema 120 × prateleira 104",
+     "16 un × R$ 18 = R$ 288 (exemplo)"
+    ]
+   },
+   {
+    "n": 4,
+    "papel": "checklist que vale salvar (estático, cloud)"
+   },
+   {
+    "n": 5,
+    "papel": "CTA INVENTÁRIO (estático, blue)"
+   }
+  ],
+  "semente_trilha": 3372
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Lista de cláusulas do contrato de freelancer",
+   "ousada": "Medidor de vínculo enchendo a cada sinal da CLT (pessoal, todo dia, recebe ordem, salário fixo) até estourar",
+   "estranha": "Freelancer narrando o próprio processo trabalhista",
+   "escolhida": "ousada",
+   "por_que": "o gráfico age (medidor enche) e mostra o risco sem dramatizar; a estranha inventaria história"
+  },
+  "quebra_de_padrao": "a barra do medidor estoura a borda do cartão no 4º sinal",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "capa": null,
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "night",
+    "dur": 3.2,
+    "elementos": [
+     "título 'Chamei um freelancer para dezembro.'",
+     "cartão 'Combinado de boca'",
+     "selo 'Precisa de contrato?'"
+    ]
+   },
+   {
+    "n": 2,
+    "papel": "dado + fonte",
+    "fundo": "blue",
+    "dur": 3.8,
+    "elementos": [
+     "4 sinais acendendo + medidor enchendo",
+     "Fonte: CLT, arts. 2º e 3º"
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "virada",
+    "fundo": "cloud",
+    "dur": 3.4,
+    "elementos": [
+     "Prestador × Empregado lado a lado"
+    ]
+   },
+   {
+    "n": 4,
+    "papel": "na prática",
+    "fundo": "night",
+    "dur": 3.8,
+    "elementos": [
+     "contrato por escrito: entrega, prazo, valor, recibo"
+    ]
+   },
+   {
+    "n": 5,
+    "papel": "CTA",
+    "fundo": "cloud",
+    "dur": 2.8
+   }
+  ],
+  "semente_trilha": 3373
+ }
+]

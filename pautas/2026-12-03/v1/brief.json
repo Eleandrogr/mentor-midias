@@ -1,0 +1,37 @@
+{
+ "contexto": "02/12: story blue Pessoas, carrossel cloud Financeiro, reel night Vendas (último post previsto 02/12 18:30 night → 03/12 abre em blue). Carrossel e reel fora de Financeiro e Vendas → Estoque e Contratos. 02/12 foi teste (3º story em vídeo) → 03/12 sem teste; story volta a PNG (também alimenta a base PNG da hipótese). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor.",
+ "p1": {
+  "formato": "story",
+  "modulo": "Vendas",
+  "fundo": "blue",
+  "angulo": "educativo",
+  "tema": "Vendas: olhar quanto vendi em cada semana de dezembro do ano passado antes de planejar este dezembro",
+  "cliente_ideal": "Dono de loja ou comércio que vai encarar o pico de dezembro sem saber em que semana vendeu mais no ano passado",
+  "objetivo": "lead (resposta COMPARAR)",
+  "cta": "Responda este story com COMPARAR e eu te mando a planilha dezembro × dezembro",
+  "teste_do_envio": "Mandaria para o gerente ou para quem faz as compras, para planejarem estoque e escala pela semana mais forte"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "modulo": "Estoque",
+  "fundo": "cloud",
+  "angulo": "educativo",
+  "tema": "Estoque: inventário de 31/12 — no Simples, quem é contribuinte do ICMS registra o estoque do fim do ano no Livro Registro de Inventário (Res. CGSN 140/2018, art. 63, II)",
+  "cliente_ideal": "Dono de comércio ou pequena indústria no Simples Nacional que nunca contou o estoque inteiro no fim do ano e deixa o número para o contador inventar",
+  "objetivo": "salvamento",
+  "cta": "Comente INVENTÁRIO que eu te mando a planilha do inventário de 31/12",
+  "teste_do_envio": "Mandaria para o contador ('é isso que você precisa de mim?') ou para o sócio, para marcarem o dia da contagem"
+ },
+ "p3": {
+  "formato": "reel",
+  "modulo": "Contratos",
+  "fundo": "night",
+  "angulo": "dor",
+  "tema": "Contratos: freelancer de dezembro — contrato de prestação de serviço por escrito e os sinais de vínculo de emprego da CLT (art. 3º: não eventual, dependência, salário; art. 2º: prestação pessoal)",
+  "cliente_ideal": "Dono de loja, clínica ou serviço que vai chamar um freelancer ou autônomo para o pico de dezembro só no combinado de boca",
+  "objetivo": "alcance",
+  "cta": "Comente FREELA que eu te mando o modelo de contrato de prestação de serviço",
+  "teste_do_envio": "Mandaria para o sócio ou para quem vai chamar o freelancer, antes de combinar o primeiro dia"
+ },
+ "teste": null
+}

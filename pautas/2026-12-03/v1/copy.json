@@ -1,0 +1,89 @@
+{
+ "p1": {
+  "legendas": {
+   "instagram": {
+    "horario": "08:40",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "facebook": {
+    "horario": "08:45",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "linkedin": null
+  },
+  "titulo": "Quanto vendi em cada semana do dezembro passado?",
+  "arte": "Quanto vendi em cada semana do dezembro passado? / Meu dezembro de 2025: dias 1 a 7, 8 a 14, 15 a 21, 22 a 24 (Natal, destaque), 26 a 31 — todos 'R$ ?' / Na prática: hoje, abro as vendas de dezembro de 2025 por semana. A mais forte decide estoque e escala. / Responda este story com COMPARAR e eu te mando a planilha dezembro × dezembro. / Hoje, 12h15, no feed: dia 31 eu preciso contar o estoque?"
+ },
+ "p2": {
+  "legendas": {
+   "instagram": {
+    "horario": "12:15",
+    "legenda": "Dia 31 eu preciso contar o estoque?\n\nSe a empresa é do Simples e paga ICMS, a resposta é sim.\nA regra do Simples manda registrar o estoque do fim de cada ano no Livro Registro de Inventário.\nFonte: Resolução CGSN 140/2018, art. 63, II — https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/36ce171f1a04fe0904258a2a0074d75b\n\nE a contagem quase sempre mostra diferença.\nNo exemplo: o sistema diz 120, a prateleira tem 104.\n16 unidades × R$ 18 de custo = R$ 288 que eu não tenho. (Valores de exemplo.)\n\nNa prática, meu roteiro para o dia 31:\n1. Marque o dia e avise a equipe\n2. Nada entra nem sai durante a contagem\n3. Separe consignado e mercadoria de cliente\n4. Conte em dupla, por corredor\n5. Quantidade × custo unitário, lista assinada para o contador\n\nNo Mentor, depois da contagem eu lanço o ajuste no Estoque e o saldo do sistema volta a bater com a prateleira.\n\nComente INVENTÁRIO que eu te mando a planilha do inventário de 31/12.",
+    "hashtags": [
+     "#estoque",
+     "#inventario",
+     "#simplesnacional",
+     "#pequenasempresas",
+     "#gestao"
+    ]
+   },
+   "facebook": {
+    "horario": "12:30",
+    "tipo": "reel",
+    "hashtags": [
+     "#estoque"
+    ],
+    "legenda": "Você já marcou o dia de contar o estoque de 31/12?\n\nNo Simples, quem paga ICMS registra o estoque do fim de cada ano no Livro Registro de Inventário.\nFonte: Resolução CGSN 140/2018, art. 63, II — https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/36ce171f1a04fe0904258a2a0074d75b\n\nNo exemplo: o sistema diz 120, a prateleira tem 104. 16 un × R$ 18 = R$ 288 de diferença. (Valores de exemplo.)\n\nNa prática: marque hoje o dia da contagem e conte pelo custo, não pelo preço de venda.\n\nComente INVENTÁRIO que eu te mando a planilha do inventário de 31/12."
+   },
+   "linkedin": {
+    "horario": "12:45",
+    "hashtags": [
+     "#Estoque",
+     "#PME",
+     "#SimplesNacional"
+    ],
+    "legenda": "Quem na sua empresa vai contar o estoque no dia 31?\n\nNo Simples Nacional, a empresa que paga ICMS registra o estoque existente no fim de cada ano no Livro Registro de Inventário.\nFonte: Resolução CGSN 140/2018, art. 63, II — https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/36ce171f1a04fe0904258a2a0074d75b\n\nO que costuma aparecer na contagem: o sistema diz 120, a prateleira tem 104. 16 unidades × R$ 18 de custo = R$ 288 de diferença. (Valores de exemplo.)\n\nO roteiro que eu seguiria:\n1. Marcar o dia e avisar a equipe\n2. Nada entra nem sai durante a contagem\n3. Separar consignado e mercadoria de cliente\n4. Contar em dupla, por corredor\n5. Quantidade × custo unitário, lista assinada para o contador\n\nComente INVENTÁRIO que eu te mando a planilha do inventário de 31/12."
+   }
+  },
+  "titulo": "Dia 31 eu preciso contar o estoque?",
+  "arte": null
+ },
+ "p3": {
+  "legendas": {
+   "instagram": {
+    "horario": "18:30",
+    "legenda": "Chamei um freelancer para dezembro. Precisa de contrato?\n\nPrecisa, e por escrito.\nO combinado de boca não diz o que é entrega, prazo e valor.\nE a CLT diz quando a relação vira emprego: serviço pessoal, não eventual, sob dependência e mediante salário.\nFonte: CLT, arts. 2º e 3º — https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm\n\nNa prática, antes do 1º dia:\n1. Escreva o serviço e a entrega\n2. Prazo e valor por serviço\n3. Pague contra nota ou recibo\n4. Nada de horário fixo e ordem do dia\n\nSe você precisa de alguém com horário, o caminho é contratar pela CLT. Na dúvida, fale com seu contador ou advogado.\n\nComente FREELA que eu te mando o modelo de contrato de prestação de serviço.",
+    "hashtags": [
+     "#contratos",
+     "#freelancer",
+     "#clt",
+     "#pequenasempresas",
+     "#gestao"
+    ]
+   },
+   "facebook": {
+    "horario": "18:45",
+    "tipo": "reel",
+    "hashtags": [
+     "#contratos"
+    ],
+    "legenda": "Você vai chamar freelancer para dezembro só no combinado de boca?\n\nA CLT considera empregado quem presta serviço pessoal, não eventual, sob dependência e mediante salário.\nFonte: CLT, arts. 2º e 3º — https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm\n\nNa prática: contrato escrito com serviço, entrega, prazo e valor por serviço, pago contra nota ou recibo, sem horário fixo.\n\nComente FREELA que eu te mando o modelo de contrato de prestação de serviço."
+   },
+   "linkedin": null
+  },
+  "titulo": "Chamei um freelancer para dezembro. Precisa de contrato?",
+  "arte": null
+ },
+ "confirme": [
+  "Story: 'Quanto vendi em cada semana do dezembro passado?' e 'hoje, abro as vendas de dezembro de 2025 por semana' na sua voz, como se você fosse o dono. Alternativa: 'Você sabe quanto vendeu em cada semana do dezembro passado?'",
+  "Carrossel: 'Dia 31 eu preciso contar o estoque?', 'Meu roteiro do inventário' e '16 un × R$ 18 = R$ 288 que eu não tenho' (exemplo) na sua voz. Alternativa: 'Sua empresa conta o estoque no dia 31?'",
+  "Carrossel (legenda IG): 'No Mentor, depois da contagem eu lanço o ajuste no Estoque e o saldo do sistema volta a bater com a prateleira.' Se o Mentor não tiver ajuste de inventário assim, apague a linha.",
+  "Carrossel: a regra vale para empresa do Simples contribuinte do ICMS (Res. CGSN 140/2018, art. 63, II); a fonte aberta foi a citação literal da Sefaz-MT (Consulta 058/2023), porque a página da Receita não carregou daqui. Se preferir, troque o link pelo da Receita.",
+  "Reel: 'Chamei um freelancer para dezembro. Precisa de contrato?' na sua voz. Alternativa: 'Vai chamar freelancer para dezembro? Faça contrato.'",
+  "Reel e modelo de contrato: conteúdo trabalhista/contratual genérico, com 'fale com seu contador ou advogado'. Vale passar o PDF modelo-contrato-prestacao-servico.pdf pelo seu contador antes de enviar a quem pedir FREELA."
+ ]
+}
