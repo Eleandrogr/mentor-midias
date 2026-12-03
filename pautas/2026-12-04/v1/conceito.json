@@ -1,0 +1,187 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Pergunta + 3 passos para dar baixa no brinde",
+   "ousada": "Etiqueta de 'saída' com 'motivo: ?' nos brindes de dezembro: o furo aparece sem número",
+   "estranha": "Story narrado pela caneca de brinde que 'sumiu' do sistema",
+   "escolhida": "ousada",
+   "por_que": "a lista de saídas sem motivo mostra a dor em 1 s; a caneca falante foge da voz do Eleandro"
+  },
+  "quebra_de_padrao": "selo 'Sem baixa' carimbado em cima da lista, girado",
+  "formato": "story (vídeo, teste 4/5)",
+  "fundo_inicial": "blue",
+  "capa": null,
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "blue",
+    "dur": 3.6,
+    "elementos": [
+     "título 'Dei brinde de Natal. Saiu do estoque?'",
+     "cartão 'Saídas de dezembro': brinde para cliente / amostra / uso da loja → 'baixa?'",
+     "selo 'Sem baixa' (pulsa)"
+    ]
+   },
+   {
+    "n": 2,
+    "papel": "mini-dica",
+    "fundo": "cloud",
+    "dur": 3.9,
+    "trans": "empurra",
+    "elementos": [
+     "'Hoje, 1 regra'",
+     "3 passos com pop"
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "CTA",
+    "fundo": "blue",
+    "dur": 3.4,
+    "trans": "zoom",
+    "elementos": [
+     "Responda este story com BRINDE",
+     "chamada para o carrossel 12h15"
+    ]
+   }
+  ],
+  "semente_trilha": 3381
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com pergunta e checklist do prêmio",
+   "ousada": "Capa com prévia 'Meta 100% × Vendido 118%' (exemplo): o prêmio nasce da meta batida",
+   "estranha": "Capa como envelope de prêmio com 'salário?' escrito",
+   "escolhida": "ousada",
+   "por_que": "a meta batida em barras explica a regra do § 4º (desempenho acima do esperado) antes do texto; o envelope precisaria de foto"
+  },
+  "quebra_de_padrao": "slide 2 dá a resposta primeiro ('Prêmio não é salário') antes de explicar a condição",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Quero dar prêmio de fim de ano. Entra na folha?",
+   "apoio": "Prêmio por meta batida tem regra própria (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Meta do ano",
+      "valor": 100
+     },
+     {
+      "rotulo": "A equipe fez",
+      "valor": 118,
+      "destaque": true
+     }
+    ],
+    "sufixo": "%"
+   },
+   "chamada": "Arraste para ver o que a CLT diz"
+  },
+  "cenas": [
+   {
+    "n": 2,
+    "papel": "dado + fonte (animado, night)",
+    "elementos": [
+     "selo 'A resposta primeiro'",
+     "'Prêmio não é salário'",
+     "cartões § 4º e § 2º",
+     "Na prática",
+     "Fonte: CLT, art. 457, §§ 2º e 4º"
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "conta pronta (animado, blue)",
+    "elementos": [
+     "barras meta R$ 60.000 × vendido R$ 70.800",
+     "R$ 500 × 4 pessoas = R$ 2.000 (exemplo)"
+    ]
+   },
+   {
+    "n": 4,
+    "papel": "checklist que vale salvar (estático, cloud)"
+   },
+   {
+    "n": 5,
+    "papel": "CTA PRÊMIO (estático, blue)"
+   }
+  ],
+  "semente_trilha": 3382
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Data 20/01 + 4 passos",
+   "ousada": "Barra das vendas de dezembro crescendo e, em seguida, o caixa de janeiro descendo quando chega o DAS",
+   "estranha": "Calendário de janeiro 'chegando' por cima do Natal",
+   "escolhida": "ousada",
+   "por_que": "o gráfico agindo no quadro 0 atende o problema de gancho dos últimos reels (abrir com movimento forte); o calendário vira só detalhe"
+  },
+  "quebra_de_padrao": "a data 20/01 entra gigante sangrando pela lateral (classe livre) na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "capa": null,
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "night",
+    "dur": 3.2,
+    "elementos": [
+     "'Vendi bem em dezembro.'",
+     "barras nov R$ 50 mil × dez R$ 80 mil (exemplo) crescendo",
+     "tag 'E o imposto de janeiro?'"
+    ]
+   },
+   {
+    "n": 2,
+    "papel": "dado + fonte",
+    "fundo": "blue",
+    "dur": 3.8,
+    "trans": "empurra",
+    "elementos": [
+     "'O DAS de dezembro vence em 20/01'",
+     "cartões vendeu em dezembro → paga até 20/01",
+     "Fonte: gov.br, Simples Nacional (PGDAS-D)"
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "conta",
+    "fundo": "cloud",
+    "dur": 3.8,
+    "trans": "mascara",
+    "elementos": [
+     "duelo R$ 3.000 × R$ 4.800 (alíquota de exemplo 6%)",
+     "Valores de exemplo"
+    ]
+   },
+   {
+    "n": 4,
+    "papel": "na prática",
+    "fundo": "night",
+    "dur": 3.8,
+    "trans": "sobe",
+    "elementos": [
+     "4 passos semanais"
+    ]
+   },
+   {
+    "n": 5,
+    "papel": "CTA",
+    "fundo": "cloud",
+    "dur": 2.8,
+    "trans": "zoom",
+    "elementos": [
+     "Comente DAS"
+    ]
+   }
+  ],
+  "semente_trilha": 3383
+ }
+]

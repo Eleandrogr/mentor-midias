@@ -1,0 +1,40 @@
+{
+ "contexto": "03/12: story blue Vendas, carrossel cloud Estoque, reel night Contratos (último post previsto 03/12 18:30 night → 04/12 abre em blue). Carrossel e reel fora de Estoque e Contratos → Pessoas e Financeiro; story em Estoque com tema novo. 03/12 sem teste → 04/12 é teste: 4º story em vídeo da hipótese (placar com 24h+: 1 acima × 1 abaixo; 3º vídeo abaixo, preliminar). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor.",
+ "p1": {
+  "formato": "story",
+  "modulo": "Estoque",
+  "fundo": "blue",
+  "angulo": "dor",
+  "tema": "Estoque: brinde, amostra e uso da loja saem da prateleira em dezembro sem baixa no sistema",
+  "cliente_ideal": "Dono de loja ou distribuidora que vai dar brinde de Natal para cliente e tira da prateleira sem registrar",
+  "objetivo": "lead (resposta BRINDE)",
+  "cta": "Responda este story com BRINDE e eu te mando o checklist de saída sem venda",
+  "teste_do_envio": "Mandaria para quem cuida do estoque ou do balcão, para anotarem cada brinde que sai em dezembro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "modulo": "Pessoas",
+  "fundo": "cloud",
+  "angulo": "educativo",
+  "tema": "Pessoas: prêmio de fim de ano por desempenho — pela CLT (art. 457, §§ 2º e 4º) prêmio não integra a remuneração nem é base de encargos, se for liberalidade por desempenho acima do esperado",
+  "cliente_ideal": "Dono de comércio, clínica ou serviço que quer recompensar a equipe que bateu meta no fim do ano e tem medo de o valor virar salário",
+  "objetivo": "salvamento",
+  "cta": "Comente PRÊMIO que eu te mando o modelo de regra do prêmio com recibo",
+  "teste_do_envio": "Mandaria para o contador ('posso pagar assim?') ou para o sócio, para decidirem a meta antes de anunciar o prêmio"
+ },
+ "p3": {
+  "formato": "reel",
+  "modulo": "Financeiro",
+  "fundo": "night",
+  "angulo": "dor",
+  "tema": "Financeiro: o DAS das vendas de dezembro vence em 20 de janeiro — separar o imposto toda semana em dezembro",
+  "cliente_ideal": "Dono de empresa do Simples que vai vender mais em dezembro e gasta o caixa antes de o imposto de janeiro chegar",
+  "objetivo": "alcance",
+  "cta": "Comente DAS que eu te mando a planilha do imposto de janeiro",
+  "teste_do_envio": "Mandaria para o sócio ou para quem cuida do caixa, para separarem o imposto desde a 1ª semana de dezembro"
+ },
+ "teste": {
+  "peca": "p1",
+  "descricao": "Story em vídeo (≈11 s, 3 cenas, palavras entrando e som desde o quadro 0) em vez de PNG, mesmo CTA de resposta — 4º post de 5 da hipótese"
+ }
+}

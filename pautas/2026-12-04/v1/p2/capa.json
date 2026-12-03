@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Quero dar prêmio de fim de ano. Entra na folha?",
+ "apoio": "Prêmio por meta batida tem regra própria (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Meta do ano",
+    "valor": 100
+   },
+   {
+    "rotulo": "A equipe fez",
+    "valor": 118,
+    "destaque": true
+   }
+  ],
+  "sufixo": "%"
+ },
+ "chamada": "Arraste para ver o que a CLT diz"
+}

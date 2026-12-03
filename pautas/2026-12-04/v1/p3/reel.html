@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css">
+<style>
+  .venda { margin-top: 60px; background: rgba(245,246,250,.08); border-radius: 22px; padding: 30px 34px; }
+  .venda .l { display: flex; justify-content: space-between; font-size: 46px; margin-bottom: 14px; }
+  .venda .tr { height: 130px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(245,246,250,.10); }
+  .venda .tr i { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 14px; background: var(--cyan); }
+  .meses { margin-top: 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; align-items: end; height: 600px; }
+  .meses .m { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .meses .b { width: 100%; border-radius: 16px 16px 6px 6px; background: rgba(30,39,46,.35); height: 62%; transform-origin: bottom; }
+  .meses .b.on { background: var(--night); }
+  .meses .v { font: 600 42px "Geist Mono", monospace; margin-bottom: 14px; }
+  .meses .n { font: 800 44px "Saira"; text-transform: uppercase; margin-top: 16px; }
+  .duelo { margin-top: 70px; display: flex; flex-direction: column; gap: 44px; }
+  .duelo .l { display: flex; justify-content: space-between; font-size: 42px; margin-bottom: 12px; }
+  .duelo .tr { height: 120px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(30,39,46,.08); }
+  .duelo .tr i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; }
+  .saldo { margin-top: 64px; font-size: 60px; line-height: 1.2; padding-left: 30px; border-left: 8px solid var(--blue); font-weight: 600; max-width: 760px; }
+  .saldo b { white-space: nowrap; color: var(--blue); font-family: "Geist Mono", monospace; }
+  .passos { margin-top: 60px; display: flex; flex-direction: column; gap: 44px; }
+  .passos .p { display: grid; grid-template-columns: 90px 1fr; gap: 26px; align-items: center; font-size: 54px; line-height: 1.15; }
+  .passos .n { width: 90px; height: 90px; border-radius: 14px; background: var(--cyan); color: var(--night); font: 800 42px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .cta { font-family: "Saira", sans-serif; font-weight: 800; font-size: 190px; line-height: .9; color: var(--blue); }
+  .conta2 { margin-top: 70px; font: 600 72px "Geist Mono", monospace; }
+  .dia { margin-top: 50px; align-self: flex-start; background: var(--night); color: #fff; border-radius: 26px; padding: 30px 46px; font: 800 150px "Saira"; line-height: .95; }
+  .dia small { display: block; font: 600 34px "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .06em; color: #A3AFB8; margin-bottom: 10px; }
+  .pilha { margin-top: 56px; display: flex; flex-direction: column; gap: 30px; }
+  .pilha .l { display: flex; justify-content: space-between; font-size: 44px; margin-bottom: 12px; }
+  .pilha .l b { font-family: "Geist Mono", monospace; }
+  .pilha .tr { height: 100px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(245,246,250,.10); }
+  .pilha .tr i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; }
+
+  .kit { margin-top: 44px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 26px 34px; }
+  .kit .l { display: flex; justify-content: space-between; font-size: 44px; padding: 12px 0; }
+  .kit .l b { font-family: "Geist Mono", monospace; }
+  .kit .tot { border-top: 2px solid rgba(245,246,250,.3); margin-top: 8px; padding-top: 18px; }
+  .tag { align-self: flex-start; display: inline-block; margin-top: 30px; background: var(--cyan); color: var(--night); font: 800 64px "Saira"; text-transform: uppercase; border-radius: 18px; padding: 14px 30px; line-height: 1; }
+
+  .card { margin-top: 50px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 26px 34px; }
+  .card .l { display: flex; justify-content: space-between; font-size: 44px; padding: 12px 0; }
+  .card .l b { font-family: "Geist Mono", monospace; color: #A3AFB8; }
+  .sin { margin-top: 44px; display: flex; flex-direction: column; gap: 22px; }
+  .sin .s { display: grid; grid-template-columns: 80px 1fr; gap: 24px; align-items: center; font-size: 46px; line-height: 1.15; }
+  .sin .s .n { width: 80px; height: 80px; border-radius: 14px; background: var(--night); color: #fff; font: 800 40px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .med { margin-top: 44px; }
+  .med .l { display: flex; justify-content: space-between; font: 600 34px "Geist Mono", monospace; text-transform: uppercase; margin-bottom: 12px; }
+  .med .tr { height: 70px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(30,39,46,.18); }
+  .med .tr i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; background: var(--night); }
+  .lado { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .lado .c { border-radius: 22px; padding: 26px 26px; font-size: 40px; line-height: 1.25; background: rgba(30,39,46,.06); }
+  .lado .c.d { background: var(--blue); color: #fff; }
+  .lado .c h4 { margin: 0 0 14px; font: 800 46px "Saira"; text-transform: uppercase; }
+  .lado .c p { margin: 10px 0; }
+</style></head>
+<body>
+<section class="cena night" data-dur="3.2" data-camera="aproxima">
+  <div class="quadrado livre" style="width:460px;height:460px;right:-200px;top:1120px;background:rgba(0,206,201,.10)" data-flutua></div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-escuro.svg" data-in="-1">
+    <div class="t1" style="font-size:100px" data-palavras data-in="-0.7" data-ritmo="0.09">Vendi bem em dezembro.</div>
+    <div class="pilha">
+      <div data-in="-0.4" data-from="left"><div class="l"><span>Novembro</span><b>R$ 50 mil</b></div><div class="tr"><i style="width:62%;background:rgba(245,246,250,.45)" data-growx="0" data-dur="0.6"></i></div></div>
+      <div data-in="0.2" data-from="left"><div class="l"><span>Dezembro</span><b>R$ 80 mil</b></div><div class="tr"><i style="width:100%;background:var(--cyan)" data-growx="0.3" data-dur="0.9" data-som="impacto"></i></div></div>
+    </div>
+    <div class="tag" data-in="1.5" data-from="zoom" data-pulsa="2.1" data-som="impacto">E o imposto de janeiro?</div>
+    <p class="fn" data-in="1.0">Valores de exemplo.</p>
+  </div>
+</section>
+<section class="cena blue" data-dur="3.8" data-trans="empurra" data-camera="desliza">
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0">
+    <div class="t2" style="font-size:90px" data-palavras data-in="0" data-ritmo="0.08">O DAS de dezembro vence em janeiro</div>
+    <div class="dia" data-in="0.9" data-from="zoom" data-pulsa="1.7" data-som="impacto"><small>Prazo do Simples</small>20/01</div>
+    <p class="ap" style="font-size:46px;margin-top:40px;color:#fff" data-in="2.0">Vendeu em dezembro, paga até dia 20 do mês seguinte.</p>
+    <p class="fn" style="opacity:.95" data-in="2.6">Fonte: gov.br, Simples Nacional (PGDAS-D).</p>
+  </div>
+</section>
+<section class="cena cloud" data-dur="3.8" data-trans="mascara" data-camera="afasta">
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-claro.svg" data-in="0">
+    <div class="t2" style="font-size:92px" data-palavras data-in="0" data-ritmo="0.07">Mais venda, DAS maior</div>
+    <div class="duelo">
+      <div data-in="0.5" data-from="left"><div class="l"><span>Novembro × 6%</span><b class="mono">R$ 3.000</b></div><div class="tr"><i style="width:62%;background:#C5CBD3" data-growx="0.6" data-dur="0.6"></i></div></div>
+      <div data-in="1.2" data-from="left"><div class="l" style="color:var(--blue)"><span>Dezembro × 6%</span><b class="mono">R$ 4.800</b></div><div class="tr"><i style="width:100%;background:var(--blue)" data-growx="1.3" data-dur="0.8" data-pulsa="2.2" data-som="impacto"></i></div></div>
+    </div>
+    <p class="ap" style="color:#5B6670;font-size:42px;margin-top:40px" data-in="2.3">Alíquota de exemplo. A sua está no extrato do Simples.</p>
+  </div>
+</section>
+<section class="cena night" data-dur="3.8" data-trans="sobe" data-camera="desliza">
+  <div class="quadrado livre" style="width:380px;height:380px;right:-160px;top:1180px;background:rgba(0,206,201,.10)" data-flutua></div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-escuro.svg" data-in="0">
+    <div class="rot" data-in="0"><span class="marcador acc-bg"></span>Na prática, toda sexta de dezembro</div>
+    <div class="passos">
+      <div class="p" data-in="0.3" data-from="left"><span class="n">1</span><span>Some as vendas da semana</span></div>
+      <div class="p" data-in="0.8" data-from="left"><span class="n">2</span><span>Multiplique pela sua alíquota</span></div>
+      <div class="p" data-in="1.3" data-from="left"><span class="n">3</span><span>Guarde em conta separada</span></div>
+      <div class="p" data-in="1.8" data-from="left"><span class="n" data-pulsa="2.6">4</span><span>Dia 20/01, o dinheiro já está lá</span></div>
+    </div>
+    <p class="fn" data-in="2.3">Confira a alíquota com seu contador.</p>
+  </div>
+</section>
+<section class="cena cloud" data-dur="2.8" data-trans="zoom" data-camera="aproxima">
+  <div class="camera">
+    <img src="marca/logos/mentor-logo-claro.svg" style="height:96px;align-self:flex-start" data-in="0">
+    <div class="fala" style="font-size:90px;margin-top:48px" data-palavras data-in="0.1">Comente</div>
+    <div class="cta" data-in="0.3" data-from="zoom" data-pulsa="1.1" data-som="impacto">DAS</div>
+    <div class="fala" style="font-size:60px;margin-top:20px" data-palavras data-in="0.6" data-ritmo="0.06">que eu te mando a planilha do imposto de janeiro.</div>
+  </div>
+</section>
+</body></html>
