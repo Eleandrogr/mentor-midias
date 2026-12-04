@@ -1,0 +1,28 @@
+{
+ "contexto": "04/12: story blue Estoque, carrossel cloud Pessoas, reel night Financeiro (último post previsto 04/12 18:30 night → 05/12 abre em blue). Carrossel e reel fora de Pessoas e Financeiro → Vendas e Estoque; story em Pessoas com tema novo. 04/12 foi teste (4º story em vídeo) → 05/12 sem teste; o 5º story em vídeo fica para 06/12. Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizado usado: story segue com CTA de resposta e chamada para o carrossel (regra média: story alcança mais que o carrossel do dia, 18 de 18 dias com 24h+).",
+ "p1": {
+  "formato": "story", "modulo": "Pessoas", "fundo": "blue", "angulo": "educativo (mini-dica de 1 passo)",
+  "tema": "Pessoas: confraternização de fim de ano da equipe — fechar o valor por pessoa antes de escolher o lugar",
+  "cliente_ideal": "Dono de comércio, clínica ou serviço com 5 a 20 funcionários que vai fazer a confraternização em dezembro e ainda não sabe quanto pode gastar",
+  "objetivo": "lead (resposta FESTA)",
+  "cta": "Responda este story com FESTA e eu te mando a planilha do orçamento da confraternização",
+  "teste_do_envio": "Mandaria para o sócio ou para quem está organizando a festa, para fecharem o valor por pessoa antes de reservar o lugar"
+ },
+ "p2": {
+  "formato": "carrossel", "modulo": "Vendas", "fundo": "cloud", "angulo": "educativo",
+  "tema": "Vendas: pedir o WhatsApp do cliente de dezembro no caixa para chamar de volta em janeiro — pela LGPD (art. 6º, I e III) pode, dizendo para que é e pedindo só o necessário",
+  "cliente_ideal": "Dono de loja que recebe muito cliente novo comprando presente em dezembro e quer anotar o contato para vender de novo em janeiro, mas tem medo da LGPD",
+  "objetivo": "salvamento",
+  "cta": "Comente CADASTRO que eu te mando o checklist do cadastro de cliente no caixa",
+  "teste_do_envio": "Mandaria para o gerente ou para quem fica no caixa, para todos pedirem o contato do mesmo jeito em dezembro"
+ },
+ "p3": {
+  "formato": "reel", "modulo": "Estoque", "fundo": "night", "angulo": "dor",
+  "tema": "Estoque: dois lotes do mesmo produto de Natal com validades diferentes — vence primeiro, sai primeiro; vencido na prateleira é impróprio ao consumo (CDC art. 18, § 6º, I) e expor à venda é crime (Lei 8.137/1990, art. 7º, IX)",
+  "cliente_ideal": "Dono de mercado, padaria, loja de presentes ou distribuidora que comprou panetone, chocolate e bebidas para o Natal em mais de uma remessa",
+  "objetivo": "alcance",
+  "cta": "Comente VALIDADE que eu te mando a planilha de validade por lote",
+  "teste_do_envio": "Mandaria para quem repõe a prateleira ou cuida do depósito, para puxarem para a frente o lote que vence antes"
+ },
+ "teste": null
+}

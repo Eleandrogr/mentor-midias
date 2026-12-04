@@ -1,0 +1,81 @@
+{
+ "p1": {
+  "titulo": "Vou fazer a confraternização da equipe. Quanto posso gastar?",
+  "arte": "Vou fazer a confraternização da equipe. / Quanto posso gastar? / Minha conta antes do lugar: Pessoas da equipe 8; Valor por pessoa R$ 80; Total R$ 640 / Valores de exemplo. / Na prática: fecho o valor por pessoa antes de escolher o lugar. / Responda este story com FESTA e eu te mando a planilha do orçamento da confraternização. / Hoje, 12h15, no feed: peço o WhatsApp do cliente no caixa. Posso?",
+  "legendas": {
+   "instagram": {
+    "horario": "08:40",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "facebook": {
+    "horario": "08:45",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "linkedin": null
+  }
+ },
+ "p2": {
+  "titulo": "Peço o WhatsApp do cliente no caixa. Posso?",
+  "arte": null,
+  "legendas": {
+   "instagram": {
+    "horario": "12:15",
+    "hashtags": [
+     "#vendas",
+     "#lgpd",
+     "#varejo",
+     "#pequenasempresas",
+     "#gestao"
+    ],
+    "legenda": "Peço o WhatsApp do cliente no caixa. Posso?\n\nPode, se eu disser para que é e pedir só o necessário.\nA LGPD manda tratar dados para um propósito específico e informado ao cliente.\nE limitar ao mínimo necessário para esse propósito.\nFonte: LGPD (Lei 13.709/2018), art. 6º, I e III — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm\n\nDezembro traz cliente novo, que compra presente e some.\nSem o contato, em janeiro eu não tenho como chamar de volta.\n\nNa prática, meu roteiro no caixa:\n1. Digo para que é: \"Posso te avisar das trocas e promoções pelo WhatsApp?\"\n2. Peço nome e WhatsApp, só\n3. Anoto o que comprou e a data\n4. Guardo num lugar só, não no celular do vendedor\n5. Pediu para sair? Tiro da lista (LGPD, art. 8º, § 5º)\n\nNo Mentor, o cadastro do cliente fica junto da venda, e em janeiro eu filtro quem comprou em dezembro.\n\nComente CADASTRO que eu te mando o checklist do cadastro de cliente no caixa."
+   },
+   "facebook": {
+    "horario": "12:30",
+    "tipo": "reel",
+    "hashtags": [
+     "#vendas"
+    ],
+    "legenda": "Você pede o WhatsApp de quem compra presente na sua loja? Sabe o que a LGPD pede?\n\nA LGPD manda tratar dados para um propósito específico e informado ao cliente, limitado ao mínimo necessário.\nFonte: LGPD (Lei 13.709/2018), art. 6º, I e III — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm\n\nNa prática: diga para que é, peça só nome e WhatsApp e tire da lista quem pedir.\n\nComente CADASTRO que eu te mando o checklist do cadastro de cliente no caixa."
+   },
+   "linkedin": {
+    "horario": "12:45",
+    "hashtags": [
+     "#Vendas",
+     "#PME",
+     "#LGPD"
+    ],
+    "legenda": "Sua loja pede o contato de quem compra presente em dezembro?\n\nDezembro traz cliente novo. Sem o contato, ele não volta em janeiro. E pedir o dado tem regra: a LGPD exige propósito legítimo, específico e informado ao cliente (finalidade) e limita o tratamento ao mínimo necessário (necessidade). O consentimento pode ser revogado a qualquer momento, de forma gratuita e facilitada.\nFonte: LGPD (Lei 13.709/2018), art. 6º, I e III, e art. 8º, § 5º — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm\n\nO roteiro que eu seguiria no caixa:\n1. Dizer para que é o contato\n2. Pedir só nome e WhatsApp\n3. Anotar o que comprou e a data\n4. Guardar num lugar só, não no celular do vendedor\n5. Tirar da lista quem pedir\n\nComente CADASTRO que eu te mando o checklist do cadastro de cliente no caixa."
+   }
+  }
+ },
+ "p3": {
+  "titulo": "Tenho dois lotes de panetone. Qual sai primeiro?",
+  "arte": null,
+  "legendas": {
+   "instagram": {
+    "horario": "18:30",
+    "hashtags": [
+     "#estoque",
+     "#validade",
+     "#varejo",
+     "#pequenasempresas",
+     "#gestao"
+    ],
+    "legenda": "Tenho dois lotes de panetone. Qual sai primeiro?\n\nO que vence primeiro.\nProduto vencido é impróprio ao consumo pelo CDC.\nE ter em depósito para vender ou expor à venda mercadoria imprópria é crime.\nFonte: CDC, art. 18, § 6º, I — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\nLei 8.137/1990, art. 7º, IX — https://www.planalto.gov.br/ccivil_03/leis/l8137.htm\n\nNo exemplo: o lote A vence em 10/01, daqui a 36 dias.\nO lote B vence em 28/02, daqui a 85 dias.\nO A vai para a frente da prateleira. (Valores de exemplo.)\n\nNa prática, toda segunda de dezembro:\n1. Liste os lotes com a validade\n2. O que vence antes vai para a frente\n3. Faltando 30 dias, monte promoção ou kit\n4. Venceu? Tire da prateleira no mesmo dia\n\nNo Mentor, eu vejo o estoque de cada produto e sei o que precisa girar antes de comprar mais.\n\nComente VALIDADE que eu te mando a planilha de validade por lote."
+   },
+   "facebook": {
+    "horario": "18:45",
+    "tipo": "reel",
+    "hashtags": [
+     "#estoque"
+    ],
+    "legenda": "Você sabe qual lote de panetone vence primeiro na sua prateleira?\n\nPelo CDC, produto vencido é impróprio ao consumo. Expor à venda mercadoria imprópria é crime (Lei 8.137/1990, art. 7º, IX).\nFontes: https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm e https://www.planalto.gov.br/ccivil_03/leis/l8137.htm\n\nNa prática: o lote que vence antes vai para a frente; faltando 30 dias, promoção ou kit.\n\nComente VALIDADE que eu te mando a planilha de validade por lote."
+   },
+   "linkedin": null
+  }
+ }
+}

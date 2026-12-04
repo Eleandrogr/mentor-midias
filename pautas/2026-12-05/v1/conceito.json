@@ -1,0 +1,30 @@
+[
+ {"peca": "p1",
+  "big_ideas": {"segura": "Pergunta + dica de 1 passo em texto", "ousada": "Conta pronta da festa em cartão (pessoas × valor = total) com o total em destaque: o orçamento aparece antes do lugar", "estranha": "Story como convite de festa com o preço por pessoa no lugar do endereço", "escolhida": "ousada", "por_que": "a conta pronta entrega a dica em 1 s; o convite falso confunde quem só passa o dedo"},
+  "quebra_de_padrao": "a resposta (o total) aparece antes da dica, em tarja Night sobre o azul",
+  "formato": "story (PNG; 05/12 sem teste)", "fundo_inicial": "blue", "capa": null,
+  "cenas": [{"n": 1, "papel": "pergunta + conta pronta + CTA", "fundo": "blue", "elementos": ["título 'Vou fazer a confraternização da equipe.' (96px) + 'Quanto posso gastar?'", "cartão 'Minha conta antes do lugar': Pessoas 8 / Valor por pessoa R$ 80 / Total R$ 640 (tarja Night) — Valores de exemplo", "Na prática: fecho o valor por pessoa antes de escolher o lugar", "caixa de resposta FESTA + chamada para o carrossel 12h15"]}],
+  "semente_trilha": null},
+ {"peca": "p2",
+  "big_ideas": {"segura": "Capa com pergunta e checklist LGPD", "ousada": "Capa com prévia 'Vendas de dezembro 100% × Com contato anotado 15%' (exemplo): o cliente que some em janeiro aparece na barra curta", "estranha": "Capa como comanda de caixa com o campo WhatsApp riscado", "escolhida": "ousada", "por_que": "a barra curta mostra a venda perdida de janeiro sem número gigante; a comanda precisaria de foto"},
+  "quebra_de_padrao": "slide 2 dá a resposta primeiro ('Pode, se disser para quê') antes de explicar a lei",
+  "formato": "carrossel", "fundo_inicial": "cloud",
+  "capa": {"fundo": "cloud", "titulo": "Peço o WhatsApp do cliente no caixa. Posso?", "apoio": "Quem compra presente some em janeiro (exemplo).", "previa": {"tipo": "barras", "series": [{"rotulo": "Vendas de dezembro", "valor": 100}, {"rotulo": "Com contato anotado", "valor": 15, "destaque": true}], "sufixo": "%"}, "chamada": "Arraste para ver o que a LGPD pede"},
+  "cenas": [
+   {"n": 2, "papel": "resposta + fonte", "fundo": "night", "dur": 5.5, "elementos": ["selo 'A resposta primeiro'", "'Pode, se disser para quê' (palavras)", "cartão Finalidade: propósito específico e informado ao cliente", "cartão Cyan Necessidade: só o mínimo para isso", "Fonte: LGPD (Lei 13.709/2018), art. 6º, I e III"]},
+   {"n": 3, "papel": "o que pedir × o que não pedir", "fundo": "blue", "dur": 5.5, "elementos": ["'Peça só o que vai usar'", "lado a lado: Peço (nome, WhatsApp, o que comprou) × Não peço sem motivo (CPF, endereço, nascimento)", "Pediu para sair? Saiu da lista.", "Fonte: LGPD, art. 6º, III e art. 8º, § 5º"]},
+   {"n": 4, "papel": "checklist que vale salvar", "fundo": "cloud", "elementos": ["Meu roteiro do cadastro no caixa: 5 passos"]},
+   {"n": 5, "papel": "CTA", "fundo": "blue", "elementos": ["Comente CADASTRO"]}],
+  "semente_trilha": 3392},
+ {"peca": "p3",
+  "big_ideas": {"segura": "Regra 'vence primeiro, sai primeiro' em texto com 4 passos", "ousada": "Dois lotes lado a lado: a barra de dias do lote A esvazia até zerar e o produto 'vence na prateleira'", "estranha": "Panetone com contagem regressiva estilo Réveillon", "escolhida": "ousada", "por_que": "o esvaziamento mostra o prazo acabando sem número gigante; a contagem de Réveillon dilui a mensagem legal"},
+  "quebra_de_padrao": "a lei entra na 2ª cena, antes da conta, com 'Na prateleira já conta' carimbado",
+  "formato": "reel", "fundo_inicial": "night", "capa": null,
+  "cenas": [
+   {"n": 1, "papel": "gancho", "fundo": "night", "dur": 3.2, "camera": "aproxima", "elementos": ["'Tenho dois lotes de panetone.' (palavras, in -0.7)", "cartões Lote A: chegou em outubro, vence 10/01 / Lote B: chegou ontem, vence 28/02", "tag Cyan 'Qual sai primeiro?' (pulsa)", "Valores de exemplo"]},
+   {"n": 2, "papel": "lei + fonte", "fundo": "blue", "dur": 3.8, "trans": "empurra", "elementos": ["'Vencido é impróprio ao consumo'", "selo Night 'Na prateleira já conta' (pulsa)", "Expor à venda já é crime", "Fonte: CDC, art. 18, § 6º, I; Lei 8.137/1990, art. 7º, IX"]},
+   {"n": 3, "papel": "conta dos dias", "fundo": "cloud", "dur": 3.8, "trans": "mascara", "elementos": ["'Vence primeiro, sai primeiro'", "barras: Lote A 36 dias (Blue, esvazia) × Lote B 85 dias (cinza)", "A vence antes: vai para a frente da prateleira"]},
+   {"n": 4, "papel": "na prática", "fundo": "night", "dur": 3.8, "trans": "sobe", "elementos": ["4 passos com número Cyan"]},
+   {"n": 5, "papel": "CTA", "fundo": "cloud", "dur": 2.8, "trans": "zoom", "elementos": ["Comente VALIDADE"]}],
+  "semente_trilha": 3393}
+]

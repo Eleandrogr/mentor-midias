@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Peço o WhatsApp do cliente no caixa. Posso?",
+ "apoio": "Quem compra presente some em janeiro (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Vendas de dezembro",
+    "valor": 100
+   },
+   {
+    "rotulo": "Com contato anotado",
+    "valor": 15,
+    "destaque": true
+   }
+  ],
+  "sufixo": "%"
+ },
+ "chamada": "Arraste para ver o que a LGPD pede"
+}
