@@ -114,6 +114,8 @@ def mixar(seg: float, eventos: list, semente: int = 0) -> np.ndarray:
         ultimo[tipo] = e["t"]
         s = EFEITOS[tipo](rng)
         ini = int(e["t"] * SR)
+        if ini < 0:  # evento antes do quadro 0 (data-in negativo): sem efeito
+            continue
         if ini >= n:
             continue
         m = min(len(s), n - ini)

@@ -1,0 +1,64 @@
+[
+ {
+  "peca": "p2",
+  "dado": "Pagamento das férias até 2 dias antes do início",
+  "fonte": "CLT (Decreto-Lei 5.452/1943), art. 145",
+  "frase": "O pagamento da remuneração das férias e, se for o caso, o do abono referido no art. 143 serão efetuados até 2 (dois) dias antes do início do respectivo período.",
+  "url": "https://planalto.gov.br/cciviL_03/Decreto-Lei/Del5452compilado.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p2",
+  "dado": "Férias com pelo menos 1/3 a mais do que o salário normal",
+  "fonte": "Constituição Federal, art. 7º, XVII",
+  "frase": "gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p2",
+  "dado": "Aviso das férias por escrito com 30 dias",
+  "fonte": "CLT, art. 135",
+  "frase": "A concessão das férias será participada, por escrito, ao empregado, com antecedência de, no mínimo, 30 (trinta) dias.",
+  "url": "https://planalto.gov.br/cciviL_03/Decreto-Lei/Del5452compilado.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p2",
+  "dado": "Salário R$ 2.400; férias de 30 dias = R$ 2.400 + R$ 800 = R$ 3.200",
+  "fonte": "exemplo (valores brutos, sem descontos)",
+  "frase": "valores de exemplo",
+  "url": null
+ },
+ {
+  "peca": "p3",
+  "dado": "Prazo para reclamar de vício aparente: 30 dias (serviço não durável) e 90 dias (serviço durável)",
+  "fonte": "CDC (Lei 8.078/1990), art. 26, I e II",
+  "frase": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em: I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p3",
+  "dado": "Prazo conta do término da execução do serviço; vício oculto conta de quando aparece",
+  "fonte": "CDC, art. 26, §§ 1º e 3º",
+  "frase": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços.",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p3",
+  "dado": "Garantia contratual é complementar à legal e conferida por termo escrito",
+  "fonte": "CDC, art. 50",
+  "frase": "A garantia contratual é complementar à legal e será conferida mediante termo escrito.",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "conferido_em": "2026-12-05"
+ },
+ {
+  "peca": "p3",
+  "dado": "Serviço terminado em 10/12; 90 dias vão até 10/03",
+  "fonte": "exemplo (21 + 31 + 28 + 10 = 90 dias)",
+  "frase": "valores de exemplo",
+  "url": null
+ }
+]

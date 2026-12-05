@@ -1,0 +1,40 @@
+{
+ "contexto": "05/12: story blue Pessoas, carrossel cloud Vendas, reel night Estoque (último post previsto 05/12 18:30 night → 06/12 abre em blue). Carrossel e reel fora de Vendas e Estoque → Financeiro e Contratos. Story em Estoque com tema novo (recebimento). 05/12 sem teste → 06/12 é teste: 5º e último story em vídeo. Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizado usado: story acima do carrossel em 19 de 19 dias com 24h+ (regra média): story diário com CTA de resposta e chamada para o carrossel.",
+ "p1": {
+  "formato": "story",
+  "modulo": "Estoque",
+  "fundo": "blue",
+  "angulo": "educativo (mini-dica de 1 passo)",
+  "tema": "Estoque: mercadoria do Natal chegando — conferir volumes e itens com a nota antes de assinar o canhoto",
+  "cliente_ideal": "Dono de loja, mercado ou distribuidora que recebe várias entregas por semana em dezembro e assina o canhoto sem conferir na correria",
+  "objetivo": "lead (resposta RECEBER)",
+  "cta": "Responda este story com RECEBER e eu te mando o checklist de recebimento de mercadoria",
+  "teste_do_envio": "Mandaria para quem recebe as entregas no balcão ou no depósito, para todos conferirem do mesmo jeito antes de assinar"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "modulo": "Financeiro",
+  "fundo": "cloud",
+  "angulo": "educativo",
+  "tema": "Financeiro: férias de janeiro no caixa — pagas até 2 dias antes do início (CLT art. 145), salário + 1/3 (Constituição art. 7º, XVII), aviso por escrito com 30 dias (CLT art. 135)",
+  "cliente_ideal": "Dono de comércio, clínica ou serviço com funcionários que vão tirar férias em janeiro e que paga o salário no começo do mês",
+  "objetivo": "salvamento",
+  "cta": "Comente FÉRIAS que eu te mando a planilha do caixa das férias de janeiro",
+  "teste_do_envio": "Mandaria para o contador ou para quem cuida da folha, para fecharem hoje as datas e os valores das férias de janeiro"
+ },
+ "p3": {
+  "formato": "reel",
+  "modulo": "Contratos",
+  "fundo": "night",
+  "angulo": "dor",
+  "tema": "Contratos: serviço entregue em dezembro, cliente reclama em março — prazo para reclamar de vício aparente é 30 dias (serviço não durável) ou 90 dias (durável), contado do fim do serviço (CDC art. 26); garantia contratual por termo escrito (CDC art. 50)",
+  "cliente_ideal": "Dono de empresa de serviço (instalação, manutenção, reforma, assistência técnica) que fecha muitos serviços em dezembro e não entrega termo de garantia",
+  "objetivo": "alcance",
+  "cta": "Comente GARANTIA que eu te mando o modelo de termo de garantia",
+  "teste_do_envio": "Mandaria para o sócio ou para o técnico que entrega o serviço, para passarem a entregar o termo de garantia assinado"
+ },
+ "teste": {
+  "peca": "p1",
+  "descricao": "Teste 5/5: story em vídeo de 8 a 12 s (palavras entrando e som desde o quadro 0) × base de stories PNG (média 17,9 com 24h+). Placar até aqui: 1 acima × 2 abaixo com 24h+, 4º abaixo (preliminar). Veredito na leitura de 08/12."
+ }
+}

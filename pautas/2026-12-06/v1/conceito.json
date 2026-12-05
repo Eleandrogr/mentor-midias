@@ -1,0 +1,123 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Checklist de recebimento em 3 itens",
+   "ousada": "Canhoto gigante com o campo de assinatura vazio e o carimbo 'Assinei sem contar' batendo em cima",
+   "estranha": "O entregador indo embora enquanto as caixas se contam sozinhas",
+   "escolhida": "ousada",
+   "por_que": "o canhoto é o objeto que todo dono reconhece; a segura não para o dedo e a estranha pede gente real que não temos"
+  },
+  "quebra_de_padrao": "carimbo inclinado batendo sobre o canhoto (impacto) no 1º segundo",
+  "formato": "story vídeo 10,9 s",
+  "fundo_inicial": "blue",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "blue",
+    "dur": 3.6
+   },
+   {
+    "n": 2,
+    "papel": "1 regra em 3 passos",
+    "fundo": "cloud",
+    "dur": 3.9
+   },
+   {
+    "n": 3,
+    "papel": "CTA de resposta + chamada para o carrossel",
+    "fundo": "blue",
+    "dur": 3.4
+   }
+  ],
+  "semente_trilha": 3401
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Lista de prazos das férias",
+   "ousada": "Duas barras do começo de janeiro: salário de dezembro e férias + 1/3 saindo do caixa na mesma semana",
+   "estranha": "Calendário de janeiro com o dia 1 em chamas",
+   "escolhida": "ousada",
+   "por_que": "mostra a tensão de caixa com gráfico (regra do manual); a estranha não ensina nada"
+  },
+  "quebra_de_padrao": "slide 2 com a resposta antes da pergunta ('A regra primeiro')",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Vou dar férias em janeiro. O dinheiro já está separado?",
+   "apoio": "Começo de janeiro, 1 funcionário (exemplo, valores brutos).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Salário do mês (R$)",
+      "valor": 2400
+     },
+     {
+      "rotulo": "Férias + 1/3 (R$)",
+      "valor": 3200,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para ver a regra e a conta"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras)",
+   "s2 night animado: regra + fonte",
+   "s3 blue animado: conta de 1 funcionário (exemplo)",
+   "s4 cloud estático: roteiro de 5 passos (salvar)",
+   "s5 blue estático: CTA FÉRIAS"
+  ],
+  "semente_trilha": 3402
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Prazos do CDC em tela",
+   "ousada": "Linha do tempo de dezembro a março com o '90 dias' sangrando para fora do quadro e o ponto da reclamação caindo dentro do prazo",
+   "estranha": "Cliente ligando em março como cena de terror",
+   "escolhida": "ousada",
+   "por_que": "a linha do tempo deixa a regra visível em 1 segundo; a estranha exige atuação"
+  },
+  "quebra_de_padrao": "'90' gigante decorativo sangrando para fora do quadro (classe livre) na cena da regra",
+  "formato": "reel 17,4 s",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "night",
+    "dur": 3.2
+   },
+   {
+    "n": 2,
+    "papel": "dado + fonte",
+    "fundo": "blue",
+    "dur": 3.8
+   },
+   {
+    "n": 3,
+    "papel": "linha do tempo (exemplo)",
+    "fundo": "cloud",
+    "dur": 3.8
+   },
+   {
+    "n": 4,
+    "papel": "na prática",
+    "fundo": "night",
+    "dur": 3.8
+   },
+   {
+    "n": 5,
+    "papel": "CTA",
+    "fundo": "cloud",
+    "dur": 2.8
+   }
+  ],
+  "semente_trilha": 3403
+ }
+]
