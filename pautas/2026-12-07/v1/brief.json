@@ -1,0 +1,37 @@
+{
+ "contexto": "06/12: story blue Estoque, carrossel cloud Financeiro, reel night Contratos (último post previsto 06/12 18:30 night → 07/12 abre em blue). Carrossel e reel fora de Financeiro e Contratos → Vendas e Pessoas. Story em Financeiro com tema novo (conferência do cartão). 06/12 foi teste (5º story em vídeo) → 07/12 sem teste; story volta ao PNG (placar do vídeo 1 acima × 3 abaixo com 24h+). Segunda-feira: pedir 2 vídeos de gente real. Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizado usado: story acima do carrossel em 20 de 20 dias com 24h+ (regra média): story diário com CTA de resposta e chamada para o carrossel.",
+ "p1": {
+  "formato": "story",
+  "modulo": "Financeiro",
+  "fundo": "blue",
+  "angulo": "educativo (mini-dica de 1 passo)",
+  "tema": "Financeiro: segunda-feira, conferir se as vendas no cartão do fim de semana bateram com a maquininha e com a data prevista no extrato",
+  "cliente_ideal": "Dono de loja, restaurante ou serviço que vendeu muito no cartão no fim de semana de dezembro e só olha o saldo do banco, sem conferir venda por venda",
+  "objetivo": "lead (resposta CARTÃO)",
+  "cta": "Responda este story com CARTÃO e eu te mando o checklist de conferência das vendas no cartão",
+  "teste_do_envio": "Mandaria para quem fecha o caixa ou para o sócio que cuida do banco, para conferirem juntos toda segunda"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "modulo": "Vendas",
+  "fundo": "cloud",
+  "angulo": "educativo",
+  "tema": "Vendas: vale-presente de Natal — o que está escrito no vale obriga a loja (CDC arts. 30 e 35); o dinheiro entra em dezembro, mas a mercadoria sai depois; controle por número, validade e saldo",
+  "cliente_ideal": "Dono de loja de roupa, calçado, presente ou serviço (salão, clínica de estética) que vai vender vale-presente no Natal e controla em papel solto ou no caderno",
+  "objetivo": "salvamento",
+  "cta": "Comente VALE que eu te mando a planilha de controle de vale-presente",
+  "teste_do_envio": "Mandaria para quem fica no caixa, para todos venderem e darem baixa nos vales do mesmo jeito"
+ },
+ "p3": {
+  "formato": "reel",
+  "modulo": "Pessoas",
+  "fundo": "night",
+  "angulo": "dor",
+  "tema": "Pessoas: loja aberta até 23h no Natal — depois das 22h é trabalho noturno: adicional de pelo menos 20% e hora de 52 min 30 s (CLT art. 73, caput e §§ 1º e 2º)",
+  "cliente_ideal": "Dono de comércio que estende o horário em dezembro e monta a escala sem separar quem fica depois das 22h",
+  "objetivo": "alcance",
+  "cta": "Comente NOTURNO que eu te mando a planilha da hora noturna",
+  "teste_do_envio": "Mandaria para o gerente que monta a escala e para o contador, para a folha de dezembro já sair com o adicional"
+ },
+ "teste": null
+}

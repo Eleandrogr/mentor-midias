@@ -1,0 +1,59 @@
+[
+ {
+  "peca": "p2",
+  "dado": "O que está escrito no vale (informação precisa) obriga a loja e integra o contrato",
+  "fonte": "CDC (Lei 8.078/1990), art. 30",
+  "frase": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação [...] obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado.",
+  "url": "https://planalto.gov.br/ccivil_03/leis/L8078compilado.htm",
+  "conferido_em": "2026-12-06"
+ },
+ {
+  "peca": "p2",
+  "dado": "Se a loja recusar cumprir a oferta, o cliente pode exigir o cumprimento",
+  "fonte": "CDC, art. 35, I",
+  "frase": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;",
+  "url": "https://planalto.gov.br/ccivil_03/leis/L8078compilado.htm",
+  "conferido_em": "2026-12-06"
+ },
+ {
+  "peca": "p2",
+  "dado": "Vales vendidos R$ 3.000; trocados em dezembro R$ 900; mercadoria ainda a entregar R$ 2.100",
+  "fonte": "exemplo",
+  "frase": "valores de exemplo",
+  "url": null
+ },
+ {
+  "peca": "p3",
+  "dado": "Trabalho noturno: acréscimo de pelo menos 20% sobre a hora diurna",
+  "fonte": "CLT (Decreto-Lei 5.452/1943), art. 73, caput (redação do Decreto-Lei 9.666/1946)",
+  "frase": "sua remuneração terá um acréscimo de 20 % (vinte por cento), pelo menos, sobre a hora diurna.",
+  "url": "https://legis.senado.leg.br/norma/534706/publicacao/15638875",
+  "url_texto_vigente": "https://www.legjur.com/legislacao/art/dcl_00054521943-73",
+  "conferido_em": "2026-12-06"
+ },
+ {
+  "peca": "p3",
+  "dado": "Hora noturna = 52 minutos e 30 segundos",
+  "fonte": "CLT, art. 73, § 1º",
+  "frase": "A hora do trabalho noturno será computada como de 52 minutos e 30 segundos.",
+  "url": "https://legis.senado.leg.br/norma/534706/publicacao/15638875",
+  "url_texto_vigente": "https://www.legjur.com/legislacao/art/dcl_00054521943-73",
+  "conferido_em": "2026-12-06"
+ },
+ {
+  "peca": "p3",
+  "dado": "Noturno = das 22h de um dia às 5h do dia seguinte",
+  "fonte": "CLT, art. 73, § 2º",
+  "frase": "Considera-se noturno, para os efeitos deste artigo, o trabalho executado entre as 22 horas de um dia e as 5 horas do dia seguinte.",
+  "url": "https://legis.senado.leg.br/norma/534706/publicacao/15638875",
+  "url_texto_vigente": "https://www.legjur.com/legislacao/art/dcl_00054521943-73",
+  "conferido_em": "2026-12-06"
+ },
+ {
+  "peca": "p3",
+  "dado": "Hora de R$ 10 → hora noturna R$ 12; 22h às 23h = 60 ÷ 52,5 = 1,14 hora noturna → R$ 13,71",
+  "fonte": "exemplo (valores brutos, sem descontos)",
+  "frase": "valores de exemplo; 1,142857 × 12 = 13,714",
+  "url": null
+ }
+]

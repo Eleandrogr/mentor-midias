@@ -1,0 +1,110 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista de 3 passos da conferência do cartão",
+   "ousada": "Comprovante da maquininha comparado com o extrato, com um carimbo 'Bateu?' em cima do total",
+   "estranha": "Maquininha falando com o extrato do banco num chat",
+   "escolhida": "ousada",
+   "por_que": "o comprovante e o extrato lado a lado são objetos que o dono reconhece; a estranha pede texto demais para um story"
+  },
+  "quebra_de_padrao": "selo 'Bateu?' inclinado sobre o cartão de conferência",
+  "formato": "story PNG",
+  "fundo_inicial": "blue",
+  "elementos": [
+   "logo sobre azul 64px",
+   "pergunta em 1ª pessoa 90px",
+   "cartão claro com 3 passos (maquininha × extrato × taxa e data)",
+   "Na prática",
+   "bloco de resposta CARTÃO + chamada para o carrossel das 12h15"
+  ],
+  "semente_trilha": null
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Checklist de controle de vale-presente",
+   "ousada": "Duas barras: vales vendidos em dezembro × trocados até 31/12, com a diferença virando 'mercadoria que eu ainda devo'",
+   "estranha": "Vale-presente como nota promissória gigante assinada pela loja",
+   "escolhida": "ousada",
+   "por_que": "mostra a tensão (dinheiro entrou, mercadoria ainda vai sair) com gráfico, como pede o manual; a estranha confunde o público"
+  },
+  "quebra_de_padrao": "slide 2 com a resposta antes da pergunta ('A regra primeiro')",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Vou vender vale-presente no Natal. Como eu controlo?",
+   "apoio": "Dezembro, vales vendidos × já trocados (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Vales vendidos (R$)",
+      "valor": 3000,
+      "destaque": true
+     },
+     {
+      "rotulo": "Já trocados (R$)",
+      "valor": 900
+     }
+    ]
+   },
+   "chamada": "Arraste para ver a regra e o controle"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras)",
+   "s2 night animado: regra + fonte (CDC arts. 30 e 35)",
+   "s3 blue animado: conta vendido × trocado = R$ 2.100 em mercadoria (exemplo)",
+   "s4 cloud estático: controle em 5 passos (salvar)",
+   "s5 blue estático: CTA VALE"
+  ],
+  "semente_trilha": 3412
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Regra do art. 73 em tela",
+   "ousada": "Relógio passando das 22h e a hora 'encolhendo' para 52 min 30 s, com a barra do custo crescendo",
+   "estranha": "Funcionário virando lobisomem às 22h",
+   "escolhida": "ousada",
+   "por_que": "a hora que encolhe é a ideia que surpreende e explica a conta; a estranha distrai do cálculo"
+  },
+  "quebra_de_padrao": "'22h' gigante decorativo sangrando para fora do quadro (classe livre) na cena da regra",
+  "formato": "reel ~17 s",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "night",
+    "dur": 3.2
+   },
+   {
+    "n": 2,
+    "papel": "regra + fonte",
+    "fundo": "blue",
+    "dur": 3.8
+   },
+   {
+    "n": 3,
+    "papel": "conta de 1 hora (exemplo)",
+    "fundo": "cloud",
+    "dur": 3.8
+   },
+   {
+    "n": 4,
+    "papel": "na prática",
+    "fundo": "night",
+    "dur": 3.6
+   },
+   {
+    "n": 5,
+    "papel": "CTA",
+    "fundo": "blue",
+    "dur": 2.8
+   }
+  ],
+  "semente_trilha": 3413
+ }
+]

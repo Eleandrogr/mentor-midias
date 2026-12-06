@@ -1,0 +1,13 @@
+{
+ "fundo": "cloud",
+ "titulo": "Vou vender vale-presente no Natal. Como eu controlo?",
+ "apoio": "Dezembro, vales vendidos × já trocados (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {"rotulo": "Vales vendidos (R$)", "valor": 3000, "destaque": true},
+   {"rotulo": "Já trocados até 31/12 (R$)", "valor": 900}
+  ]
+ },
+ "chamada": "Arraste para ver a regra e o controle"
+}
