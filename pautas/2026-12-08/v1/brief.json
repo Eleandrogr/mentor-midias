@@ -1,0 +1,22 @@
+{
+ "contexto": "07/12: story blue Financeiro, carrossel cloud Vendas, reel night Pessoas (último post previsto 07/12 18:30 night → 08/12 abre em blue). Carrossel e reel fora de Vendas e Pessoas → Financeiro e Estoque. Story em Vendas com tema novo (10 mais vendidos × estoque até o dia 24). 07/12 sem teste → 08/12 é dia de teste: reel curto de 10 a 12 s (sugestão do analista após o teste do story em vídeo ser fechado e descartado em 07/12 com 2 acima × 3 abaixo). Story em PNG (padrão confirmado). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizado usado: story acima do carrossel em 21 de 21 dias com 24h+ (regra média): story diário com CTA de resposta e chamada para o carrossel.",
+ "p1": {"formato": "story", "modulo": "Vendas", "fundo": "blue", "angulo": "educativo (mini-dica de 1 passo)",
+  "tema": "Vendas: na 2ª semana de dezembro, listar os 10 produtos que mais venderam e ver se o estoque de cada um chega até o dia 24",
+  "cliente_ideal": "Dono de loja de presentes, roupas, utilidades ou mercadinho que está vendendo mais em dezembro e só descobre que um campeão acabou quando o cliente pede",
+  "objetivo": "lead (resposta TOP10)",
+  "cta": "Responda este story com TOP10 e eu te mando a planilha dos 10 mais vendidos × estoque",
+  "teste_do_envio": "Mandaria para quem faz as compras ou para o gerente da loja, para fecharem o pedido de Natal pela lista"},
+ "p2": {"formato": "carrossel", "modulo": "Financeiro", "fundo": "cloud", "angulo": "educativo",
+  "tema": "Financeiro (contas a receber): cliente que comprou a prazo em dezembro e atrasou — cobrar pode, expor não (CDC art. 42); cobrou a mais, devolve em dobro (art. 42, parágrafo único); cobrança escrita com nome, endereço e CNPJ (art. 42-A)",
+  "cliente_ideal": "Dono de loja, oficina ou prestador de serviço que vende a prazo, no fiado ou no boleto próprio, e cobra pelo WhatsApp sem um roteiro",
+  "objetivo": "salvamento",
+  "cta": "Comente COBRANÇA que eu te mando o modelo de mensagens de cobrança",
+  "teste_do_envio": "Mandaria para quem cuida do contas a receber ou para o vendedor que cobra pelo WhatsApp, para todos cobrarem do mesmo jeito"},
+ "p3": {"formato": "reel", "modulo": "Estoque", "fundo": "night", "angulo": "dor",
+  "tema": "Estoque: o sistema mostra estoque negativo (−3) — vendi o que não tenho porque uma entrada não foi lançada; achar a nota, lançar e contar a prateleira",
+  "cliente_ideal": "Dono de comércio que já usa planilha ou sistema de estoque, recebe muita mercadoria em dezembro e deixa nota de entrada para lançar depois",
+  "objetivo": "alcance",
+  "cta": "Comente NEGATIVO que eu te mando o checklist do estoque negativo",
+  "teste_do_envio": "Mandaria para o estoquista ou para quem lança as notas, para lançarem a entrada no dia em que a mercadoria chega"},
+ "teste": {"peca": "p3", "descricao": "Teste 1/5: reel curto de 10 a 12 s (4 cenas, estoque esvaziando e contador indo a −3 no quadro 0) × reels de ~17 s (alcance 1 a 4; tempo médio 11% a 37%). Mede tempo médio assistido (meta ≥ 40%) e alcance."}
+}

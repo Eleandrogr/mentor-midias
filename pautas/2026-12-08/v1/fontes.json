@@ -1,0 +1,58 @@
+[
+ {
+  "peca": "p2",
+  "dado": "Na cobrança, o consumidor inadimplente não pode ser exposto a ridículo nem a constrangimento ou ameaça",
+  "valor": null,
+  "fonte": "CDC (Lei 8.078/1990), art. 42, caput",
+  "ano": 1990,
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "trecho": "Na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça.",
+  "conferido_em": "2026-12-07"
+ },
+ {
+  "peca": "p2",
+  "dado": "Cobrado em quantia indevida, o consumidor recebe em dobro o que pagou a mais, salvo engano justificável",
+  "valor": "dobro",
+  "fonte": "CDC, art. 42, parágrafo único",
+  "ano": 1990,
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável.",
+  "conferido_em": "2026-12-07"
+ },
+ {
+  "peca": "p2",
+  "dado": "Documento de cobrança traz nome, endereço e CPF/CNPJ do fornecedor",
+  "valor": null,
+  "fonte": "CDC, art. 42-A (incluído pela Lei 12.039/2009)",
+  "ano": 2009,
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12039.htm",
+  "trecho": "Em todos os documentos de cobrança de débitos apresentados ao consumidor, deverão constar o nome, o endereço e o número de inscrição no CPF ou no CNPJ do fornecedor do produto ou serviço correspondente.",
+  "conferido_em": "2026-12-07"
+ },
+ {
+  "peca": "p2",
+  "dado": "Cobrar com ameaça, constrangimento ou exposição ao ridículo é crime: detenção de 3 meses a 1 ano e multa",
+  "valor": null,
+  "fonte": "CDC, art. 71",
+  "ano": 1990,
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral [...] ou qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo [...] Pena Detenção de três meses a um ano e multa.",
+  "conferido_em": "2026-12-07"
+ },
+ {
+  "peca": "p2",
+  "dado": "Vendido a prazo em dezembro R$ 4.000; recebido R$ 2.800; cobrado a mais R$ 150 → devolve R$ 300",
+  "valor": null,
+  "fonte": "exemplo",
+  "url": null,
+  "trecho": "valores de exemplo; 150 × 2 = 300"
+ },
+ {
+  "peca": "p3",
+  "dado": "Estoque no sistema: −3 panetones (exemplo)",
+  "valor": null,
+  "fonte": "exemplo",
+  "url": null,
+  "trecho": "valores de exemplo"
+ }
+]

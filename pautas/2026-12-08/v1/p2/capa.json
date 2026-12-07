@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Cliente ficou devendo em dezembro. Como eu cobro?",
+ "apoio": "Dezembro, vendido a prazo × já recebido (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Vendido a prazo (R$)",
+    "valor": 4000,
+    "destaque": true
+   },
+   {
+    "rotulo": "Já recebido (R$)",
+    "valor": 2800
+   }
+  ]
+ },
+ "chamada": "Arraste para ver o que pode e o que não pode"
+}

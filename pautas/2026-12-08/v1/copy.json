@@ -1,0 +1,84 @@
+{
+ "p1": {
+  "arte": "Quais 10 produtos eu mais vendi esta semana? / Tem estoque até o Natal? / Minha lista de terça: 1 Puxo os 10 mais vendidos da semana; 2 Anoto o estoque de cada um ao lado; 3 Divido o estoque pela venda da semana / selo Dá até o dia 24? / Na prática: o que não chega ao dia 24, eu peço hoje. / Responda este story com TOP10 e eu te mando a planilha dos 10 mais vendidos × estoque. / Hoje, 12h15, no feed: cliente ficou devendo em dezembro.",
+  "redes": {
+   "instagram": {
+    "horario": "08:40",
+    "tipo": "story",
+    "legenda": "",
+    "hashtags": []
+   },
+   "facebook": {
+    "horario": "08:45",
+    "tipo": "story",
+    "legenda": "",
+    "hashtags": []
+   },
+   "linkedin": null
+  }
+ },
+ "p2": {
+  "redes": {
+   "instagram": {
+    "horario": "12:15",
+    "legenda": "Cliente ficou devendo em dezembro. Como eu cobro sem me complicar?\n\nCobrar pode. Expor, não.\nNa cobrança, o CDC proíbe expor o cliente ao ridículo, constranger ou ameaçar.\nE cobrar com ameaça ou constrangimento é crime.\nFonte: CDC, arts. 42 e 71 — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\n\nCobrou a mais e o cliente pagou?\nEle tem direito ao dobro do que pagou em excesso, salvo engano justificável (art. 42, parágrafo único).\nNo exemplo: cobrei R$ 150 a mais → devolvo R$ 300. (Valores de exemplo.)\n\nNa prática, antes de cobrar:\n1. Confiro o valor: parcela, vencimento e o que já pagou\n2. Mando só para o cliente, nunca no grupo\n3. Ponho nome, endereço e CNPJ na cobrança escrita (art. 42-A)\n4. Proponho data ou parcelas por escrito\n5. Dou recibo e baixo a conta no mesmo dia\n\nRegras do CDC: valem na cobrança do consumidor.\n\nNo Mentor, cada venda a prazo vira conta a receber com vencimento, e eu vejo quem está em atraso sem procurar no caderno.\n\nComente COBRANÇA que eu te mando o modelo de mensagens de cobrança.",
+    "hashtags": [
+     "#contasareceber",
+     "#fluxodecaixa",
+     "#cdc",
+     "#pequenasempresas",
+     "#gestao"
+    ]
+   },
+   "facebook": {
+    "horario": "12:30",
+    "tipo": "reel",
+    "legenda": "Você vende a prazo? Como cobra quem atrasou em dezembro?\n\nPelo CDC, na cobrança o cliente não pode ser exposto ao ridículo, constrangido ou ameaçado. Cobrou a mais e ele pagou? Devolve em dobro, salvo engano justificável.\nFonte: CDC, art. 42 — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\n\nNa prática: confira o valor, cobre só com o cliente e coloque nome, endereço e CNPJ na cobrança escrita.\n\nComente COBRANÇA que eu te mando o modelo de mensagens de cobrança.",
+    "hashtags": [
+     "#contasareceber"
+    ]
+   },
+   "linkedin": {
+    "horario": "12:45",
+    "legenda": "Quem cobra os clientes em atraso na sua empresa, e com qual roteiro?\n\nO CDC proíbe, na cobrança de débitos, expor o consumidor inadimplente ao ridículo ou submetê-lo a constrangimento ou ameaça (art. 42). Quem cobra quantia indevida devolve em dobro o que foi pago em excesso, salvo engano justificável (art. 42, parágrafo único). E todo documento de cobrança deve trazer nome, endereço e CPF ou CNPJ do fornecedor (art. 42-A).\nFonte: CDC — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\n\nExemplo: R$ 150 cobrados a mais, já pagos, viram devolução de R$ 300. (Valor de exemplo.)\n\nO roteiro que eu seguiria:\n1. Conferir valor e vencimento antes de cobrar\n2. Cobrar só com o cliente, em particular\n3. Identificar a empresa em toda cobrança escrita\n4. Registrar por escrito o acordo de data ou parcelas\n5. Dar recibo e baixar a conta no mesmo dia\n\nComente COBRANÇA que eu te mando o modelo de mensagens de cobrança.",
+    "hashtags": [
+     "#GestaoFinanceira",
+     "#PME",
+     "#ContasAReceber"
+    ]
+   }
+  }
+ },
+ "p3": {
+  "redes": {
+   "instagram": {
+    "horario": "18:30",
+    "legenda": "O sistema diz que tenho −3 panetones. Como vendi o que não tenho?\n\nUma causa comum: a entrada não foi lançada.\nNota que ficou na gaveta.\nVenda lançada no produto errado.\nTroca que não voltou ao estoque.\n(Situação de exemplo.)\n\nNa prática, hoje:\n1. Liste os itens com saldo negativo\n2. Ache a nota de entrada de cada um\n3. Lance a entrada e conte a prateleira\n4. Combine: nota lançada no dia em que a mercadoria chega\n\nNo Mentor, a entrada da nota soma no estoque e cada venda baixa na hora, então o negativo aparece logo e eu sei onde procurar.\n\nComente NEGATIVO que eu te mando o checklist do estoque negativo.",
+    "hashtags": [
+     "#estoque",
+     "#controledeestoque",
+     "#varejo",
+     "#pequenasempresas",
+     "#gestao"
+    ]
+   },
+   "facebook": {
+    "horario": "18:45",
+    "tipo": "reel",
+    "legenda": "O seu sistema já mostrou estoque negativo? Sabe por quê?\n\nUma causa comum: a entrada não foi lançada. Nota na gaveta, venda no produto errado, troca que não voltou ao estoque.\n\nNa prática: liste os itens negativos, ache a nota, lance e conte a prateleira.\n\nComente NEGATIVO que eu te mando o checklist do estoque negativo.",
+    "hashtags": [
+     "#estoque"
+    ]
+   },
+   "linkedin": null
+  }
+ },
+ "confirme": [
+  "Story: 'Minha lista de terça' e 'o que não chega ao dia 24, eu peço hoje' na sua voz. Alternativa: 'A lista de terça' e 'o que não chega ao dia 24, peça hoje'.",
+  "Carrossel: 'Cliente ficou devendo em dezembro. Como eu cobro?' e 'Minha cobrança em 5 passos' na sua voz (exemplo R$ 4.000 a prazo, R$ 2.800 recebido; R$ 150 cobrados a mais → R$ 300). Alternativa: 'Seu cliente ficou devendo em dezembro? Como cobrar?' e 'Cobrança em 5 passos'.",
+  "Carrossel (legenda IG): 'No Mentor, cada venda a prazo vira conta a receber com vencimento, e eu vejo quem está em atraso.' O Mentor faz isso? Se não, apague a linha ou troque por 'No Mentor, lanço o contas a receber com a data de vencimento.'",
+  "Carrossel: os arts. 42, 42-A e 71 do CDC valem para cobrança de consumidor (a legenda IG avisa). Tratar a mensagem de WhatsApp como 'documento de cobrança' (art. 42-A) é leitura cautelosa; se preferir, troque o passo 3 por 'Me identifico com o nome da loja e o CNPJ'.",
+  "Reel (legenda IG): 'No Mentor, a entrada da nota soma no estoque e cada venda baixa na hora.' Confirma? O Mentor mostra saldo negativo? Se não, troque por 'No Mentor, eu vejo o estoque de cada produto e sei o que precisa de contagem.'",
+  "Reel: 'O sistema diz: −3 panetones' é situação ilustrativa (marcada como exemplo na arte). Ok assim?"
+ ]
+}

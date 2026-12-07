@@ -1,0 +1,166 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista de 3 passos para conferir os mais vendidos",
+   "ousada": "Ranking 'Top 10 da semana' com o 1º colocado carimbado 'Dá até o dia 24?'",
+   "estranha": "Pódio olímpico com panetone, pisca-pisca e caixa de bombom",
+   "escolhida": "ousada",
+   "por_que": "o ranking é o relatório que o dono reconhece e o selo cria a tensão; o pódio é fofo mas não ensina o passo"
+  },
+  "quebra_de_padrao": "'10' gigante decorativo sangrando pela direita atrás do cartão (classe livre)",
+  "formato": "story PNG",
+  "fundo_inicial": "blue",
+  "elementos": [
+   "logo sobre azul 64px",
+   "pergunta em 1ª pessoa 90px",
+   "cartão claro com 3 passos + selo 'Dá até o dia 24?'",
+   "Na prática",
+   "bloco de resposta TOP10 + chamada para o carrossel das 12h15"
+  ],
+  "semente_trilha": null
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Checklist de cobrança",
+   "ousada": "Duas barras: vendido a prazo × recebido, com a diferença virando 'ainda vou cobrar'; depois o 'pode × não pode' da cobrança",
+   "estranha": "Mensagem de cobrança no grupo da família com um carimbo 'NÃO'",
+   "escolhida": "ousada",
+   "por_que": "o gráfico mostra o tamanho do problema e a regra vem logo depois; a estranha poderia parecer zombar do cliente"
+  },
+  "quebra_de_padrao": "slide 2 com a resposta antes da pergunta ('A regra primeiro') e cartão 'NÃO PODE' riscado em Cyan",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Cliente ficou devendo em dezembro. Como eu cobro?",
+   "apoio": "Dezembro, vendido a prazo × já recebido (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Vendido a prazo (R$)",
+      "valor": 4000,
+      "destaque": true
+     },
+     {
+      "rotulo": "Já recebido (R$)",
+      "valor": 2800
+     }
+    ]
+   },
+   "chamada": "Arraste para ver o que pode e o que não pode"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras a prazo × recebido, exemplo)",
+   "s2 night animado: cobrar pode, expor não + fonte (CDC art. 42 e 71)",
+   "s3 blue animado: cobrou a mais, devolve em dobro (R$ 150 → R$ 300, exemplo) + fonte (art. 42, parágrafo único)",
+   "s4 cloud estático: minha cobrança em 5 passos (salvar) + fonte (arts. 42 e 42-A)",
+   "s5 blue estático: CTA COBRANÇA"
+  ],
+  "semente_trilha": 3422
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Lista das causas do estoque negativo",
+   "ousada": "Barra do estoque esvaziando até zero e o contador furando o chão até −3, com a pergunta 'Como vendi o que não tenho?'",
+   "estranha": "Panetone fantasma saindo da prateleira",
+   "escolhida": "ousada",
+   "por_que": "o gráfico agindo no quadro 0 é exatamente o que o teste pede; o fantasma é distração"
+  },
+  "quebra_de_padrao": "'−3' gigante decorativo sangrando para fora do quadro na cena da causa (classe livre)",
+  "formato": "reel curto ~11 s (teste)",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho",
+    "fundo": "night",
+    "dur": 3.0,
+    "camera": "aproxima",
+    "elementos": [
+     {
+      "tipo": "titulo",
+      "texto": "O sistema diz: −3 panetones.",
+      "palavras": true,
+      "in": -0.9
+     },
+     {
+      "tipo": "grafico",
+      "forma": "esvazia",
+      "rotulo": "Estoque no sistema",
+      "in": -0.6
+     },
+     {
+      "tipo": "contador",
+      "de": 0,
+      "para": -3,
+      "in": 0.2
+     },
+     {
+      "tipo": "tag",
+      "texto": "Como vendi o que não tenho?",
+      "in": 1.3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "papel": "causa",
+    "fundo": "blue",
+    "dur": 3.0,
+    "trans": "empurra",
+    "camera": "desliza",
+    "elementos": [
+     {
+      "tipo": "titulo",
+      "texto": "Uma entrada não foi lançada"
+     },
+     {
+      "tipo": "lista",
+      "itens": [
+       "Nota que ficou na gaveta",
+       "Venda no produto errado",
+       "Troca que não voltou ao estoque"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "papel": "na prática",
+    "fundo": "cloud",
+    "dur": 3.0,
+    "trans": "mascara",
+    "camera": "afasta",
+    "elementos": [
+     {
+      "tipo": "passos",
+      "itens": [
+       "Liste os itens negativos",
+       "Ache a nota de entrada",
+       "Lance e conte a prateleira"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "papel": "CTA",
+    "fundo": "blue",
+    "dur": 2.4,
+    "trans": "zoom",
+    "camera": "aproxima",
+    "elementos": [
+     {
+      "tipo": "cta",
+      "texto": "Comente NEGATIVO"
+     }
+    ]
+   }
+  ],
+  "semente_trilha": 3423
+ }
+]
