@@ -1,0 +1,106 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista de 3 passos do condicional sobre azul",
+   "ousada": "Sacola de compras gigante em contorno sangrando pela direita + selo 'Fora da loja ≠ vendido'",
+   "estranha": "Story como uma 'ficha de saída' de peça, com carimbo de devolução",
+   "escolhida": "ousada",
+   "por_que": "o selo diz a conclusão em 4 palavras; a ficha estranha ficaria pequena demais no story"
+  },
+  "quebra_de_padrao": "sacola decorativa sangrando para fora do quadro (classe livre) e selo inclinado com a conclusão antes dos passos",
+  "formato": "story PNG",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com a pergunta + barras esperado × contado",
+   "ousada": "Slide 2 com 'Pode / Não pode' riscado no Não pode",
+   "estranha": "Carrossel como uma fita de caixa impressa",
+   "escolhida": "ousada",
+   "por_que": "a regra pode/não pode resolve a dúvida em 3 s; a fita de caixa ficaria ilegível no recorte 3:4"
+  },
+  "quebra_de_padrao": "a resposta antes da explicação (slide 2 já responde 'Desconto? Só se combinado')",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Faltou dinheiro no caixa. Posso descontar do funcionário?",
+   "apoio": "Fechamento do caixa, esperado × contado (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Esperado no caixa (R$)",
+      "valor": 1250,
+      "destaque": true
+     },
+     {
+      "rotulo": "Contado no fim do dia (R$)",
+      "valor": 1200
+     }
+    ]
+   },
+   "chamada": "Arraste para ver o que a CLT permite"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras R$ 1.250 × R$ 1.200, exemplo)",
+   "s2 night animado 5,5 s: A regra primeiro / Pode × Não pode / Fonte CLT art. 462 §1º",
+   "s3 blue animado 5,5 s: Primeiro, eu acho o erro / barras esperado × contado / causas / risco do negócio (CLT art. 2º)",
+   "s4 cloud PNG: fechamento de caixa em 5 passos",
+   "s5 blue PNG: CTA CAIXA"
+  ],
+  "semente_trilha": 3432
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Conta do embrulho em barras",
+   "ousada": "O custo de 1 embrulho somando no quadro 0 e o total estourando em R$ 1.500",
+   "estranha": "Embrulho sendo desfeito até virar dinheiro",
+   "escolhida": "ousada",
+   "por_que": "a conta agindo no quadro 0 segue a sugestão do analista; a estranha exigiria filmagem"
+  },
+  "quebra_de_padrao": "'×30' gigante sangrando pela direita enquanto o total conta",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho + custo de 1 embrulho",
+    "fundo": "night",
+    "dur": 3.0
+   },
+   {
+    "n": 2,
+    "papel": "conta do mês (contador até R$ 1.500)",
+    "fundo": "blue",
+    "dur": 3.0,
+    "trans": "empurra"
+   },
+   {
+    "n": 3,
+    "papel": "quanto vender a mais (barras 1.500 × 5.000)",
+    "fundo": "cloud",
+    "dur": 3.4,
+    "trans": "mascara"
+   },
+   {
+    "n": 4,
+    "papel": "na prática",
+    "fundo": "blue",
+    "dur": 3.2,
+    "trans": "sobe"
+   },
+   {
+    "n": 5,
+    "papel": "CTA EMBRULHO",
+    "fundo": "cloud",
+    "dur": 2.4,
+    "trans": "zoom"
+   }
+  ],
+  "semente_trilha": 3433
+ }
+]

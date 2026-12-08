@@ -1,0 +1,13 @@
+{
+ "fundo": "cloud",
+ "titulo": "Faltou dinheiro no caixa. Posso descontar do funcionário?",
+ "apoio": "Fechamento do caixa, esperado × contado (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {"rotulo": "Esperado no caixa (R$)", "valor": 1250, "destaque": true},
+   {"rotulo": "Contado no fim do dia (R$)", "valor": 1200}
+  ]
+ },
+ "chamada": "Arraste para ver o que a CLT permite"
+}

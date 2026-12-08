@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css">
+<style>
+  .est { margin-top: 56px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 30px 34px; }
+  .est .lin { display: grid; grid-template-columns: 1fr auto; font-size: 46px; padding: 10px 0; border-bottom: 2px solid rgba(245,246,250,.12); }
+  .est .lin b { font: 600 46px "Geist Mono", monospace; color: #F5F6FA; }
+  .est .tot { display: flex; justify-content: space-between; align-items: baseline; font-size: 50px; margin-top: 16px; }
+  .est .tot b { font: 800 110px "Saira"; color: var(--cyan); line-height: 1; }
+  .est .rot2 { font: 600 34px "Geist Mono", monospace; color: #A3AFB8; margin-top: 10px; }
+  .tag { align-self: flex-start; display: inline-block; margin-top: 46px; background: var(--cyan); color: var(--night); font: 800 62px "Saira"; text-transform: uppercase; border-radius: 18px; padding: 14px 30px; line-height: 1.05; }
+  .conta { margin-top: 110px; display: flex; flex-direction: column; gap: 56px; }
+  .conta .f { font: 600 64px "Geist Mono", monospace; line-height: 1.1; }
+  .conta .f small { display: block; font: 400 38px "Geist", sans-serif; opacity: .9; margin-top: 6px; }
+  .grande { font: 800 180px "Saira"; line-height: .9; color: var(--night); margin-top: 80px; }
+  .bigm { position: absolute; right: -230px; top: 1230px; font: 800 520px "Saira"; line-height: .8; color: rgba(30,39,46,.14); }
+  .barras { margin-top: 110px; display: flex; flex-direction: column; gap: 60px; }
+  .barras .l { display: flex; justify-content: space-between; gap: 24px; font-size: 44px; margin-bottom: 12px; }
+  .barras .l b { font-family: "Geist Mono", monospace; white-space: nowrap; }
+  .barras .tr { height: 130px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(30,39,46,.08); }
+  .barras .tr i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; }
+  .passos { margin-top: 90px; display: flex; flex-direction: column; gap: 70px; }
+  .passos .p { display: grid; grid-template-columns: 90px 1fr; gap: 26px; align-items: center; font-size: 60px; line-height: 1.15; }
+  .passos .n { width: 90px; height: 90px; border-radius: 14px; background: var(--night); color: #fff; font: 800 42px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .cta { font-family: "Saira", sans-serif; font-weight: 800; font-size: 150px; line-height: .9; color: var(--night); }
+</style></head><body>
+<section class="cena night" data-dur="3.0" data-camera="aproxima">
+  <div class="quadrado livre" style="width:460px;height:460px;right:-200px;top:1180px;background:rgba(0,206,201,.10)" data-flutua></div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-escuro.svg" data-in="-1">
+    <div class="t1" style="font-size:108px" data-palavras data-in="-0.9" data-ritmo="0.07">Embrulho de graça. Quanto me custa?</div>
+    <div class="est" data-in="-0.6" data-from="left">
+      <div class="lin"><span>Papel</span><b>R$ 1,20</b></div>
+      <div class="lin"><span>Fita e etiqueta</span><b>R$ 0,50</b></div>
+      <div class="lin"><span>Sacola</span><b>R$ 0,80</b></div>
+      <div class="tot"><span>1 embrulho</span><b data-count="2.5" data-decimals="2" data-prefix="R$ " data-in="-0.5" data-dur="1.2">0</b></div>
+      <div class="rot2">Valores de exemplo</div>
+    </div>
+  </div>
+</section>
+<section class="cena blue" data-dur="3.0" data-trans="empurra" data-camera="desliza">
+  <div class="bigm livre" data-in="0" data-flutua>×30</div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0">
+    <div class="t2" style="font-size:94px" data-palavras data-in="0" data-ritmo="0.07">Parece pouco. Faz a conta.</div>
+    <div class="conta">
+      <div class="f" data-in="0.5" data-from="left" data-som="pop">R$ 2,50 × 30 por dia<small>embrulhos no pico de dezembro</small></div>
+      <div class="f" data-in="1.0" data-from="left" data-som="pop">× 20 dias<small>até o Natal</small></div>
+    </div>
+    <div class="grande" data-count="1500" data-prefix="R$ " data-in="1.4" data-dur="1.0" data-pulsa="2.5">0</div>
+  </div>
+</section>
+<section class="cena cloud" data-dur="3.4" data-trans="mascara" data-camera="afasta">
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-claro.svg" data-in="0">
+    <div class="t2" style="font-size:90px" data-palavras data-in="0" data-ritmo="0.07">Para pagar isso, quanto vendo a mais?</div>
+    <div class="barras">
+      <div data-in="0.6" data-from="left"><div class="l"><span>Custo dos embrulhos</span><b>R$ 1.500</b></div><div class="tr"><i style="width:30%;background:#C5CBD3" data-growx="0.7" data-dur="0.6"></i></div></div>
+      <div data-in="1.2" data-from="left"><div class="l"><span>Vender a mais (margem 30%)</span><b>R$ 5.000</b></div><div class="tr"><i style="width:100%;background:var(--blue)" data-growx="1.3" data-dur="0.9" data-pulsa="2.4" data-som="impacto"></i></div></div>
+    </div>
+    <p class="ap" style="font-size:42px;margin-top:70px;color:var(--muted-light)" data-in="2.0">R$ 1.500 ÷ 0,30. Valores de exemplo.</p>
+  </div>
+</section>
+<section class="cena blue" data-dur="3.2" data-trans="sobe" data-camera="desliza">
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0">
+    <div class="rot" data-in="0"><span class="marcador acc-bg"></span>Na prática, hoje</div>
+    <div class="passos">
+      <div class="p" data-in="0.3" data-from="left"><span class="n">1</span><span>Some o custo de 1 embrulho</span></div>
+      <div class="p" data-in="0.9" data-from="left"><span class="n">2</span><span>Conte quantos faz por dia</span></div>
+      <div class="p" data-in="1.5" data-from="left"><span class="n" data-pulsa="2.2">3</span><span>Decida: cobro, ponho no preço ou dou acima de um valor</span></div>
+    </div>
+  </div>
+</section>
+<section class="cena cloud" data-dur="2.4" data-trans="zoom" data-camera="aproxima">
+  <div class="camera">
+    <img src="marca/logos/mentor-logo-claro.svg" style="height:96px;align-self:flex-start" data-in="0">
+    <div class="fala" style="font-size:96px;margin-top:56px" data-palavras data-in="0.1">Comente</div>
+    <div class="cta" style="color:var(--blue)" data-in="0.3" data-from="zoom" data-pulsa="1.0" data-som="impacto">EMBRULHO</div>
+    <div class="fala" style="font-size:62px;margin-top:24px" data-palavras data-in="0.5" data-ritmo="0.06">que eu te mando a planilha do custo do embrulho.</div>
+  </div>
+</section>
+</body></html>

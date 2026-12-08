@@ -1,0 +1,38 @@
+{
+ "p1": [],
+ "p2": [
+  {
+   "dado": "Desconto por dano causado pelo empregado só é lícito se a possibilidade tiver sido acordada ou em caso de dolo",
+   "fonte": "CLT (Decreto-Lei 5.452/1943), art. 462, § 1º",
+   "frase": "Em caso de dano causado pelo empregado, o desconto será lícito, desde que esta possibilidade tenha sido acordada ou na ocorrência de dolo do empregado.",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "Planalto (texto compilado), aberto em 08/12/2026; também conferido em legjur.com ('Norma em vigor')"
+  },
+  {
+   "dado": "Fora adiantamentos, lei ou contrato coletivo, o empregador não pode descontar do salário",
+   "fonte": "CLT, art. 462, caput",
+   "frase": "Ao empregador é vedado efetuar qualquer desconto nos salários do empregado, salvo quando este resultar de adiantamentos, de dispositivos de lei ou de contrato coletivo.",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "O empregador assume os riscos da atividade econômica",
+   "fonte": "CLT, art. 2º, caput",
+   "frase": "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço.",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Esperado R$ 1.250 × contado R$ 1.200 (faltaram R$ 50)",
+   "fonte": "exemplo",
+   "frase": "valores de exemplo",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 2,50 por embrulho × 30 por dia × 20 dias = R$ 1.500; margem de 30% → R$ 5.000 de venda extra",
+   "fonte": "exemplo",
+   "frase": "valores de exemplo",
+   "url": null
+  }
+ ]
+}

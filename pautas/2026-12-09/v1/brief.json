@@ -1,0 +1,36 @@
+{
+ "contexto": "08/12: story blue Vendas, carrossel cloud Financeiro, reel night Estoque (último post previsto 08/12 18:30 night → 09/12 abre em blue). Carrossel e reel fora de Financeiro e Estoque → carrossel Pessoas, reel Vendas. Story em Estoque com tema novo (condicional). 08/12 foi dia de teste (reel curto 1/5) → 09/12 sem teste; o reel de 15 s serve de controle. Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizado usado: story acima do carrossel em 22 de 22 dias com 24h+ (regra média): story diário com CTA de resposta e chamada para o carrossel.",
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Estoque",
+  "angulo": "educativo (mini-dica de 1 passo)",
+  "tema": "Estoque: peças que saem no condicional (cliente leva para provar) continuam sendo estoque; anotar, combinar a data de volta e dar baixa só quando volta ou vira venda",
+  "cliente_ideal": "Dona ou dono de loja de roupas, calçados ou acessórios que deixa cliente levar peças para provar em casa em dezembro e controla de cabeça ou no caderno",
+  "objetivo": "lead (resposta CONDICIONAL)",
+  "cta": "Responda este story com CONDICIONAL e eu te mando a ficha de controle do condicional",
+  "teste_do_envio": "Mandaria para a vendedora ou gerente da loja, para todas anotarem o condicional do mesmo jeito"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: faltou dinheiro no caixa — desconto do funcionário só se acordado ou com dolo (CLT art. 462, § 1º); o risco do negócio é do empregador (art. 2º); fechamento de caixa em 5 passos",
+  "cliente_ideal": "Dono de loja, mercadinho, farmácia ou restaurante com operador de caixa, que em dezembro tem movimento maior e já pensou em descontar a diferença do funcionário",
+  "objetivo": "salvamento",
+  "cta": "Comente CAIXA que eu te mando a ficha de fechamento de caixa",
+  "teste_do_envio": "Mandaria para o sócio, o gerente ou o contador, para combinarem a regra antes de alguém descontar do funcionário"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: o custo do embrulho de presente grátis em dezembro (R$ 2,50 × 30/dia × 20 dias = R$ 1.500; com margem de 30%, R$ 5.000 de venda extra só para pagar) e as 3 decisões possíveis",
+  "cliente_ideal": "Dono de loja de presentes, roupas ou utilidades que embrulha de graça no Natal sem saber quanto isso custa",
+  "objetivo": "alcance",
+  "cta": "Comente EMBRULHO que eu te mando a planilha do custo do embrulho",
+  "teste_do_envio": "Mandaria para o sócio ou para quem compra o material de embrulho, para decidirem juntos se cobram ou se limitam"
+ }
+}
