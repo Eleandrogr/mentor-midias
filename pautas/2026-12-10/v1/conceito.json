@@ -1,0 +1,99 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista das 3 perguntas sobre azul",
+   "ousada": "Três balões de conversa empilhados com as perguntas + selo '10 minutos com cada um'",
+   "estranha": "Story como um convite de reunião de calendário",
+   "escolhida": "ousada",
+   "por_que": "balões dizem 'conversa' sem texto extra; o convite de calendário pareceria burocrático"
+  },
+  "quebra_de_padrao": "balão de fala gigante em contorno sangrando pela direita (classe livre) e selo inclinado com a regra antes das perguntas",
+  "formato": "story PNG",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com a pergunta + barras valor do produto × valor declarado",
+   "ousada": "Slide 3 com contador de 10 dias esvaziando a partir da entrega",
+   "estranha": "Carrossel como etiqueta de 'FRÁGIL' carimbada",
+   "escolhida": "ousada",
+   "por_que": "o prazo de 10 dias esvaziando é o dado que faz salvar; a etiqueta ficaria decorativa sem informar"
+  },
+  "quebra_de_padrao": "a resposta antes da explicação (slide 2 já diz 'A transportadora responde. Até o valor declarado.')",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Despachei a encomenda e chegou quebrada. Quem paga?",
+   "apoio": "Enviei pela transportadora. Valor do produto × valor declarado (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Valor do produto (R$)",
+      "valor": 800,
+      "destaque": true
+     },
+     {
+      "rotulo": "Valor declarado no envio (R$)",
+      "valor": 500
+     }
+    ]
+   },
+   "chamada": "Arraste para ver o que diz o Código Civil"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras R$ 800 × R$ 500, exemplo)",
+   "s2 night animado 5,5 s: A transportadora responde / até o valor declarado / Fonte CC arts. 749 e 750",
+   "s3 blue animado 5,5 s: Quebra escondida? 10 dias / barra esvaziando de 10 a 0 / Fonte CC art. 754, parágrafo único",
+   "s4 cloud PNG: meu envio em 5 passos",
+   "s5 blue PNG: CTA ENVIO"
+  ],
+  "semente_trilha": 3442
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Conta da multa e dos juros em lista",
+   "ousada": "O valor do boleto subindo no quadro 0 de R$ 4.000 para R$ 4.086,67 enquanto a barra do atraso cresce",
+   "estranha": "Calendário com os 5 dias pegando fogo",
+   "escolhida": "ousada",
+   "por_que": "segue a sugestão do analista (conta agindo no quadro 0, teste 2/5); o calendário em chamas destoa da marca"
+  },
+  "quebra_de_padrao": "'+5 dias' gigante sangrando pela direita na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho + boleto subindo",
+    "fundo": "night",
+    "dur": 3.0
+   },
+   {
+    "n": 2,
+    "papel": "multa + juros (contador até R$ 86,67)",
+    "fundo": "blue",
+    "dur": 3.0,
+    "trans": "empurra"
+   },
+   {
+    "n": 3,
+    "papel": "na prática",
+    "fundo": "cloud",
+    "dur": 3.0,
+    "trans": "mascara"
+   },
+   {
+    "n": 4,
+    "papel": "CTA VENCIMENTO",
+    "fundo": "blue",
+    "dur": 2.4,
+    "trans": "zoom"
+   }
+  ],
+  "semente_trilha": 3443
+ }
+]

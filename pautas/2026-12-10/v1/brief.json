@@ -1,0 +1,22 @@
+{
+ "contexto": "09/12: story blue Estoque, carrossel cloud Pessoas, reel night Vendas (último post previsto 09/12 18:30 night → 10/12 abre em blue). Carrossel e reel fora de Pessoas e Vendas → carrossel Contratos, reel Financeiro. Story em Pessoas com tema novo (conversa de fim de ano). 09/12 sem teste → 10/12 é dia de teste: reel curto 2/5 (10 a 12 s, 4 cenas, conta agindo no quadro 0). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizados usados: story acima do carrossel em 23 de 23 dias com 24h+ (regra média) → story com CTA de resposta e chamada para o carrossel; Facebook com pergunta na 1ª linha.",
+ "teste": {"peca": "p3", "descricao": "Teste 2/5: reel curto de 11,4 s (4 cenas, boleto subindo de R$ 4.000 para R$ 4.086,67 no quadro 0) × reels de ~15-17 s. Medir tempo médio assistido (% da duração) e alcance."},
+ "p1": {"formato": "story", "fundo": "blue", "modulo": "Pessoas", "angulo": "bastidor (mini-dica de 1 passo)",
+  "tema": "Pessoas: conversa de 10 minutos com cada pessoa da equipe antes do Natal, com 3 perguntas",
+  "cliente_ideal": "Dono de loja, clínica ou pequena indústria com 3 a 15 funcionários, que passa o ano no operacional e nunca para para ouvir a equipe",
+  "objetivo": "lead (resposta CONVERSA)",
+  "cta": "Responda este story com CONVERSA e eu te mando o roteiro da conversa de fim de ano",
+  "teste_do_envio": "Mandaria para o sócio ou o gerente, para dividirem as conversas antes do recesso"},
+ "p2": {"formato": "carrossel", "fundo": "cloud", "modulo": "Contratos", "angulo": "educativo",
+  "tema": "Contratos: encomenda enviada pela transportadora chegou quebrada — o transportador responde até o valor do conhecimento (CC art. 750), deve cuidar da carga (art. 749); avaria não perceptível na hora: o destinatário tem 10 dias para denunciar (art. 754, parágrafo único); checklist de envio em 5 passos",
+  "cliente_ideal": "Dono de loja ou pequena indústria que despacha encomendas de Natal por transportadora e nunca declarou o valor certo nem orientou o cliente a conferir",
+  "objetivo": "salvamento",
+  "cta": "Comente ENVIO que eu te mando o checklist de envio pela transportadora",
+  "teste_do_envio": "Mandaria para quem cuida da expedição ou para o sócio, para mudarem o jeito de despachar antes do pico de Natal"},
+ "p3": {"formato": "reel", "fundo": "night", "modulo": "Financeiro", "angulo": "dor",
+  "tema": "Financeiro: o custo de pagar um boleto com 5 dias de atraso (exemplo: R$ 4.000 + 2% de multa + 1% ao mês de juros = R$ 86,67) e a agenda de pagamentos da semana",
+  "cliente_ideal": "Dono de comércio ou serviço que paga fornecedor quando lembra, sem agenda de vencimentos, e em dezembro tem mais boletos que o normal",
+  "objetivo": "alcance",
+  "cta": "Comente VENCIMENTO que eu te mando a agenda de pagamentos",
+  "teste_do_envio": "Mandaria para quem paga as contas da empresa (sócio, esposa, financeiro), para montarem a agenda juntos"}
+}

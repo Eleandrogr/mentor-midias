@@ -15,6 +15,7 @@
 //   data-palavras          tipografia cinética: as palavras entram uma a uma (ritmo de leitura)
 //   data-ritmo="0.11"      segundos entre palavras (padrão 0.11)
 //   data-count="22" data-decimals="1" data-prefix="R$ " data-suffix="%"  contador (pt-BR)
+//   data-de="4000"         valor inicial do contador (padrão 0)
 //   data-growx / data-grow="0.8"   barra cresce na horizontal / vertical (com leve passada e volta)
 //   data-draw="0.8"        <path>/<polyline> SVG se desenha
 //   data-dur="1.2"         duração de grow/draw/count
@@ -140,7 +141,8 @@
         const alvo = parseFloat(el.dataset.count);
         const dec = parseInt(el.dataset.decimals || "0", 10);
         const q = easeOut((t - t0) / parseFloat(el.dataset.dur || "0.9"));
-        el.textContent = (el.dataset.prefix || "") + fmt(alvo * q, dec) + (el.dataset.suffix || "");
+        const de = parseFloat(el.dataset.de || "0");
+        el.textContent = (el.dataset.prefix || "") + fmt(de + (alvo - de) * q, dec) + (el.dataset.suffix || "");
       }
     });
 

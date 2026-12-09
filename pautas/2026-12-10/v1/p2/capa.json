@@ -1,0 +1,13 @@
+{
+ "fundo": "cloud",
+ "titulo": "Despachei a encomenda e chegou quebrada. Quem paga?",
+ "apoio": "Enviei pela transportadora. Valor do produto × valor declarado (exemplo).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {"rotulo": "Valor do produto (R$)", "valor": 800, "destaque": true},
+   {"rotulo": "Valor declarado no envio (R$)", "valor": 500}
+  ]
+ },
+ "chamada": "Arraste para ver o que diz o Código Civil"
+}

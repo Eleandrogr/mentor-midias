@@ -1,0 +1,38 @@
+[
+ {
+  "peca": "p2",
+  "dado": "Responsabilidade do transportador limitada ao valor constante do conhecimento; começa quando recebe a coisa e termina na entrega",
+  "valor": "valor do conhecimento",
+  "fonte": "Código Civil (Lei 10.406/2002), art. 750",
+  "ano": 2002,
+  "url": "https://planalto.gov.br/Ccivil_03/LEIS/2002/L10406compilada.htm",
+  "trecho": "“A responsabilidade do transportador, limitada ao valor constante do conhecimento, começa no momento em que ele” [recebe a coisa]; termina com a entrega ao destinatário ou o depósito em juízo."
+ },
+ {
+  "peca": "p2",
+  "dado": "O transportador deve conduzir a coisa tomando todas as cautelas para mantê-la em bom estado e entregá-la no prazo",
+  "valor": "-",
+  "fonte": "Código Civil, art. 749",
+  "ano": 2002,
+  "url": "https://planalto.gov.br/Ccivil_03/LEIS/2002/L10406compilada.htm",
+  "trecho": "O transportador conduzirá a coisa ao seu destino, tomando todas as cautelas necessárias para mantê-la em bom estado e entregá-la no prazo ajustado ou previsto"
+ },
+ {
+  "peca": "p2",
+  "dado": "Avaria não perceptível à primeira vista: o destinatário deve denunciar o dano em 10 dias a contar da entrega",
+  "valor": "10 dias",
+  "fonte": "Código Civil, art. 754, parágrafo único",
+  "ano": 2002,
+  "url": "https://planalto.gov.br/Ccivil_03/LEIS/2002/L10406compilada.htm",
+  "trecho": "“No caso de perda parcial ou de avaria não perceptível à primeira vista, o destinatário conserva a sua ação” [contra o transportador], desde que denuncie o dano em dez dias a contar da entrega."
+ },
+ {
+  "peca": "p3",
+  "dado": "Boleto R$ 4.000, multa 2%, juros 1% ao mês, 5 dias de atraso = R$ 86,67",
+  "valor": "exemplo",
+  "fonte": "valores de exemplo (conta: 4.000 × 2% = 80; 4.000 × 1% × 5/30 = 6,67)",
+  "ano": null,
+  "url": null,
+  "trecho": "marcado como exemplo na arte e na legenda"
+ }
+]
