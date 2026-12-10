@@ -1,0 +1,99 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista de 5 insumos sobre azul",
+   "ousada": "Cartão de 'medidores' (sacolas, papel e fita, bobina, etiquetas) com barras de quanto cada insumo ainda dura, as mais curtas em Night",
+   "estranha": "Story como uma nota de compras amassada",
+   "escolhida": "ousada",
+   "por_que": "barras de 'dias que aguenta' mostram a conta sem número de pesquisa; a nota amassada viraria decoração"
+  },
+  "quebra_de_padrao": "contorno gigante de sacola sangrando pela direita (classe livre) atrás dos medidores",
+  "formato": "story PNG",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com a pergunta + calendário de dezembro com o dia 20 marcado",
+   "ousada": "Capa com barras '1ª parcela paga × 2ª parcela que falta' e slide 2 com o calendário onde o 20 cai no domingo e a seta volta para sexta 18",
+   "estranha": "Carrossel como um contracheque de dezembro",
+   "escolhida": "ousada",
+   "por_que": "o domingo no dia 20 é a tensão do post e o calendário age; o contracheque ficaria pequeno no celular"
+  },
+  "quebra_de_padrao": "slide 2 dá a resposta antes da explicação ('Pago até sexta, 18/12')",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "O 13º vence dia 20. E o dia 20 é domingo.",
+   "apoio": "Salário de R$ 3.000 (exemplo): 1ª parcela paga × 2ª que falta.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "1ª parcela, paga em novembro (R$)",
+      "valor": 1500
+     },
+     {
+      "rotulo": "2ª parcela, até 20/12 (R$)",
+      "valor": 1500,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para ver a data e a conta"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras R$ 1.500 × R$ 1.500, exemplo)",
+   "s2 night animado 5,5 s: Pago até sexta, 18/12 / semana com o 20 no domingo / Fonte Lei 4.749/1965, art. 1º",
+   "s3 blue animado 5,5 s: Entrou no meio do ano? 1/12 por mês / contador 5/12 / R$ 3.000 → R$ 1.250 (exemplo) / Fonte Lei 4.090/1962, art. 1º, §§ 1º e 2º",
+   "s4 cloud PNG: minha 2ª parcela em 5 passos",
+   "s5 blue PNG: CTA DÉCIMO"
+  ],
+  "semente_trilha": 3452
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Lista de cuidados com Pix",
+   "ousada": "Celular no quadro 0 com o comprovante 'Pix agendado' e o selo AGENDADO piscando enquanto a sacola sai da loja",
+   "estranha": "Comprovante virando papel e voando pela porta",
+   "escolhida": "ousada",
+   "por_que": "o comprovante na tela é a cena real do balcão e prende no quadro 0; o papel voando destoa da marca"
+  },
+  "quebra_de_padrao": "'40s' gigante sangrando pela direita na cena 2 (livre, decorativo)",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho + comprovante na tela",
+    "fundo": "night",
+    "dur": 3.6
+   },
+   {
+    "n": 2,
+    "papel": "dado: Pix cai em segundos, 24h (contador até 40 s) + fonte",
+    "fundo": "blue",
+    "dur": 3.4,
+    "trans": "empurra"
+   },
+   {
+    "n": 3,
+    "papel": "na prática: 3 passos",
+    "fundo": "cloud",
+    "dur": 3.8,
+    "trans": "mascara"
+   },
+   {
+    "n": 4,
+    "papel": "CTA PIX",
+    "fundo": "blue",
+    "dur": 2.8,
+    "trans": "zoom"
+   }
+  ],
+  "semente_trilha": 3453
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "contexto": "10/12: story blue Pessoas, carrossel cloud Contratos, reel night Financeiro (último post previsto 10/12 18:30 night → 11/12 abre em blue). Carrossel e reel fora de Contratos e Financeiro → carrossel Pessoas (2ª parcela do 13º vence até 20/12, que cai num domingo), reel Vendas (Pix agendado/comprovante no balcão). Story em Estoque com tema novo (insumos do balcão até o Natal). 10/12 foi dia de teste (reel curto 2/5) → 11/12 sem teste; reel em duração normal (~14 s). Sem vídeo de gente real (marca/telas não existe) e sem prints do Mentor. Aprendizados usados: story acima do carrossel em 24 de 24 dias com 24h+ (regra média) → story com CTA de resposta e chamada para o carrossel; Facebook com pergunta na 1ª linha.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Estoque",
+  "angulo": "mini-dica de 1 passo",
+  "tema": "Estoque: contar hoje os insumos do balcão (sacola, papel de presente, bobina da maquininha, etiqueta, fita) e ver se chegam até o dia 24",
+  "cliente_ideal": "Dono de loja ou comércio de bairro que só lembra de sacola e bobina quando acaba, em plena semana do Natal",
+  "objetivo": "lead (resposta INSUMOS)",
+  "cta": "Responda este story com INSUMOS e eu te mando a lista de insumos do balcão",
+  "teste_do_envio": "Mandaria para o gerente ou o funcionário do caixa, para contarem os insumos hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: a 2ª parcela do 13º vai até 20 de dezembro (Lei 4.749/1965, art. 1º), compensado o adiantamento; 20/12/2026 é domingo, então pago até sexta 18/12; quem entrou no ano recebe 1/12 por mês e fração de 15 dias ou mais conta como mês (Lei 4.090/1962, art. 1º, §§ 1º e 2º); conta pronta e 5 passos",
+  "cliente_ideal": "Dono de pequena empresa com 2 a 15 funcionários, que contratou gente no meio do ano e faz a folha com o contador sem conferir a conta do 13º",
+  "objetivo": "salvamento",
+  "cta": "Comente DÉCIMO que eu te mando a planilha do 13º proporcional",
+  "teste_do_envio": "Mandaria para o contador ou para quem faz a folha, para conferirem a data e a conta dos admitidos no ano"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: cliente mostra o comprovante do Pix na tela e leva a mercadoria — mas era Pix agendado ou o valor não entrou. Pix cai em segundos, 24 horas por dia (Banco Central, Manual de Tempos do Pix: até 40 s no canal principal); conferir no app ou na maquininha antes de entregar",
+  "cliente_ideal": "Dono de loja com balcão movimentado em dezembro, onde o caixa aceita o print do comprovante do cliente sem olhar o extrato",
+  "objetivo": "alcance",
+  "cta": "Comente PIX que eu te mando o checklist do Pix no caixa",
+  "teste_do_envio": "Mandaria para quem fica no caixa, para mudarem a regra de entrega antes do movimento do Natal"
+ }
+}

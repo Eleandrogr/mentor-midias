@@ -1,0 +1,56 @@
+[
+ {
+  "peca": "p2",
+  "dado": "A gratificação (13º) será paga até o dia 20 de dezembro de cada ano, compensado o adiantamento",
+  "valor": "20 de dezembro",
+  "fonte": "Lei 4.749/1965, art. 1º",
+  "ano": 1965,
+  "url": "https://planalto.gov.br/ccivil_03/leis/L4749.htm",
+  "trecho": "“será paga pelo empregador até o dia 20 de dezembro de cada ano, compensada a importância que, a título de adiantamento, o empregado houver recebido”"
+ },
+ {
+  "peca": "p2",
+  "dado": "Adiantamento: entre fevereiro e novembro, metade do salário do mês anterior",
+  "valor": "metade",
+  "fonte": "Lei 4.749/1965, art. 2º",
+  "ano": 1965,
+  "url": "https://planalto.gov.br/ccivil_03/leis/L4749.htm",
+  "trecho": "“Entre os meses de fevereiro e novembro de cada ano, o empregador pagará, como adiantamento [...] metade do salário recebido pelo respectivo empregado no mês anterior.”"
+ },
+ {
+  "peca": "p2",
+  "dado": "13º = 1/12 da remuneração de dezembro por mês de serviço; fração de 15 dias ou mais conta como mês",
+  "valor": "1/12; 15 dias",
+  "fonte": "Lei 4.090/1962, art. 1º, §§ 1º e 2º",
+  "ano": 1962,
+  "url": "https://planalto.gov.br/ccivil_03/leis/l4090.htm",
+  "trecho": "“A gratificação corresponderá a 1/12 avos da remuneração devida em dezembro, por mês de serviço” / “A fração igual ou superior a 15 (quinze) dias de trabalho será havida como mês integral”"
+ },
+ {
+  "peca": "p2",
+  "dado": "20/12/2026 cai num domingo",
+  "valor": "domingo",
+  "fonte": "calendário (conferido em Python: datetime.date(2026,12,20) = Sunday)",
+  "ano": 2026,
+  "url": null,
+  "trecho": "-"
+ },
+ {
+  "peca": "p2",
+  "dado": "Salário R$ 3.000: 13º integral R$ 3.000 (1ª R$ 1.500 + 2ª R$ 1.500, antes dos descontos); admitido em 10/08: 5/12 = R$ 1.250",
+  "valor": "exemplo",
+  "fonte": "valores de exemplo (3.000 ÷ 12 × 5 = 1.250)",
+  "ano": null,
+  "url": null,
+  "trecho": "marcado como exemplo na arte e na legenda"
+ },
+ {
+  "peca": "p3",
+  "dado": "Pix no canal primário do SPI: tempo máximo de 40 segundos; funcionamento 24 horas por dia, em todos os dias do ano",
+  "valor": "40 s; 24 h",
+  "fonte": "Banco Central do Brasil, Manual de Tempos do Pix (Regulamento Pix, versão 7.0, 2025)",
+  "ano": 2025,
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IX_ManualdeTemposdoPix.pdf",
+  "trecho": "seção 1.1: tempo total “é de 40 segundos” (canal primário); seção 4.3: “horário normal de funcionamento de 24 (vinte e quatro) horas por dia e em todos os dias do ano”; Pix Agendado é exceção ao prazo de 40 s (seção 1.3)"
+ }
+]

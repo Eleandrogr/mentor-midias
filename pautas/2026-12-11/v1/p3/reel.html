@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css">
+<style>
+  .est { margin-top: 56px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 30px 34px; }
+  .est .lin { display: grid; grid-template-columns: 1fr auto; font-size: 46px; padding: 10px 0; border-bottom: 2px solid rgba(245,246,250,.12); }
+  .est .lin b { font: 600 46px "Geist Mono", monospace; color: #F5F6FA; }
+  .est .tot { display: flex; justify-content: space-between; align-items: baseline; font-size: 50px; margin-top: 16px; }
+  .est .tot b { font: 800 110px "Saira"; color: var(--cyan); line-height: 1; }
+  .est .rot2 { font: 600 34px "Geist Mono", monospace; color: #A3AFB8; margin-top: 10px; }
+  .tag { align-self: flex-start; display: inline-block; margin-top: 46px; background: var(--cyan); color: var(--night); font: 800 62px "Saira"; text-transform: uppercase; border-radius: 18px; padding: 14px 30px; line-height: 1.05; }
+  .conta { margin-top: 110px; display: flex; flex-direction: column; gap: 56px; }
+  .conta .f { font: 600 64px "Geist Mono", monospace; line-height: 1.1; }
+  .conta .f small { display: block; font: 400 38px "Geist", sans-serif; opacity: .9; margin-top: 6px; }
+  .grande { font: 800 180px "Saira"; line-height: .9; color: var(--night); margin-top: 80px; }
+  .bigm { position: absolute; right: -230px; top: 1230px; font: 800 520px "Saira"; line-height: .8; color: rgba(30,39,46,.14); }
+  .barras { margin-top: 110px; display: flex; flex-direction: column; gap: 60px; }
+  .barras .l { display: flex; justify-content: space-between; gap: 24px; font-size: 44px; margin-bottom: 12px; }
+  .barras .l b { font-family: "Geist Mono", monospace; white-space: nowrap; }
+  .barras .tr { height: 130px; border-radius: 14px; position: relative; overflow: hidden; background: rgba(30,39,46,.08); }
+  .barras .tr i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; }
+  .passos { margin-top: 90px; display: flex; flex-direction: column; gap: 70px; }
+  .passos .p { display: grid; grid-template-columns: 90px 1fr; gap: 26px; align-items: center; font-size: 60px; line-height: 1.15; }
+  .passos .n { width: 90px; height: 90px; border-radius: 14px; background: var(--night); color: #fff; font: 800 42px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .cta { font-family: "Saira", sans-serif; font-weight: 800; font-size: 150px; line-height: .9; color: var(--night); }
+
+  .bol { margin-top: 60px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 30px 34px; }
+  .bol .lin { display: grid; grid-template-columns: 1fr auto; font-size: 46px; padding: 10px 0; border-bottom: 2px solid rgba(245,246,250,.12); }
+  .bol .lin b { font: 600 46px "Geist Mono", monospace; color: #F5F6FA; }
+  .bol .tot { display: flex; justify-content: space-between; align-items: baseline; font-size: 46px; margin-top: 16px; gap: 20px; }
+  .bol .tot b { font: 800 104px "Saira"; color: var(--cyan); line-height: 1; white-space: nowrap; }
+  .bol .tr { height: 34px; border-radius: 10px; position: relative; overflow: hidden; background: rgba(245,246,250,.10); margin-top: 18px; }
+  .bol .tr i { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 10px; background: var(--cyan); }
+
+  .cel { margin-top: 50px; align-self: center; width: 640px; background: #F5F6FA; color: var(--night); border-radius: 56px; padding: 34px 40px 40px; border: 14px solid #0f1418; box-shadow: 0 30px 60px rgba(0,0,0,.45); position: relative; }
+  .cel .top { font: 600 28px "Geist Mono", monospace; color: #5B6670; text-transform: uppercase; display: flex; justify-content: space-between; }
+  .cel .ok { width: 96px; height: 96px; border-radius: 50%; background: #C5CBD3; margin: 26px auto 12px; display: flex; align-items: center; justify-content: center; font: 800 56px "Saira"; color: #fff; }
+  .cel .v { font: 800 92px "Saira"; text-align: center; line-height: 1; }
+  .cel .lin { display: flex; justify-content: space-between; font-size: 34px; padding: 12px 0; border-bottom: 2px solid #E1E5EA; }
+  .cel .lin b { font-family: "Geist Mono", monospace; font-weight: 600; }
+  .selo { position: absolute; right: -60px; top: -40px; background: var(--cyan); color: var(--night); font: 800 54px "Saira"; text-transform: uppercase; border-radius: 16px; padding: 12px 24px; transform: rotate(8deg); box-shadow: 0 12px 26px rgba(0,0,0,.4); }
+  .seg { margin-top: 70px; display: flex; align-items: baseline; gap: 26px; }
+  .seg b { font: 800 260px "Saira"; line-height: .85; color: var(--night); }
+  .seg span { font-size: 54px; font-weight: 600; line-height: 1.1; }
+  .h24 { margin-top: 60px; display: grid; grid-template-columns: repeat(12,1fr); gap: 8px; }
+  .h24 i { height: 70px; border-radius: 8px; background: var(--night); }
+  .h24l { display: flex; justify-content: space-between; font: 600 30px "Geist Mono", monospace; margin-top: 12px; }
+</style></head><body>
+<section class="cena night" data-dur="3.6" data-camera="aproxima">
+  <div class="quadrado livre" style="width:460px;height:460px;left:-220px;top:1250px;background:rgba(0,206,201,.10)" data-flutua></div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-escuro.svg" data-in="-1">
+    <div class="t1" style="font-size:100px" data-palavras data-in="-0.9" data-ritmo="0.07">O cliente me mostrou o Pix na tela.</div>
+    <div class="cel" data-in="-0.6" data-from="zoom">
+      <div class="top"><span>Comprovante</span><span>Pix</span></div>
+      <div class="ok">✓</div>
+      <div class="v">R$ 380,00</div>
+      <div class="lin"><span>Para</span><b>Sua Loja</b></div>
+      <div class="lin" style="border:none"><span>Agendado para</span><b>15/12</b></div>
+      <div class="selo" data-in="0.9" data-from="zoom" data-som="impacto" data-pulsa="1.8">Agendado</div>
+    </div>
+    <div class="tag" data-in="2.2" data-from="zoom" data-pulsa="2.9">O dinheiro entrou?</div>
+  </div>
+</section>
+<section class="cena blue" data-dur="3.4" data-trans="empurra" data-camera="desliza">
+  <div class="bigm livre" style="font-size:420px;right:-300px;top:1120px" data-in="0" data-flutua>40s</div>
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0">
+    <div class="t2" style="font-size:96px" data-palavras data-in="0" data-ritmo="0.07">Pix pago cai em segundos.</div>
+    <div class="seg" data-in="0.4" data-from="left"><b data-count="40" data-in="0.4" data-dur="0.9">0</b><span>segundos,<br>no máximo</span></div>
+    <div class="h24" data-in="1.3" data-from="left"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i data-pulsa="2.2"></i></div>
+    <div class="h24l" data-in="1.3"><span>0h</span><span>24 horas, todo dia</span><span>24h</span></div>
+    <p class="fn" style="margin-top:44px;color:rgba(255,255,255,.92);opacity:1" data-in="1.8">Fonte: Banco Central, Manual de Tempos do Pix (2025).</p>
+  </div>
+</section>
+<section class="cena cloud" data-dur="3.8" data-trans="mascara" data-camera="afasta">
+  <div class="camera">
+    <img class="logo topo" src="marca/logos/mentor-logo-claro.svg" data-in="0">
+    <div class="rot" data-in="0"><span class="marcador acc-bg"></span>Na prática, no meu caixa</div>
+    <div class="passos" style="margin-top:70px;gap:60px">
+      <div class="p" data-in="0.3" data-from="left"><span class="n" style="background:var(--blue)">1</span><span>Confiro no app ou na maquininha</span></div>
+      <div class="p" data-in="0.9" data-from="left"><span class="n" style="background:var(--blue)">2</span><span>Olho nome e valor recebido</span></div>
+      <div class="p" data-in="1.5" data-from="left"><span class="n" style="background:var(--blue)" data-pulsa="2.4">3</span><span>Agendado não é pago</span></div>
+    </div>
+  </div>
+</section>
+<section class="cena blue" data-dur="2.8" data-trans="zoom" data-camera="aproxima">
+  <div class="camera">
+    <img src="marca/logos/mentor-logo-sobre-azul.svg" style="height:96px;align-self:flex-start" data-in="0">
+    <div class="fala" style="font-size:96px;margin-top:56px" data-palavras data-in="0.1">Comente</div>
+    <div class="cta" style="font-size:190px" data-in="0.3" data-from="zoom" data-pulsa="1.0" data-som="impacto">PIX</div>
+    <div class="fala" style="font-size:62px;margin-top:24px" data-palavras data-in="0.5" data-ritmo="0.06">que eu te mando o checklist do Pix no caixa.</div>
+  </div>
+</section>
+</body></html>

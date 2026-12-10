@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Ia pagar o 13º no dia 20. Dia 20 é domingo",
+ "apoio": "Salário de R$ 3.000 (exemplo): o que já paguei e o que falta.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "1ª parcela, paga (R$)",
+    "valor": 1500
+   },
+   {
+    "rotulo": "2ª parcela, falta (R$)",
+    "valor": 1500,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para ver a data e a conta"
+}
