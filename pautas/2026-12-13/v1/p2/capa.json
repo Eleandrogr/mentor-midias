@@ -1,0 +1,9 @@
+{
+ "fundo": "cloud",
+ "titulo": "Vendi pelo custo antigo. Na reposição, faltou",
+ "apoio": "Custo de quando comprei × a nota nova (exemplo).",
+ "previa": {"tipo": "barras", "series": [
+   {"rotulo": "Custo antigo (R$)", "valor": 50},
+   {"rotulo": "Nota nova (R$)", "valor": 56, "destaque": true}]},
+ "chamada": "Arraste para ver a conta"
+}

@@ -1,0 +1,99 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Lista de 4 passos da sangria sobre azul",
+   "ousada": "Gaveta do caixa desenhada com a barra de dinheiro estourando a linha do teto (R$ 500, exemplo) e os 4 passos ao lado",
+   "estranha": "Story como um alarme de cofre tocando",
+   "escolhida": "ousada",
+   "por_que": "a barra passando do teto mostra a regra sem texto extra; o alarme pareceria susto e não conversa"
+  },
+  "quebra_de_padrao": "cédula gigante em contorno sangrando pela direita (classe livre)",
+  "formato": "story PNG",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com a pergunta + barras custo antigo × reposição",
+   "ousada": "Slide 3 com a sobra da venda encolhendo de R$ 30 para R$ 24 quando o custo muda para o da nova nota",
+   "estranha": "Carrossel como etiqueta de preço sendo remarcada à mão",
+   "escolhida": "ousada",
+   "por_que": "a sobra encolhendo é a conta que faz salvar; a etiqueta remarcada sugeriria só subir preço"
+  },
+  "quebra_de_padrao": "a resposta antes da explicação: o slide 2 abre com 'Preço se faz pela reposição'",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Vendi pelo custo antigo. Na reposição, faltou",
+   "apoio": "Custo de quando comprei × a nota nova (exemplo).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Custo de quando comprei (R$)",
+      "valor": 50
+     },
+     {
+      "rotulo": "Custo da nota nova (R$)",
+      "valor": 56,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para ver a conta"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras R$ 50 × R$ 56, exemplo)",
+   "s2 night animado 5,5 s: Preço se faz pela reposição / 4,82% em 12 meses com barra / Fonte IBGE, IPCA (nov/2026)",
+   "s3 blue animado 5,5 s: Vendo por R$ 80 / sobra R$ 30 → R$ 24 (barras) / exemplo",
+   "s4 cloud PNG: meu preço de reposição em 5 passos",
+   "s5 blue PNG: CTA REPOR"
+  ],
+  "semente_trilha": 3472
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Calendário de dezembro com os domingos marcados",
+   "ousada": "Quatro domingos (6, 13, 20, 27) acendendo um a um para a mesma pessoa, contador 'domingos seguidos' subindo 1 → 2 → 3 e o 3º virando FOLGA no quadro 0",
+   "estranha": "Funcionário como personagem de semáforo",
+   "escolhida": "ousada",
+   "por_que": "segue o teste do reel curto com a conta agindo no quadro 0 (3/5); o semáforo destoa da marca"
+  },
+  "quebra_de_padrao": "'1 em 3' gigante sangrando pela direita na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho + domingos seguidos",
+    "fundo": "night",
+    "dur": 3.0
+   },
+   {
+    "n": 2,
+    "papel": "a lei: 1 domingo a cada 3 semanas + fonte",
+    "fundo": "blue",
+    "dur": 3.0,
+    "trans": "empurra"
+   },
+   {
+    "n": 3,
+    "papel": "na prática",
+    "fundo": "cloud",
+    "dur": 3.0,
+    "trans": "mascara"
+   },
+   {
+    "n": 4,
+    "papel": "CTA DOMINGO",
+    "fundo": "blue",
+    "dur": 2.4,
+    "trans": "zoom"
+   }
+  ],
+  "semente_trilha": 3473
+ }
+]

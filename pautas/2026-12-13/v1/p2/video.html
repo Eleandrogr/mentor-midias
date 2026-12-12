@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css"><style>
+.ck{display:flex;flex-direction:column;gap:22px;margin-top:36px}.it{display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;font-size:42px;line-height:1.2}
+.ck .n{width:72px;height:72px;border-radius:14px;background:var(--blue);color:#fff;font:800 40px "Saira";display:flex;align-items:center;justify-content:center}
+.it small{display:block;font-size:34px;color:var(--muted-light);margin-top:6px}
+.cta{font-family:"Saira",sans-serif;font-weight:800;line-height:.9;color:var(--night)}
+.res{margin-top:40px;align-self:flex-start;background:var(--cyan);color:var(--night);font:800 54px "Saira";text-transform:uppercase;border-radius:18px;padding:16px 28px;line-height:1}
+.cad{margin-top:40px;display:flex;flex-direction:column;gap:20px}
+.cad .o{border-radius:22px;padding:22px 30px;font-size:42px;line-height:1.2;background:rgba(245,246,250,.08);border:2px solid rgba(245,246,250,.25)}
+.cad .o.d{border-color:var(--cyan);background:rgba(0,206,201,.10)}
+.cad .o small{display:block;font:600 28px "Geist Mono",monospace;text-transform:uppercase;margin-bottom:6px;opacity:.9}
+.cad .o.d small{color:var(--cyan)}
+.dois{margin-top:40px;display:flex;flex-direction:column;gap:30px}
+.dois .l{display:flex;justify-content:space-between;font-size:42px;margin-bottom:12px}
+.dois .l b{font-family:"Geist Mono",monospace;white-space:nowrap}
+.dois .tr{height:96px;border-radius:14px;position:relative;overflow:hidden;background:rgba(30,39,46,.18)}
+.dois .tr i{position:absolute;inset:0 auto 0 0;border-radius:14px}
+.soma{margin-top:34px;font-size:46px;line-height:1.2;padding-left:26px;border-left:8px solid var(--night);font-weight:600}
+.soma b{font-family:"Geist Mono",monospace;white-space:nowrap}
+
+.cad .o.x{border-color:rgba(245,246,250,.25)} .cad .o.x s{text-decoration-color:var(--cyan);text-decoration-thickness:5px}
+
+.tl{margin-top:40px;background:rgba(30,39,46,.12);border-radius:22px;padding:26px 30px}
+.tl .l{display:flex;justify-content:space-between;align-items:baseline;font-size:42px}
+.tl .l b{font:800 120px "Saira";line-height:1;color:var(--night)}
+.tl .tr{height:80px;border-radius:14px;position:relative;overflow:hidden;background:rgba(30,39,46,.18);margin-top:16px}
+.tl .tr i{position:absolute;inset:0 auto 0 0;width:100%;border-radius:14px;background:var(--night)}
+.tl .ax{display:flex;justify-content:space-between;font:600 30px "Geist Mono",monospace;margin-top:10px;color:rgba(255,255,255,.95)}
+
+.sem{margin-top:40px;display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.sem .d{border-radius:18px;padding:16px 0 18px;text-align:center;background:rgba(245,246,250,.08);border:2px solid rgba(245,246,250,.2)}
+.sem .d small{display:block;font:600 26px "Geist Mono",monospace;text-transform:uppercase;opacity:.85}
+.sem .d b{display:block;font:800 64px "Saira";line-height:1.05}
+.sem .d.ok{background:var(--cyan);color:var(--night);border-color:var(--cyan)}
+.sem .d.x{opacity:.55}.sem .d.x b{text-decoration:line-through;text-decoration-color:var(--cyan);text-decoration-thickness:6px}
+.leg{display:flex;justify-content:space-between;font:600 28px "Geist Mono",monospace;margin-top:12px;color:#A3AFB8}
+.prop{margin-top:36px;background:rgba(30,39,46,.14);border-radius:22px;padding:26px 30px}
+.prop .l{display:flex;justify-content:space-between;align-items:baseline;font-size:40px}
+.prop .l b{font:800 120px "Saira";line-height:1;color:var(--night)}
+.prop .tr{height:60px;border-radius:14px;position:relative;overflow:hidden;background:rgba(30,39,46,.18);margin-top:14px}
+.prop .tr i{position:absolute;inset:0 auto 0 0;width:41.7%;border-radius:14px;background:var(--night)}
+.prop .ax{display:flex;justify-content:space-between;font:600 28px "Geist Mono",monospace;margin-top:10px;color:rgba(255,255,255,.95)}
+.prop .eq{font:600 44px "Geist Mono",monospace;margin-top:20px;color:#fff}
+.prop .eq b{color:var(--night)}
+
+.ipc{margin-top:40px;background:rgba(245,246,250,.08);border:2px solid rgba(245,246,250,.22);border-radius:22px;padding:28px 32px}
+.ipc .l{display:flex;justify-content:space-between;align-items:baseline;font-size:40px}
+.ipc .l b{font:800 150px "Saira";line-height:1;color:var(--cyan);white-space:nowrap}
+.ipc .tr{height:60px;border-radius:14px;position:relative;overflow:hidden;background:rgba(245,246,250,.10);margin-top:16px}
+.ipc .tr i{position:absolute;inset:0 auto 0 0;width:100%;border-radius:14px;background:var(--cyan)}
+.ipc .ax{display:flex;justify-content:space-between;font:600 28px "Geist Mono",monospace;margin-top:10px;color:#A3AFB8}
+.sb{margin-top:36px;display:flex;flex-direction:column;gap:26px}
+.sb .l{display:flex;justify-content:space-between;font-size:42px;margin-bottom:10px}
+.sb .l b{font-family:"Geist Mono",monospace;white-space:nowrap}
+.sb .tr{height:90px;border-radius:14px;position:relative;overflow:hidden;background:rgba(30,39,46,.18)}
+.sb .tr i{position:absolute;inset:0 auto 0 0;border-radius:14px}
+</style></head><body><section class="cena cloud" data-dur="3.0" data-camera="aproxima"><div class="camera">
+  <img class="logo topo" src="marca/logos/mentor-logo-claro.svg" data-in="-1">
+  <div class="t1" style="font-size:96px" data-palavras data-in="-0.8" data-ritmo="0.08">Vendi pelo custo antigo. Na reposição, faltou.</div>
+  <div style="margin-top:44px;background:rgba(30,39,46,.08);border-radius:22px;padding:30px 34px" data-in="-0.3">
+    <div style="display:flex;justify-content:space-between;font-size:40px;margin-bottom:12px"><span>Custo antigo</span><b class="mono">R$ 50</b></div>
+    <div style="height:70px;border-radius:12px;position:relative;overflow:hidden;background:rgba(30,39,46,.08);margin-bottom:24px"><i style="position:absolute;inset:0 auto 0 0;width:89%;border-radius:12px;background:#C5CBD3" data-growx="0" data-dur="0.6"></i></div>
+    <div style="display:flex;justify-content:space-between;font-size:40px;margin-bottom:12px;color:var(--blue)"><span>Nota nova</span><b class="mono">R$ 56</b></div>
+    <div style="height:70px;border-radius:12px;position:relative;overflow:hidden;background:rgba(30,39,46,.08)"><i style="position:absolute;inset:0 auto 0 0;width:100%;border-radius:12px;background:var(--blue)" data-growx="0.3" data-dur="0.8" data-pulsa="1.4" data-som="impacto"></i></div>
+  </div>
+  <p class="ap" style="color:var(--muted-light);font-size:44px" data-in="1.0">Valores de exemplo.</p>
+</div></section><section class="cena night" data-dur="5.0" data-trans="empurra" data-camera="desliza"><div class="quadrado livre" style="width:420px;height:420px;right:-190px;top:880px;background:rgba(0,206,201,.10)" data-flutua></div><div class="camera" style="justify-content:space-between">
+  <img class="logo" src="marca/logos/mentor-logo-escuro.svg" data-in="0" style="align-self:flex-start">
+  <div>
+    <div class="res" style="margin-top:10px" data-in="0" data-from="zoom">A resposta primeiro</div>
+    <div class="t2" style="font-size:90px;margin-top:26px" data-palavras data-in="0" data-ritmo="0.08">Preço se faz pela reposição.</div>
+    <div class="ipc" data-in="0" data-from="left">
+      <div class="l"><span>Inflação oficial<br>em 12 meses</span><b><span data-count="4.82" data-decimals="2" data-in="0" data-dur="1.0">4,82</span>%</b></div>
+      <div class="ax" style="margin-top:18px;font-size:30px;color:#F5F6FA"><span>O que custava R$ 100</span><span>R$ 100,00</span></div>
+      <div class="tr" style="margin-top:8px"><i style="width:95.4%;background:rgba(245,246,250,.45)" data-growx="0" data-dur="1.0"></i></div>
+      <div class="ax" style="margin-top:14px;font-size:30px;color:var(--cyan)"><span>Hoje, em média</span><span>R$ 104,82</span></div>
+      <div class="tr" style="margin-top:8px"><i data-growx="0.2" data-dur="1.0"></i></div>
+    </div>
+    <p class="ap" style="font-size:42px;margin-top:30px;color:var(--cyan)" data-in="1.4" data-pulsa="3.0">Na prática: confiro a última nota dos 20 que mais vendo.</p>
+  </div>
+  <p class="fn" style="margin:0" data-in="2.6">Fonte: IBGE, IPCA (nov/2026).</p>
+</div></section><section class="cena blue" data-dur="5.0" data-trans="mascara" data-camera="afasta"><div class="quadrado livre" style="width:420px;height:420px;right:-180px;top:900px;background:rgba(30,39,46,.12)" data-flutua></div><div class="camera" style="justify-content:space-between">
+  <img class="logo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0" style="align-self:flex-start">
+  <div>
+    <div class="t2" style="font-size:90px" data-palavras data-in="0" data-ritmo="0.08">Vendo por R$ 80. Quanto sobra?</div>
+    <div class="sb" data-in="0" data-from="left">
+      <div><div class="l"><span>Com o custo antigo (R$ 50)</span><b>R$ 30</b></div><div class="tr"><i style="width:100%;background:rgba(245,246,250,.55)" data-growx="0" data-dur="1.0"></i></div></div>
+      <div data-in="0.4" data-from="left"><div class="l"><span>Com a nota nova (R$ 56)</span><b>R$ 24</b></div><div class="tr"><i style="width:80%;background:var(--night)" data-growx="0.5" data-dur="1.0"></i></div></div>
+    </div>
+    <p class="soma" data-in="1.4" data-som="impacto" data-pulsa="2.2">Mesmo preço, 20% a menos de sobra.</p>
+    <p class="ap" style="font-size:36px;margin-top:18px;color:rgba(255,255,255,.95)" data-in="1.8">Valores de exemplo.</p>
+  </div>
+  <p class="fn" style="margin:0;color:rgba(255,255,255,.92);opacity:1" data-in="2.0">Sobra = preço − custo. Antes de impostos e despesas.</p>
+</div></section><section class="cena cloud" data-dur="4.5" data-trans="sobe" data-camera="desliza"><div class="camera" style="justify-content:space-between">
+  <img class="logo" src="marca/logos/mentor-logo-claro.svg" style="align-self:flex-start">
+  <div><div class="rot" data-in="0"><span class="marcador acc-bg"></span>Na prática, esta semana</div>
+    <div class="t2" style="font-size:92px;margin-top:22px" data-palavras data-in="0" data-ritmo="0.06">Meu preço de reposição em 5 passos</div>
+    <div class="ck">
+      <div class="it" data-in="0.65" data-from="left"><span class="n">1</span><span>Puxo os 20 que mais vendo<small>É ali que a diferença pesa.</small></span></div>
+      <div class="it" data-in="1.10" data-from="left"><span class="n">2</span><span>Comparo custo antigo × nota nova<small>A última nota de compra de cada um.</small></span></div>
+      <div class="it" data-in="1.55" data-from="left"><span class="n">3</span><span>Refaço a sobra pela nota nova<small>Preço menos o custo de repor.</small></span></div>
+      <div class="it" data-in="2.00" data-from="left"><span class="n">4</span><span>Ajusto antes de repor<small>Não depois que o dinheiro sumiu.</small></span></div>
+      <div class="it" data-in="2.45" data-from="left"><span class="n" data-pulsa="3.2">5</span><span>Revejo a cada nota que chega<small>Custo mudou, a conta muda.</small></span></div>
+    </div></div>
+  <p class="fn" style="margin:0;color:var(--muted-light);opacity:1">Fonte: IBGE, IPCA (nov/2026): 4,82% em 12 meses.</p>
+</div></section><section class="cena blue" data-dur="3.0" data-trans="zoom" data-camera="aproxima"><div class="camera">
+  <img src="marca/logos/mentor-logo-sobre-azul.svg" style="height:96px;align-self:flex-start">
+  <div class="fala" style="font-size:96px;margin-top:56px" data-palavras data-in="0.1">Comente</div>
+  <div class="cta" style="font-size:150px" data-in="0.3" data-from="zoom" data-pulsa="1.0" data-som="impacto">REPOR</div>
+  <div class="fala" style="font-size:64px;margin-top:24px" data-palavras data-in="0.6" data-ritmo="0.06">que eu te mando a planilha do preço de reposição.</div>
+</div></section></body></html>

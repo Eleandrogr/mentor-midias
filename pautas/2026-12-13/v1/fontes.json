@@ -1,0 +1,38 @@
+[
+ {
+  "peca": "p2",
+  "valor": "4,82%",
+  "rotulo": "IPCA acumulado em 12 meses até novembro de 2026",
+  "fonte": "IBGE, IPCA",
+  "ano": "nov/2026 (divulgado em 11/12/2026)",
+  "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro",
+  "trecho": "IPCA de novembro de 2026: 0,36%; “nos últimos 12 meses, o índice ficou em 4,82%”; acumulado no ano 4,47%"
+ },
+ {
+  "peca": "p3",
+  "valor": "1 domingo a cada 3 semanas",
+  "rotulo": "repouso semanal no comércio deve coincidir com o domingo",
+  "fonte": "Lei 10.101/2000, art. 6º, parágrafo único",
+  "ano": "texto vigente (Planalto, consultado em 12/12/2026)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l10101.htm",
+  "trecho": "“O repouso semanal remunerado deverá coincidir, pelo menos uma vez no período máximo de três semanas, com o domingo” [...] (o restante ressalva as demais normas de proteção ao trabalho e a negociação coletiva)"
+ },
+ {
+  "peca": "p3",
+  "valor": "trabalho aos domingos autorizado no comércio",
+  "rotulo": "observada a legislação municipal",
+  "fonte": "Lei 10.101/2000, art. 6º, caput",
+  "ano": "texto vigente",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l10101.htm",
+  "trecho": "“Fica autorizado o trabalho aos domingos nas atividades do comércio em geral, observada a legislação municipal”"
+ },
+ {
+  "peca": "p1/p2/p3",
+  "valor": "exemplos",
+  "rotulo": "teto de R$ 500 na gaveta (p1); custo R$ 50 × R$ 56 e preço R$ 80 (p2)",
+  "fonte": "valores de exemplo, marcados na arte e na legenda",
+  "ano": null,
+  "url": null,
+  "trecho": null
+ }
+]
