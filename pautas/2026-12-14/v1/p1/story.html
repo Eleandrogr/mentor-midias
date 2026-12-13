@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css">
+<style>
+  .cena .camera { padding: 250px 88px 340px 88px; justify-content: space-between; }
+  .q { font-family: "Saira", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 90px; line-height: .93; }
+  .r { font-family: "Saira", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 52px; line-height: 1; color: var(--night); margin-top: 14px; }
+  .porta { position: absolute; right: -230px; top: 520px; width: 460px; height: 760px; border: 30px solid rgba(30,39,46,.12); border-radius: 40px 40px 0 0; }
+  .gr { background: #F5F6FA; color: var(--night); border-radius: 30px; padding: 22px 30px 22px; box-shadow: 0 14px 30px rgba(30,39,46,.22); }
+  .gr .tt { display: flex; justify-content: space-between; align-items: baseline; font-size: 38px; font-weight: 600; }
+  .gr .tt small { font: 600 26px "Geist Mono", monospace; color: #5B6670; text-transform: uppercase; }
+  .pp { display: grid; grid-template-columns: repeat(10, 1fr); gap: 8px 8px; margin-top: 14px; }
+  .pp i { display: block; height: 36px; position: relative; }
+  .pp i:before { content: ""; position: absolute; left: 50%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: #C5CBD3; }
+  .pp i:after { content: ""; position: absolute; left: 50%; top: 16px; width: 26px; height: 20px; margin-left: -13px; border-radius: 13px 13px 5px 5px; background: #C5CBD3; }
+  .pp i.c:before, .pp i.c:after { background: var(--blue); }
+  .gr .eq { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; font: 600 40px "Geist Mono", monospace; }
+  .gr .eq b { font: 800 72px "Saira"; color: var(--blue); line-height: 1; }
+  .gr .leg { font: 600 26px "Geist Mono", monospace; color: #5B6670; margin-top: 4px; }
+  .ps { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .ps .p { display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: center; font-size: 38px; line-height: 1.15; }
+  .ps .n { width: 56px; height: 56px; border-radius: 12px; background: var(--night); color: #fff; font: 800 34px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .resp { border: 3px solid rgba(255,255,255,.55); border-radius: 28px; padding: 14px 36px; }
+  .resp .p1 { font-size: 38px; font-weight: 600; }
+  .resp .k { font-family: "Saira", sans-serif; font-weight: 800; font-size: 84px; line-height: .9; margin: 2px 0; color: var(--night); }
+  .resp .s { font-size: 34px; line-height: 1.15; color: rgba(255,255,255,.95); }
+  .resp .c { font-size: 30px; margin-top: 8px; padding-top: 8px; border-top: 2px solid rgba(255,255,255,.3); color: #fff; }
+</style></head><body>
+<section class="cena blue"><div class="porta livre"></div><div class="camera">
+  <img class="logo" src="marca/logos/mentor-logo-sobre-azul.svg" style="height:64px;align-self:flex-start">
+  <div>
+    <div class="q">Entraram 40. Compraram 12. E na sua loja?</div>
+    <div class="r">Conto quem entra, não só quem compra.</div>
+  </div>
+  <div>
+    <div class="gr">
+      <div class="tt"><span>Quem entrou no sábado</span><small>exemplo</small></div>
+      <div class="pp" id="pp"></div>
+      <div class="eq"><span>12 ÷ 40 =</span><b>30%</b></div>
+      <div class="leg">em azul: quem comprou · conversão = vendas ÷ entradas</div>
+    </div>
+    <div class="ps">
+      <div class="p"><span class="n">1</span><span>Um risco para cada pessoa que entra</span></div>
+      <div class="p"><span class="n">2</span><span>No fim do dia, conto as vendas</span></div>
+      <div class="p"><span class="n">3</span><span>Divido vendas por entradas</span></div>
+    </div>
+  </div>
+  <div class="resp">
+    <div class="p1">Responda este story com</div>
+    <div class="k">PORTA</div>
+    <div class="s">e eu te mando a planilha de quem entra × quem compra.</div>
+    <div class="c">Hoje, 12h15, no feed: até quando cobrar dívida antiga.</div>
+  </div>
+</div></section>
+<script>
+const pp = document.getElementById('pp'); const on = new Set([2,5,9,13,16,21,24,27,31,34,36,39]);
+for (let k = 0; k < 40; k++) { const i = document.createElement('i'); if (on.has(k)) i.className = 'c'; pp.appendChild(i); }
+</script>
+</body></html>

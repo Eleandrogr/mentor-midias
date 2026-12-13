@@ -1,0 +1,12 @@
+[
+ {"peca": "p2", "valor": "5 anos", "rotulo": "prazo para cobrar dívida líquida escrita em instrumento público ou particular",
+  "fonte": "Código Civil (Lei 10.406/2002), art. 206, § 5º, I", "ano": "texto compilado vigente (Planalto, consultado em 13/12/2026)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "trecho": "Prescreve: § 5º Em cinco anos: I - a pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular"},
+ {"peca": "p2", "valor": "1 vez; recomeça da data do ato", "rotulo": "interrupção da prescrição pelo reconhecimento da dívida",
+  "fonte": "Código Civil, art. 202, caput, VI e parágrafo único", "ano": "texto compilado vigente (Planalto, consultado em 13/12/2026)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "trecho": "A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á: [...] VI - por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor. Parágrafo único: A prescrição interrompida recomeça a correr da data do ato que a interrompeu [...]"},
+ {"peca": "p1/p2/p3", "valor": "exemplos", "rotulo": "40 entradas e 12 vendas (p1); vencimento 20/12/2021 e acordo 15/12/2026 (p2); fixas R$ 27.000, caixa R$ 18.000 (p3)",
+  "fonte": "valores e datas de exemplo, marcados na arte e na legenda", "ano": null, "url": null, "trecho": null}
+]

@@ -1,0 +1,18 @@
+{
+ "fundo": "cloud",
+ "titulo": "Tenho cliente me devendo desde 2021. Ainda cobro?",
+ "apoio": "O prazo da dívida escrita, na conta.",
+ "previa": {
+  "tipo": "linha",
+  "pontos": [
+   100,
+   84,
+   66,
+   47,
+   26,
+   6
+  ],
+  "rotulo_fim": "prazo"
+ },
+ "chamada": "Arraste para ver a conta"
+}

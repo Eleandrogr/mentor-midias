@@ -1,0 +1,22 @@
+{
+ "contexto": "Segunda, 14/12. Pauta pedida pelo Eleandro às 17h41 de 13/12 (a execução automática das 05:47 não gerou a pauta de 14/12). Último dia publicado: 10/12; 13/12 aprovada mas não agendada (Buffer ligado a outra conta). Grade prevista de 13/12: story blue, carrossel cloud, reel night → 14/12 abre em blue (o último post previsto ou publicado é night em qualquer caso). 13/12: carrossel Estoque, reel Pessoas → 14/12 carrossel Contratos, reel Financeiro, story Vendas. Só 2 módulos livres (Vendas e Contratos) para 3 peças: Financeiro repete o módulo do story de 13/12, em outro formato. 13/12 teve teste (reel curto 3/5) → 14/12 sem teste. Sem vídeo de gente real e sem prints do Mentor. Buffer ainda na conta geresrozan@gmail.com (sem canais): sem métricas novas; usados os aprendizados gravados em 10/12.",
+ "teste": null,
+ "p1": {"formato": "story", "fundo": "blue", "modulo": "Vendas", "angulo": "mini-dica de 1 passo",
+  "tema": "Vendas: taxa de conversão da loja — contar quem entra e quem compra no dia e dividir (vendas ÷ entradas)",
+  "cliente_ideal": "Dono de loja de rua ou de shopping que olha só o faturamento do dia e não sabe quantas pessoas entraram e saíram sem comprar em dezembro",
+  "objetivo": "lead (resposta PORTA)",
+  "cta": "Responda este story com PORTA e eu te mando a planilha de quem entra × quem compra",
+  "teste_do_envio": "Mandaria para o gerente ou para quem fica na porta, para começarem a contar hoje"},
+ "p2": {"formato": "carrossel", "fundo": "cloud", "modulo": "Contratos", "angulo": "educativo",
+  "tema": "Contratos: dívida de cliente escrita em contrato ou documento tem 5 anos para ser cobrada (Código Civil, art. 206, § 5º, I); o reconhecimento da dívida pelo devedor, mesmo fora da Justiça, interrompe o prazo uma única vez e a contagem recomeça (art. 202, VI e parágrafo único); revisar antes de virar o ano as dívidas de 2021 e 2022",
+  "cliente_ideal": "Dono de comércio, serviço ou distribuidora que vendeu a prazo anos atrás, tem cliente devendo desde 2021 ou 2022 e deixou para cobrar 'um dia'",
+  "objetivo": "salvamento",
+  "cta": "Comente PRAZO que eu te mando a planilha dos prazos de cobrança",
+  "teste_do_envio": "Mandaria para o sócio ou para o advogado, para separarem as dívidas que ainda dá para cobrar antes de o prazo vencer"},
+ "p3": {"formato": "reel", "fundo": "night", "modulo": "Financeiro", "angulo": "dor",
+  "tema": "Financeiro: quantos dias o caixa aguenta se a venda parar — caixa ÷ (despesas fixas do mês ÷ 30), conta pronta com valores de exemplo, antes de janeiro",
+  "cliente_ideal": "Dono de PME que fecha dezembro com dinheiro no banco e não sabe por quantos dias ele paga as contas fixas se o movimento cair",
+  "objetivo": "alcance",
+  "cta": "Comente DIAS que eu te mando a planilha dos dias de caixa",
+  "teste_do_envio": "Mandaria para o sócio ou para o contador, para decidirem quanto guardar antes de janeiro"}
+}
