@@ -1,0 +1,40 @@
+{
+ "contexto": "Terça, 15/12. Execução automática de 14/12 às 05:50. Último dia previsto: 14/12 (reel night) → 15/12 abre em blue. 14/12: carrossel Contratos, reel Financeiro → 15/12 carrossel Pessoas, reel Estoque; story Financeiro (story fora da regra de módulo; tema diferente dos dias de caixa). 14/12 sem teste → 15/12 com teste (reel curto 4/5). Sem vídeo de gente real e sem prints do Mentor. Buffer: conector na conta geresrozan@gmail.com ('My organization'); list_posts na organização 6aefab98f8cdcb8bed5e3fe8 devolveu 403 'Account is not allowed to perform this action' → sem métricas novas; usados os aprendizados gravados em 10/12.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 4/5: reel curto de 11,4 s (4 cenas, contador de voltas do estoque subindo no quadro 0) × reels de ~15-17 s. Medir tempo médio assistido (% da duração) e alcance."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "mini-dica de 1 passo",
+  "tema": "Financeiro: somar as tarifas bancárias pagas em 2026 no extrato e levar o total ao gerente antes de renovar o pacote",
+  "cliente_ideal": "Dono de PME que paga pacote de tarifas, TED e boleto sem olhar o total do ano",
+  "objetivo": "lead (resposta TARIFA)",
+  "cta": "Responda este story com TARIFA e eu te mando a planilha das tarifas do ano",
+  "teste_do_envio": "Mandaria para quem cuida do financeiro ou para o contador, para somarem as tarifas antes de janeiro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: intervalo de almoço no pico do Natal — jornada acima de 6 h exige no mínimo 1 h de intervalo e de 4 a 6 h, 15 min (CLT, art. 71, caput e § 1º); intervalo cortado paga só o tempo suprimido com +50% (art. 71, § 4º); convenção pode reduzir até 30 min (art. 611-A, III)",
+  "cliente_ideal": "Dono de loja ou restaurante com a casa cheia em dezembro, onde o funcionário engole o almoço em 20 minutos para voltar ao balcão",
+  "objetivo": "salvamento",
+  "cta": "Comente ALMOÇO que eu te mando a planilha da escala de almoço",
+  "teste_do_envio": "Mandaria para o gerente da loja, para montarem a escala do almoço por turnos antes do pico do Natal"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "educativo",
+  "tema": "Estoque: giro do estoque — custo do que vendi no ano ÷ estoque médio = voltas; 365 ÷ voltas = dias que o produto fica na prateleira; conta antes do inventário de 31/12 (valores de exemplo)",
+  "cliente_ideal": "Dono de comércio que vai contar o estoque em 31/12 e não sabe quanto tempo o dinheiro fica parado na prateleira",
+  "objetivo": "alcance",
+  "cta": "Comente GIRO que eu te mando a planilha do giro de estoque",
+  "teste_do_envio": "Mandaria para o sócio ou para o comprador, para decidirem o que não recomprar em janeiro"
+ }
+}

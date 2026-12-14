@@ -1,0 +1,105 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "Pergunta sobre tarifas com 3 passos sobre azul",
+   "ousada": "Extrato de jan a nov em barras (exemplo) com outubro aceso e o total R$ 1.040 em destaque",
+   "estranha": "Story como um boleto do próprio banco cobrando a si mesmo",
+   "escolhida": "ousada",
+   "por_que": "as 11 barras mostram que a tarifa pinga todo mês; o boleto confunde e parece golpe"
+  },
+  "quebra_de_padrao": "anel decorativo (moeda) sangrando pela direita",
+  "formato": "story PNG",
+  "fundo_inicial": "blue",
+  "regra_seguida": "Story acima do carrossel (confiança média): story PNG com CTA de resposta e chamada para o carrossel"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "Capa com a pergunta + texto da lei",
+   "ousada": "Capa com duas barras: almoçou 20 min × mínimo 60 min; s2 com as faixas da jornada; s3 com a conta do intervalo cortado chegando a R$ 200 no mês",
+   "estranha": "Carrossel como um relógio de ponto marcando o almoço",
+   "escolhida": "ousada",
+   "por_que": "a barra de 20 contra 60 mostra o problema antes da explicação; o relógio de ponto não traz a conta"
+  },
+  "quebra_de_padrao": "'1 hora' gigante sangrando pela direita no s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Loja cheia. Meu funcionário almoçou em 20 minutos",
+   "apoio": "O que a CLT diz e quanto custa.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Almoçou",
+      "valor": 20
+     },
+     {
+      "rotulo": "Mínimo acima de 6 h",
+      "valor": 60,
+      "destaque": true
+     }
+    ],
+    "sufixo": " min"
+   },
+   "chamada": "Arraste para ver a conta"
+  },
+  "slides": [
+   "capa cloud (capa.py, barras 20 × 60 min)",
+   "s2 night animado 5,5 s: Mais de 6 horas: 1 hora de intervalo / 1 h × 15 min / Fonte: CLT, art. 71, caput e § 1º",
+   "s3 blue animado 5,5 s: Cortou o intervalo? Paga o tempo cortado + 50% / R$ 2.200 ÷ 220 = R$ 10; 40 min × R$ 15 = R$ 10; 20 dias = R$ 200 (exemplo) / Fonte: CLT, art. 71, § 4º",
+   "s4 cloud PNG: almoço da equipe em 5 passos",
+   "s5 blue PNG: CTA ALMOÇO"
+  ],
+  "semente_trilha": 3492
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "Conta do giro em tela escura",
+   "ousada": "Três caixas de estoque (R$ 80.000, exemplo) esvaziando uma após a outra no quadro 0 enquanto o contador de voltas sobe até 3",
+   "estranha": "Prateleira girando como roleta",
+   "escolhida": "ousada",
+   "por_que": "as caixas esvaziando são o giro acontecendo no quadro 0 (problema de gancho); a roleta sugere sorte"
+  },
+  "quebra_de_padrao": "'122 dias' gigante sangrando pela direita na cena 2",
+  "formato": "reel curto (teste 4/5)",
+  "fundo_inicial": "night",
+  "cenas": [
+   {
+    "n": 1,
+    "papel": "gancho + estoque esvaziando 3 vezes, contador 0→3",
+    "fundo": "night",
+    "dur": 3.2,
+    "camera": "aproxima"
+   },
+   {
+    "n": 2,
+    "papel": "a conta: 240.000 ÷ 80.000 = 3; 365 ÷ 3 = 122 dias (exemplo)",
+    "fundo": "blue",
+    "dur": 3.4,
+    "trans": "empurra",
+    "camera": "desliza"
+   },
+   {
+    "n": 3,
+    "papel": "na prática, 3 passos",
+    "fundo": "cloud",
+    "dur": 3.0,
+    "trans": "mascara",
+    "camera": "afasta"
+   },
+   {
+    "n": 4,
+    "papel": "CTA GIRO",
+    "fundo": "blue",
+    "dur": 1.8,
+    "trans": "zoom",
+    "camera": "aproxima"
+   }
+  ],
+  "semente_trilha": 3493
+ }
+]

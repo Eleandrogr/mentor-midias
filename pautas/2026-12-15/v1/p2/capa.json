@@ -1,0 +1,5 @@
+{"fundo": "cloud",
+ "titulo": "Loja cheia. Meu funcionário almoçou em 20 minutos",
+ "apoio": "O que a CLT diz e quanto custa.",
+ "previa": {"tipo": "barras", "series": [{"rotulo": "Almoçou", "valor": 20}, {"rotulo": "Mínimo acima de 6 h", "valor": 60, "destaque": true}], "sufixo": " min"},
+ "chamada": "Arraste para ver a conta"}

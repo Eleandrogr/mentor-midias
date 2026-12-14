@@ -1,0 +1,51 @@
+[
+ {
+  "peca": "p2",
+  "dado": "Trabalho contínuo acima de 6 h: intervalo de no mínimo 1 hora",
+  "fonte": "CLT (Decreto-Lei 5.452/1943), art. 71, caput",
+  "frase": "Em qualquer trabalho contínuo, cuja duração exceda de 6 (seis) horas, é obrigatória a concessão de um intervalo [...] o qual será, no mínimo, de 1 (uma) hora",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+ },
+ {
+  "peca": "p2",
+  "dado": "Acima de 4 h e até 6 h: intervalo de 15 minutos",
+  "fonte": "CLT, art. 71, § 1º",
+  "frase": "Não excedendo de 6 (seis) horas o trabalho, será, entretanto, obrigatório um intervalo de 15 (quinze) minutos quando a duração ultrapassar 4 (quatro) horas",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+ },
+ {
+  "peca": "p2",
+  "dado": "Intervalo não concedido ou parcial: paga só o período suprimido, com acréscimo de 50% sobre a hora normal, natureza indenizatória",
+  "fonte": "CLT, art. 71, § 4º (redação da Lei 13.467/2017)",
+  "frase": "implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
+ },
+ {
+  "peca": "p2",
+  "dado": "Convenção ou acordo coletivo pode reduzir o intervalo até 30 min em jornadas acima de 6 h",
+  "fonte": "CLT, art. 611-A, III (Lei 13.467/2017)",
+  "frase": "III - intervalo intrajornada, respeitado o limite mínimo de trinta minutos para jornadas superiores a seis horas",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
+ },
+ {
+  "peca": "p2",
+  "dado": "Salário R$ 2.200 ÷ 220 h = R$ 10 a hora; 40 min cortados × R$ 15 = R$ 10 por dia; 20 dias = R$ 200 no mês",
+  "fonte": "exemplo (conta)",
+  "frase": "valores de exemplo, marcados na arte e na legenda",
+  "url": null
+ },
+ {
+  "peca": "p3",
+  "dado": "Custo do que vendi no ano R$ 240.000 ÷ estoque médio R$ 80.000 = 3 voltas; 365 ÷ 3 ≈ 122 dias",
+  "fonte": "exemplo (conta)",
+  "frase": "valores de exemplo, marcados na arte e na legenda",
+  "url": null
+ },
+ {
+  "peca": "p1",
+  "dado": "Tarifas de jan a nov (R$ 89 a R$ 112 por mês) e total de R$ 1.040",
+  "fonte": "exemplo",
+  "frase": "valores de exemplo, marcados na arte",
+  "url": null
+ }
+]
