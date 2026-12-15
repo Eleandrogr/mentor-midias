@@ -1,0 +1,40 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "3 passos sobre azul",
+   "ousada": "prateleira quase vazia contra 24 caixas no depósito",
+   "estranha": "story só com uma prateleira vazia",
+   "escolhida": "ousada",
+   "por_que": "a comparação mostra o problema sem explicação"
+  },
+  "quebra_de_padrao": "caixa decorativa sangrando à direita",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "texto da lei em slides",
+   "ousada": "vitrine de 12 peças com 5 interrogações e a etiqueta completa montada linha a linha",
+   "estranha": "carrossel inteiro sem nenhum preço",
+   "escolhida": "ousada",
+   "por_que": "a vitrine com buracos é reconhecida na hora"
+  },
+  "quebra_de_padrao": "'R$ ?' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3502
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "citação do artigo",
+   "ousada": "calendário em que o vencimento pula do feriado para a segunda",
+   "estranha": "contrato de gorro de Natal",
+   "escolhida": "ousada",
+   "por_que": "o pulo no calendário responde à pergunta do gancho"
+  },
+  "quebra_de_padrao": "'+3 dias' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3503
+ }
+]

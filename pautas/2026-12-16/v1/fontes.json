@@ -1,0 +1,80 @@
+{
+ "p1": [
+  {
+   "dado": "2 na prateleira, 24 no depósito",
+   "fonte": "exemplo",
+   "frase": "valores de exemplo, marcados na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Preço à vista em caracteres legíveis na etiqueta ou na vitrine",
+   "fonte": "Lei 10.962/2004, art. 2º, I",
+   "frase": "mediante divulgação do preço à vista em caracteres legíveis",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+  },
+  {
+   "dado": "Se houver preços diferentes para o mesmo produto, o consumidor paga o menor",
+   "fonte": "Lei 10.962/2004, art. 5º",
+   "frase": "(paráfrase da página) havendo divergência de preços para o mesmo produto, o consumidor paga o menor",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+  },
+  {
+   "dado": "Preço visível enquanto a loja estiver aberta",
+   "fonte": "Decreto 5.903/2006, art. 4º",
+   "frase": "devem ficar sempre visíveis aos consumidores enquanto o estabelecimento estiver aberto ao público",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+  },
+  {
+   "dado": "Etiqueta virada para o cliente",
+   "fonte": "Decreto 5.903/2006, art. 5º",
+   "frase": "deverá ter sua face principal voltada ao consumidor",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+  },
+  {
+   "dado": "No parcelado: total, número e valor das parcelas, juros e acréscimos; informar só a parcela é infração",
+   "fonte": "Decreto 5.903/2006, arts. 3º e 9º, IV",
+   "frase": "(paráfrase da página) informar preços apenas em parcelas, obrigando o consumidor a calcular o total, é infração",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+  },
+  {
+   "dado": "R$ 259 à vista; 10x R$ 29,90 = R$ 299,00; juros de 2,7% ao mês (1ª parcela em 30 dias)",
+   "fonte": "exemplo (conta)",
+   "frase": "valor presente de 10 parcelas de R$ 29,90 a 2,7% a.m. = R$ 259,00",
+   "url": null
+  },
+  {
+   "dado": "12 peças na vitrine, 7 com preço e 5 sem",
+   "fonte": "exemplo",
+   "frase": "marcado como exemplo na capa, no slide 2 e no vídeo",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Vencimento em feriado é prorrogado até o dia útil seguinte",
+   "fonte": "Código Civil (Lei 10.406/2002), art. 132, § 1º",
+   "frase": "Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html"
+  },
+  {
+   "dado": "Vale se a lei ou o contrato não disser outra coisa",
+   "fonte": "Código Civil, art. 132, caput",
+   "frase": "Salvo disposição legal ou convencional em contrário, computam-se os prazos",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html"
+  },
+  {
+   "dado": "25/12/2026 é sexta-feira e feriado nacional",
+   "fonte": "Agência Gov, calendário oficial de 2026",
+   "frase": "25 de dezembro (sexta-feira): Natal, feriado nacional",
+   "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026"
+  },
+  {
+   "dado": "01/01/2027 é sexta-feira; 28/12/2026 e 04/01/2027 são segundas-feiras",
+   "fonte": "calendário (conta)",
+   "frase": "datas calculadas na planilha (DIATRABALHO)",
+   "url": null
+  }
+ ]
+}

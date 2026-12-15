@@ -1,0 +1,37 @@
+{
+ "contexto": "Quarta, 16/12. Último 1º quadro previsto: reel de 15/12 em night, então 16/12 abre em blue, cloud, night. 15/12: carrossel Pessoas e reel Estoque; 16/12: carrossel Vendas e reel Contratos.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Estoque",
+  "angulo": "mini-dica de 1 passo",
+  "tema": "Estoque: produto que está no depósito e não na prateleira não vende; 3 rondas por dia nos 10 itens que mais saem",
+  "cliente_ideal": "Dono de loja ou mercadinho com movimento de Natal, que tem o produto no depósito e descobre a prateleira vazia no fim do dia",
+  "objetivo": "lead (resposta PRATELEIRA)",
+  "cta": "Responda este story com PRATELEIRA e eu te mando o checklist de reposição da loja",
+  "teste_do_envio": "Mandaria para o gerente ou repositor, para combinarem quem faz a ronda das 10h, 14h e 17h"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Vendas",
+  "angulo": "educativo",
+  "tema": "Vendas: vitrine de Natal sem preço — preço à vista legível em cada peça exposta (Lei 10.962/2004, art. 2º, I), visível com a loja aberta (Decreto 5.903/2006, art. 4º); no parcelado, total, parcelas e juros (arts. 3º e 9º, IV)",
+  "cliente_ideal": "Dono de loja de roupa, calçado ou presente que montou a vitrine de Natal e deixou peças sem etiqueta ou só com a parcela",
+  "objetivo": "salvamento",
+  "cta": "Comente VITRINE que eu te mando o checklist da vitrine com preço",
+  "teste_do_envio": "Mandaria para o gerente ou vitrinista, para conferirem a vitrine antes de abrir a loja"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Contratos",
+  "angulo": "dor",
+  "tema": "Contratos: vencimento que cai em feriado passa para o dia útil seguinte, salvo regra da lei ou do contrato em contrário (Código Civil, art. 132, caput e § 1º) — 25/12 (sex) vai para 28/12 (seg) e 01/01 (sex) vai para 04/01 (seg)",
+  "cliente_ideal": "Dono de empresa de serviço ou comércio com contratos e contas que vencem no Natal e no Ano Novo",
+  "objetivo": "alcance",
+  "cta": "Comente DATAS que eu te mando a planilha dos vencimentos no feriado",
+  "teste_do_envio": "Mandaria para quem paga as contas ou para o cliente, para combinarem a data antes do feriado"
+ }
+}

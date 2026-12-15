@@ -1,0 +1,349 @@
+{
+ "data": "2026-12-16",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Vendas",
+ "pilar": "Vendas",
+ "tema": "Quarta, 16 de dezembro: prateleira vazia com depósito cheio (story), vitrine de Natal sem preço (carrossel) e vencimento no feriado (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-15T09:08:43Z",
+ "atualizado_em": "2026-12-15T09:08:43Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Meu cliente só compra o que vê' e os passos em 1ª pessoa. Se não for a sua fala, troque por 'O cliente só compra o que vê' e os passos no imperativo.",
+  "Story: 2 panetones na prateleira e 24 no depósito são exemplo, marcado na arte. As rondas das 10h, 14h e 17h são sugestão. Ok?",
+  "Carrossel: gancho 'Montei a vitrine de Natal. Cadê o preço?' na sua voz. Se não for a sua situação, troque por 'Sua vitrine de Natal está com preço?'.",
+  "Carrossel: a etiqueta (R$ 259 à vista, 10x de R$ 29,90, total R$ 299,00, juros de 2,7% ao mês) e as 12 peças são exemplo. Ok?",
+  "Reel: 'Meu contrato vence dia 25, feriado. Pago quando?' na sua voz. Se não for a sua situação, troque por 'Seu contrato vence dia 25, feriado. Paga quando?'.",
+  "Reel: a regra do Código Civil vale se a lei ou o contrato não disser outra coisa, e imposto tem regra própria. É a orientação que você dá?",
+  "Você responde PRATELEIRA, VITRINE e DATAS na quarta e na quinta? Os 2 PDFs e a planilha já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: o conector segue ligado a geresrozan@gmail.com ('My organization'); list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu 403 'Account is not allowed to perform this action'. Sem métricas novas (usados os aprendizados de 10/12). As pautas de 11, 13, 14 e 15/12 estão aprovadas, mas sem IDs do Buffer no banco: pelo registro, não foram agendadas. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Sem teste hoje: 15/12 tem o reel curto 4/5; o 5/5 fica para 17/12. Story de Estoque repete o módulo do reel de 15/12 em outro formato (carrossel e reel seguem a regra: Vendas e Contratos). Se o feriado for só da cidade ou do estado, a planilha precisa dele na aba Feriados.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: calendário já visível no quadro 0 do reel, duração de 14,8 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Quarta, 16/12. Último 1º quadro previsto: reel de 15/12 em night, então 16/12 abre em blue, cloud, night. 15/12: carrossel Pessoas e reel Estoque; 16/12: carrossel Vendas e reel Contratos."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "blue",
+   "titulo": "Depósito cheio. Prateleira vazia.",
+   "angulo": "mini-dica de 1 passo",
+   "brief": {
+    "angulo": "mini-dica de 1 passo",
+    "tema": "Estoque: produto que está no depósito e não na prateleira não vende; 3 rondas por dia nos 10 itens que mais saem",
+    "cliente_ideal": "Dono de loja ou mercadinho com movimento de Natal, que tem o produto no depósito e descobre a prateleira vazia no fim do dia",
+    "objetivo": "lead (resposta PRATELEIRA)",
+    "cta": "Responda este story com PRATELEIRA e eu te mando o checklist de reposição da loja",
+    "teste_do_envio": "Mandaria para o gerente ou repositor, para combinarem quem faz a ronda das 10h, 14h e 17h"
+   },
+   "arte": "Depósito cheio. Prateleira vazia. / Meu cliente só compra o que vê. / Panetone, sábado às 15h (exemplo): na prateleira 2, no depósito 24 / 1 Listo os 10 itens que mais saem · 2 Olho a prateleira às 10h, 14h e 17h · 3 Reponho e anoto o que desceu / Responda este story com PRATELEIRA e eu te mando o checklist de reposição da loja. / Hoje, 12h15, no feed: vitrine de Natal sem preço.",
+   "material": {
+    "nome": "Checklist de reposição da loja (PDF, 1 página, com tabela das rondas)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/checklist-reposicao-prateleira.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "2 na prateleira, 24 no depósito",
+     "fonte": "exemplo",
+     "frase": "valores de exemplo, marcados na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p1/story.png",
+   "previa_asset": "a4b1e7eb4e8c9e6b110b83265824b6bd",
+   "midias_asset": [
+    "a4b1e7eb4e8c9e6b110b83265824b6bd"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 130,9; desvio 56,6)",
+     "conteúdo dentro da área segura (topo 250, rodapé 340, laterais 88)",
+     "título 90px, logo 64px",
+     "fundo blue (15/12 termina em night)",
+     "quantidades marcadas como exemplo; sem número de pesquisa",
+     "CTA PRATELEIRA com PDF pronto em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "cloud",
+   "titulo": "Montei a vitrine de Natal. Cadê o preço?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Vendas: vitrine de Natal sem preço — preço à vista legível em cada peça exposta (Lei 10.962/2004, art. 2º, I), visível com a loja aberta (Decreto 5.903/2006, art. 4º); no parcelado, total, parcelas e juros (arts. 3º e 9º, IV)",
+    "cliente_ideal": "Dono de loja de roupa, calçado ou presente que montou a vitrine de Natal e deixou peças sem etiqueta ou só com a parcela",
+    "objetivo": "salvamento",
+    "cta": "Comente VITRINE que eu te mando o checklist da vitrine com preço",
+    "teste_do_envio": "Mandaria para o gerente ou vitrinista, para conferirem a vitrine antes de abrir a loja"
+   },
+   "material": {
+    "nome": "Checklist da vitrine com preço (PDF, 1 página, com tabela vitrine × caixa)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/checklist-vitrine-com-preco.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "Preço à vista em caracteres legíveis na etiqueta ou na vitrine",
+     "fonte": "Lei 10.962/2004, art. 2º, I",
+     "frase": "mediante divulgação do preço à vista em caracteres legíveis",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+    },
+    {
+     "dado": "Se houver preços diferentes para o mesmo produto, o consumidor paga o menor",
+     "fonte": "Lei 10.962/2004, art. 5º",
+     "frase": "(paráfrase da página) havendo divergência de preços para o mesmo produto, o consumidor paga o menor",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+    },
+    {
+     "dado": "Preço visível enquanto a loja estiver aberta",
+     "fonte": "Decreto 5.903/2006, art. 4º",
+     "frase": "devem ficar sempre visíveis aos consumidores enquanto o estabelecimento estiver aberto ao público",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+    },
+    {
+     "dado": "Etiqueta virada para o cliente",
+     "fonte": "Decreto 5.903/2006, art. 5º",
+     "frase": "deverá ter sua face principal voltada ao consumidor",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+    },
+    {
+     "dado": "No parcelado: total, número e valor das parcelas, juros e acréscimos; informar só a parcela é infração",
+     "fonte": "Decreto 5.903/2006, arts. 3º e 9º, IV",
+     "frase": "(paráfrase da página) informar preços apenas em parcelas, obrigando o consumidor a calcular o total, é infração",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm"
+    },
+    {
+     "dado": "R$ 259 à vista; 10x R$ 29,90 = R$ 299,00; juros de 2,7% ao mês (1ª parcela em 30 dias)",
+     "fonte": "exemplo (conta)",
+     "frase": "valor presente de 10 parcelas de R$ 29,90 a 2,7% a.m. = R$ 259,00",
+     "url": null
+    },
+    {
+     "dado": "12 peças na vitrine, 7 com preço e 5 sem",
+     "fonte": "exemplo",
+     "frase": "marcado como exemplo na capa, no slide 2 e no vídeo",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/capa.png",
+   "previa_asset": "980868eedf5f907c90a2accefaf40832",
+   "midias_asset": [
+    "980868eedf5f907c90a2accefaf40832",
+    "4f040b228bfdf50aae08c2d651a5ab03",
+    "ec7691a0db7c72e7614520d57ff06d27",
+    "1bed25bddbe03629592f53ba837121c3",
+    "19d9eeed543b12033b8f67a475723a55"
+   ],
+   "posters_asset": [
+    null,
+    "6f5f54f391ef0a77aeb358725fe38025",
+    "fc96c476bbec93b334daa87d7fdf2830",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Montei a vitrine de Natal. Cadê o preço?\n\nPeça exposta na vitrine precisa do preço à vista, em letra legível (Lei 10.962/2004, art. 2º, I). E ele fica visível enquanto a loja estiver aberta (Decreto 5.903/2006, art. 4º).\nFontes: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm\n\nVendeu parcelado? Só o valor da parcela não basta (Decreto 5.903, arts. 3º e 9º, IV).\nExemplo de etiqueta: R$ 259 à vista, ou 10x de R$ 29,90, total R$ 299,00, juros de 2,7% ao mês. (Valores de exemplo.)\n\nNa prática, antes de abrir:\n1. Olhe a vitrine da calçada.\n2. Preço à vista em cada peça.\n3. Vende parcelado? Mostre parcelas, total e juros.\n4. Trocou a peça, troque a etiqueta.\n5. Compare com o caixa: se divergir, o cliente paga o menor (Lei 10.962, art. 5º).\n\nComente VITRINE que eu te mando o checklist da vitrine com preço.",
+     "hashtags": [
+      "#varejo",
+      "#lojista",
+      "#vitrine",
+      "#pequenasempresas",
+      "#natal"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Tem peça sem preço na sua vitrine de Natal?\n\nPeça exposta precisa do preço à vista, em letra legível (Lei 10.962/2004, art. 2º, I), visível enquanto a loja estiver aberta (Decreto 5.903/2006, art. 4º).\nFontes: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm\n\nNo parcelado, mostre também parcelas, total e juros.\n\nNa prática: olhe hoje a sua vitrine da calçada e anote o que está sem preço.\n\nComente VITRINE que eu te mando o checklist da vitrine com preço.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Quem confere o preço da vitrine na sua loja antes de abrir?\n\nA Lei 10.962/2004 (art. 2º, I) pede o preço à vista em caracteres legíveis nos produtos expostos. O Decreto 5.903/2006 pede que ele fique visível enquanto a loja estiver aberta (art. 4º) e que a venda parcelada mostre número e valor das parcelas, total e juros (art. 3º).\nFontes: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/D5903.htm\n\nExemplo de etiqueta completa: R$ 259 à vista, ou 10x de R$ 29,90, total R$ 299,00, juros de 2,7% ao mês.\n\nO que eu faria antes de abrir:\n1. Olhe a vitrine da calçada.\n2. Preço à vista em cada peça.\n3. Vende parcelado? Mostre parcelas, total e juros.\n4. Trocou a peça, troque a etiqueta.\n5. Compare com o caixa: se divergir, o cliente paga o menor (Lei 10.962, art. 5º).\n\nComente VITRINE que eu te mando o checklist da vitrine com preço.",
+     "hashtags": [
+      "#gestao",
+      "#varejo",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras 7 × 5, sem número gigante; conferir_capa ok (brilho 226,9; desvio 53,9)",
+     "título no miolo, legível no recorte 3:4",
+     "s2 e s3 animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 (maior pausa 1,4 s) e LinkedIn 1080x1350, 20,8 s; 1º quadro ok; áudio ok",
+     "fonte na arte e links do Planalto na legenda",
+     "valores de exemplo marcados; juros de 2,7% a.m. recalculados",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA VITRINE com PDF pronto em materiais/",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "night",
+   "titulo": "Meu contrato vence dia 25, feriado. Pago quando?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Contratos: vencimento que cai em feriado passa para o dia útil seguinte, salvo regra da lei ou do contrato em contrário (Código Civil, art. 132, caput e § 1º) — 25/12 (sex) vai para 28/12 (seg) e 01/01 (sex) vai para 04/01 (seg)",
+    "cliente_ideal": "Dono de empresa de serviço ou comércio com contratos e contas que vencem no Natal e no Ano Novo",
+    "objetivo": "alcance",
+    "cta": "Comente DATAS que eu te mando a planilha dos vencimentos no feriado",
+    "teste_do_envio": "Mandaria para quem paga as contas ou para o cliente, para combinarem a data antes do feriado"
+   },
+   "material": {
+    "nome": "Planilha dos vencimentos no feriado (xlsx com fórmulas: próximo dia útil, com lista de feriados editável)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-vencimentos-no-feriado.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Vencimento em feriado é prorrogado até o dia útil seguinte",
+     "fonte": "Código Civil (Lei 10.406/2002), art. 132, § 1º",
+     "frase": "Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.",
+     "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html"
+    },
+    {
+     "dado": "Vale se a lei ou o contrato não disser outra coisa",
+     "fonte": "Código Civil, art. 132, caput",
+     "frase": "Salvo disposição legal ou convencional em contrário, computam-se os prazos",
+     "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html"
+    },
+    {
+     "dado": "25/12/2026 é sexta-feira e feriado nacional",
+     "fonte": "Agência Gov, calendário oficial de 2026",
+     "frase": "25 de dezembro (sexta-feira): Natal, feriado nacional",
+     "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026"
+    },
+    {
+     "dado": "01/01/2027 é sexta-feira; 28/12/2026 e 04/01/2027 são segundas-feiras",
+     "fonte": "calendário (conta)",
+     "frase": "datas calculadas na planilha (DIATRABALHO)",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p3/poster_reel.jpg",
+   "previa_asset": "59827464145a0d4fd844f08e42126887",
+   "midias_asset": [
+    "eed6e6f7f9d97256253f378b66573f37"
+   ],
+   "posters_asset": [
+    "59827464145a0d4fd844f08e42126887"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-16/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Meu contrato vence dia 25, feriado. Pago quando?\n\nPelo Código Civil, vencimento que cai em feriado passa para o dia útil seguinte (art. 132, § 1º). Vale se a lei ou o contrato não disser outra coisa.\nFonte: https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html\n\nNeste fim de ano:\n25/12 (sexta) vai para 28/12 (segunda).\n01/01 (sexta) vai para 04/01 (segunda).\n\nNa prática, esta semana:\n1. Liste o que vence de 24/12 a 04/01.\n2. Leia a cláusula de vencimento.\n3. Imposto tem regra própria: veja com o contador.\n4. Confirme a data por escrito.\n\nComente DATAS que eu te mando a planilha dos vencimentos no feriado.",
+     "hashtags": [
+      "#contratos",
+      "#gestao",
+      "#pequenasempresas",
+      "#empreendedorismo",
+      "#fimdeano"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Tem conta ou contrato vencendo no dia 25 ou no dia 1º?\n\nPelo Código Civil, vencimento em feriado passa para o dia útil seguinte (art. 132, § 1º), se a lei ou o contrato não disser outra coisa.\nFonte: https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html\n\n25/12 vai para 28/12. 01/01 vai para 04/01.\n\nNa prática: liste hoje o que vence de 24/12 a 04/01 e leia a cláusula de cada um. Imposto tem regra própria.\n\nComente DATAS que eu te mando a planilha dos vencimentos no feriado.",
+     "hashtags": [
+      "#contratos"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 14,8 s, 4 cenas; calendário e título visíveis no quadro 0; conferir_capa ok (brilho 52; desvio 50,3)",
+     "reel.py: área segura ok, maior pausa 1,0 s, áudio com 14 efeitos",
+     "fonte na arte (cena 2) e link da Câmara dos Deputados na legenda",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "miniatura com o calendário completo conferida",
+     "CTA DATAS com planilha xlsx recalculada (25/12 → 28/12; 01/01 → 04/01)",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}
