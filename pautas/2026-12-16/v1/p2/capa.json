@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Montei a vitrine de Natal. Cadê o preço?",
+ "apoio": "Exemplo: 12 peças na vitrine. O que a lei pede?",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Com preço",
+    "valor": 7
+   },
+   {
+    "rotulo": "Sem preço",
+    "valor": 5,
+    "destaque": true
+   }
+  ],
+  "sufixo": " peças"
+ },
+ "chamada": "Arraste para ver a etiqueta certa"
+}
