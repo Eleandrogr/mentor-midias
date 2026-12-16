@@ -1,0 +1,40 @@
+{
+ "contexto": "Quinta, 17/12. Último 1º quadro previsto: reel de 16/12 em night, então 17/12 abre em blue, cloud, night. 16/12: carrossel Vendas e reel Contratos; 17/12: carrossel Pessoas e reel Financeiro.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Reel curto de 10 a 12 s (5/5): 11,7 s, 4 cenas, barras subindo no quadro 0. Meta: ≥ 40% de tempo médio assistido. 1/5 (08/12) segurou 41% com alcance 4. O 2/5 (10/12) está sem leitura e o 3/5 e o 4/5 não têm registro de agendamento: sem esses dados, o teste não fecha."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "pergunta do dia",
+  "tema": "Vendas: avisar o horário da loja no Natal e no Ano Novo antes que o cliente dê com a porta fechada",
+  "cliente_ideal": "Dono de loja que ainda não publicou o horário de 24, 26 e 31/12",
+  "objetivo": "lead (resposta HORÁRIO)",
+  "cta": "Responda este story com HORÁRIO e eu te mando o cartaz e as mensagens prontas",
+  "teste_do_envio": "Mandaria para o gerente ou sócio, para fecharem o horário e avisarem os clientes hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: venda de férias (abono) — o empregado pode trocar até 1/3 das férias por dinheiro se pedir até 15 dias antes do fim do período aquisitivo (CLT, art. 143, caput e § 1º); quanto sai do caixa no mês (exemplo)",
+  "cliente_ideal": "Dono de comércio ou serviço com férias de janeiro e fevereiro chegando, que ouviu o pedido no balcão e não sabe se é obrigado a aceitar",
+  "objetivo": "salvamento",
+  "cta": "Comente ABONO que eu te mando a planilha da venda de férias",
+  "teste_do_envio": "Mandaria para quem cuida do RH ou para o contador, para conferirem as datas de cada funcionário"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Financeiro",
+  "angulo": "dor",
+  "tema": "Financeiro: custo de antecipar o cartão — 2% ao mês em 6 parcelas viram 7% da venda (exemplo); antecipar só as primeiras parcelas custa menos",
+  "cliente_ideal": "Dono de loja que vende parcelado no fim do ano e aperta 'antecipar tudo' na maquininha para pagar 13º e fornecedor",
+  "objetivo": "alcance",
+  "cta": "Comente TAXA que eu te mando a planilha da antecipação",
+  "teste_do_envio": "Mandaria para o sócio ou para quem cuida do financeiro, para escolherem quais parcelas antecipar"
+ }
+}

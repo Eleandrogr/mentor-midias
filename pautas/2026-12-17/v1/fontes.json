@@ -1,0 +1,80 @@
+{
+ "p1": [
+  {
+   "dado": "Horários de 24, 26 e 31/12",
+   "fonte": "exemplo",
+   "frase": "marcados como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "O empregado pode converter até 1/3 das férias em dinheiro",
+   "fonte": "CLT, art. 143, caput",
+   "frase": "É facultado ao empregado converter 1/3 (um terço) do período de férias a que tiver direito em abono pecuniário",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Pedido até 15 dias antes do fim do período aquisitivo",
+   "fonte": "CLT, art. 143, § 1º",
+   "frase": "O abono de férias deverá ser requerido até 15 (quinze) dias antes do término do período aquisitivo.",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Férias coletivas: a venda depende de acordo coletivo",
+   "fonte": "CLT, art. 143, § 2º",
+   "frase": "deverá ser objeto de acordo coletivo entre o empregador e o sindicato representativo",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Férias e abono pagos até 2 dias antes do início",
+   "fonte": "CLT, art. 145",
+   "frase": "O pagamento da remuneração das férias e, se for o caso, o do abono referido no art. 143 (até 2 dias antes do início, em paráfrase)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "1/3 a mais nas férias",
+   "fonte": "Constituição, art. 7º, XVII",
+   "frase": "gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/douconstituicao88.pdf"
+  },
+  {
+   "dado": "Fora do prazo, a empresa não é obrigada a aceitar; e não pode impor a venda",
+   "fonte": "Portal dos contadores (contadores.cnt.br), 17/11/2025 — interpretação do art. 143",
+   "frase": "Se o pedido for apresentado fora desse período, a empresa não é obrigada a aceitar a conversão dos dias em dinheiro.",
+   "url": "https://contadores.cnt.br/projetos/35/noticias/tecnicas/2025/11/17/abono-pecuniario-e-opcao-exclusiva-do-empregado-e-nao-pode-ser-exigido-pelo-empregador.html"
+  },
+  {
+   "dado": "Salário R$ 3.000: descansa 30 dias R$ 4.000 × vende 10 dias R$ 5.000",
+   "fonte": "exemplo (conta)",
+   "frase": "3.000 + 1/3 = 4.000; 2.000 + 1.000 + 1.000 + 1.000 = 5.000 (1/3 calculado uma vez, sobre os 30 dias; antes de descontos e encargos)",
+   "url": null
+  },
+  {
+   "dado": "Entrou em 10/02/2026: o ano fecha em 09/02/2027 e o pedido vai até 25/01/2027",
+   "fonte": "exemplo (conta)",
+   "frase": "datas calculadas na planilha",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 840 de taxa em R$ 12.000",
+   "fonte": "exemplo (conta)",
+   "frase": "R$ 12.000 em 6x de R$ 2.000; 2% ao mês × 1 a 6 meses = 40 + 80 + 120 + 160 + 200 + 240",
+   "url": null
+  },
+  {
+   "dado": "2% ao mês viram 7% da venda",
+   "fonte": "exemplo (conta)",
+   "frase": "prazo médio de 3,5 meses × 2% = 7%; 840 ÷ 12.000 = 7%",
+   "url": null
+  },
+  {
+   "dado": "Só as 2 primeiras parcelas: R$ 120",
+   "fonte": "exemplo (conta)",
+   "frase": "40 + 80",
+   "url": null
+  }
+ ]
+}

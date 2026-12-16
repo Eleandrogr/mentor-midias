@@ -1,0 +1,40 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "3 passos sobre azul",
+   "ousada": "régua de horários com o dia 25 vazio",
+   "estranha": "story só com uma porta fechada",
+   "escolhida": "ousada",
+   "por_que": "a régua mostra o horário de cada dia de uma vez"
+  },
+  "quebra_de_padrao": "relógio decorativo sangrando à direita",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "artigo da CLT em slides",
+   "ousada": "12 meses em blocos com a data-limite acesa e o holerite montado linha a linha",
+   "estranha": "etiqueta de preço pendurada numa rede de praia",
+   "escolhida": "ousada",
+   "por_que": "responde ao prazo e ao caixa, as duas dúvidas do dono"
+  },
+  "quebra_de_padrao": "'1/3' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3512
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "lista de dicas sobre antecipação",
+   "ousada": "escada de taxas que cresce a cada parcela enquanto o total sobe",
+   "estranha": "maquininha que come as notas",
+   "escolhida": "ousada",
+   "por_que": "a escada mostra por que a última parcela é a mais cara"
+  },
+  "quebra_de_padrao": "'7%' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3513
+ }
+]
