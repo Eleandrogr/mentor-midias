@@ -1,0 +1,56 @@
+{
+ "p1": [
+  {
+   "dado": "9 peças",
+   "fonte": "exemplo (conta)",
+   "frase": "6 + 2 + 1 = 9; marcado como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Sem motivo justificado, não é devida a remuneração do repouso",
+   "fonte": "Lei 605/1949, art. 6º",
+   "frase": "(trecho da página) \"não tiver trabalhado durante toda a semana anterior\"",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+  },
+  {
+   "dado": "São motivos justificados: doença comprovada, casos do art. 473 da CLT e outros",
+   "fonte": "Lei 605/1949, art. 6º, §§ 1º e 2º",
+   "frase": "(paráfrase da página) doença comprovada por atestado, acidente de trabalho, casamento até três dias, casos do art. 473",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+  },
+  {
+   "dado": "Casamento: até 3 dias. Morte na família: até 2 dias",
+   "fonte": "CLT, art. 473, I e II",
+   "frase": "até 2 dias consecutivos \"em caso de falecimento do cônjuge\", ascendente, descendente ou irmão; até 3 dias consecutivos \"em virtude de casamento\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Férias: até 5 faltas, 30 dias; 6 a 14 faltas, 24 dias",
+   "fonte": "CLT, art. 130, I e II",
+   "frase": "30 dias corridos \"quando não houver faltado ao serviço mais de 5 (cinco) vezes\"; 24 dias corridos, de 6 a 14 faltas",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "R$ 200 de desconto",
+   "fonte": "exemplo (conta)",
+   "frase": "3.000 ÷ 30 = 100; dia 100 + repouso 100 = 200; marcado como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "10 pessoas na fila depois de 1 hora",
+   "fonte": "exemplo (conta)",
+   "frase": "60 ÷ 3 min = 20 atendidos; 30 − 20 = 10",
+   "url": null
+  },
+  {
+   "dado": "Só cobrando: 30 por hora",
+   "fonte": "exemplo (conta)",
+   "frase": "60 ÷ 2 min = 30; chegam 30, a fila não cresce",
+   "url": null
+  }
+ ]
+}

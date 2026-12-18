@@ -1,0 +1,326 @@
+{
+ "data": "2026-12-19",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Pessoas",
+ "pilar": "Pessoas",
+ "tema": "Sábado, 19 de dezembro: peças que voltam na troca (story), falta no sábado (carrossel) e fila no caixa (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-18T09:03:41Z",
+ "atualizado_em": "2026-12-18T09:03:41Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 1/5: reel curto (12,1 s) que abre com cena ilustrada (pessoas entrando na fila do caixa) em vez de barras. Comparar com os reels curtos de 11 a 12 s que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "confirme": [
+  "Story: os 3 passos em 1ª pessoa ('Separo um canto', 'Olho a peça', 'Lanço no estoque'). Se não for o seu jeito, troque por 'Separe', 'Olhe' e 'Lance'.",
+  "Story: as 9 peças são exemplo, marcado na arte. A sua loja-alvo abre no dia 26? Se não, troque 'Dia 26 tem troca' por 'Depois do Natal tem troca'.",
+  "Carrossel: gancho 'Meu funcionário faltou no sábado. Desconto?' na sua voz. Se não for a sua situação, troque por 'Seu funcionário faltou no sábado. Desconta?'.",
+  "Carrossel: 'Sem motivo? Perde o dia e o repouso', conta de salário ÷ 30 para quem recebe por mês. É a orientação que você dá? O seu contador confirma? Se não, corto o repouso e fica só o dia (R$ 100).",
+  "Reel: 'Atendo 20' e 'Chegam 30, atendo 30' na sua voz. Se preferir, troque por 'O caixa atende 20' e 'Chegam 30, saem 30'.",
+  "Reel: 30 clientes por hora, 3 e 2 minutos são exemplo. Parece real para os seus clientes?",
+  "Você responde DEVOLUÇÃO, ATESTADO e FILA no sábado e no domingo? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: o conector segue ligado a geresrozan@gmail.com ('My organization'); list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu 'GraphQL error: Account is not allowed to perform this action' (HTTP 403). A pauta foi produzida mesmo assim porque o Buffer aqui só serve para ler métricas, como nas pautas desde 13/12. As pautas de 13 a 18/12 estão aprovadas, mas sem IDs do Buffer no banco: pelo registro, não foram agendadas. Sem reconectar a conta da Mentor, esta também não será. Sem métricas novas: usados os aprendizados de 10/12. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Story de Estoque repete o módulo do reel de 18/12 em outro formato (carrossel e reel seguem a regra: Pessoas e Vendas). A licença-paternidade ficou fora da arte porque a regra muda em 01/01/2027.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: ação já visível no quadro 0 do reel, pergunta de até 5 palavras, duração de 12 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Sábado, 19/12, último sábado antes do Natal. Último 1º quadro previsto: reel de 18/12 em night, então 19/12 abre em blue, cloud, night. 18/12: carrossel Contratos e reel Estoque; 19/12: carrossel Pessoas e reel Vendas."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "blue",
+   "titulo": "Dia 26 tem troca. Cadê a peça que voltou?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: peças que voltam nas trocas depois do Natal precisam de lugar, conferência e lançamento no estoque",
+    "cliente_ideal": "Dono de loja que abre no dia 26 e deixa as peças trocadas numa caixa embaixo do balcão",
+    "objetivo": "lead (resposta DEVOLUÇÃO)",
+    "cta": "Responda este story com DEVOLUÇÃO e eu te mando a planilha das peças que voltam",
+    "teste_do_envio": "Mandaria para quem fica no balcão no dia 26, para separar o canto das trocas antes"
+   },
+   "arte": "Dia 26 tem troca. Cadê a peça que voltou? / Voltaram na troca (exemplo): Perfeita 6, prateleira; Caixa aberta 2, oferta; Com defeito 1, fornecedor. Sem lançar, somem 9 peças / 1 Separo um canto só para as trocas · 2 Olho a peça na frente do cliente · 3 Lanço no estoque para onde ela foi / Responda este story com DEVOLUÇÃO e eu te mando a planilha das peças que voltam. / Hoje, 12h15, no feed: meu funcionário faltou no sábado.",
+   "material": {
+    "nome": "Planilha das peças que voltam na troca (xlsx com fórmulas: destino de cada peça e valor parado sem lançar)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-pecas-devolvidas.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "9 peças",
+     "fonte": "exemplo (conta)",
+     "frase": "6 + 2 + 1 = 9; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p1/story.png",
+   "previa_asset": "70687082ae7c8221a02790e64ca3bd90",
+   "midias_asset": [
+    "70687082ae7c8221a02790e64ca3bd90"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 135,5; desvio 59,4)",
+     "conteúdo dentro da área segura; título 90px, logo 64px",
+     "fundo blue (18/12 termina em night)",
+     "valores marcados como exemplo",
+     "CTA DEVOLUÇÃO com planilha recalculada em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "cloud",
+   "titulo": "Meu funcionário faltou no sábado. Desconto?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Pessoas: falta no sábado de movimento — com motivo na lei não desconta (Lei 605/1949, art. 6º, § 1º; CLT, art. 473); sem motivo perde o dia e o repouso (Lei 605/1949, art. 6º); de 6 a 14 faltas em 12 meses as férias caem para 24 dias (CLT, art. 130)",
+    "cliente_ideal": "Dono de comércio com a loja cheia no último sábado antes do Natal e um funcionário que não apareceu",
+    "objetivo": "salvamento",
+    "cta": "Comente ATESTADO que eu te mando a planilha de faltas da equipe.",
+    "teste_do_envio": "Mandaria para o gerente ou para quem fecha o ponto, para pedir o comprovante antes de descontar"
+   },
+   "material": {
+    "nome": "Planilha de faltas da equipe (xlsx com fórmulas: desconto do dia e do repouso, e dias de férias)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-faltas-da-equipe.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Sem motivo justificado, não é devida a remuneração do repouso",
+     "fonte": "Lei 605/1949, art. 6º",
+     "frase": "(trecho da página) \"não tiver trabalhado durante toda a semana anterior\"",
+     "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+    },
+    {
+     "dado": "São motivos justificados: doença comprovada, casos do art. 473 da CLT e outros",
+     "fonte": "Lei 605/1949, art. 6º, §§ 1º e 2º",
+     "frase": "(paráfrase da página) doença comprovada por atestado, acidente de trabalho, casamento até três dias, casos do art. 473",
+     "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+    },
+    {
+     "dado": "Casamento: até 3 dias. Morte na família: até 2 dias",
+     "fonte": "CLT, art. 473, I e II",
+     "frase": "até 2 dias consecutivos \"em caso de falecimento do cônjuge\", ascendente, descendente ou irmão; até 3 dias consecutivos \"em virtude de casamento\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+     "dado": "Férias: até 5 faltas, 30 dias; 6 a 14 faltas, 24 dias",
+     "fonte": "CLT, art. 130, I e II",
+     "frase": "30 dias corridos \"quando não houver faltado ao serviço mais de 5 (cinco) vezes\"; 24 dias corridos, de 6 a 14 faltas",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+     "dado": "R$ 200 de desconto",
+     "fonte": "exemplo (conta)",
+     "frase": "3.000 ÷ 30 = 100; dia 100 + repouso 100 = 200; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/capa.png",
+   "previa_asset": "72f6784dbbf749907ebaba9e4ef8252b",
+   "midias_asset": [
+    "72f6784dbbf749907ebaba9e4ef8252b",
+    "6a5b86cc3b59fa76746c6f3505fe5f35",
+    "e7b3157755fd2e0c68bb68801b77db42",
+    "2b4c3854f6505f2f15e2c625e96b1768",
+    "2fcce4ae35deff0f00ddf259f15c8d28"
+   ],
+   "posters_asset": [
+    null,
+    "8a0847fe8d74e0cd44195c592b5d2555",
+    "3af7109536cc1c85ef8a9f3e30a4c4c3",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Meu funcionário faltou no sábado. Desconto?\n\nDepende do motivo.\n\nCom motivo previsto em lei, não desconta. Exemplos: doença com atestado, casamento (até 3 dias) e morte de parente próximo (até 2 dias). A lista é maior.\nFontes: Lei 605/1949, art. 6º, § 1º (https://planalto.gov.br/ccivil_03/leis/l0605.htm) e CLT, art. 473 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nSem motivo, o funcionário perde o dia e também o repouso da semana (Lei 605/1949, art. 6º). Exemplo: salário de R$ 3.000 ÷ 30 = R$ 100 por dia. Desconto de R$ 200.\n\nE com 6 a 14 faltas sem motivo em 12 meses, as férias caem de 30 para 24 dias (CLT, art. 130).\n\nNa prática, esta semana:\n1. Pergunte o motivo no mesmo dia, por mensagem.\n2. Peça o comprovante: atestado, certidão ou declaração.\n3. Confira a lista da CLT e o acordo do sindicato.\n4. Anote no ponto: com motivo ou sem motivo.\n5. Mande ao contador antes de fechar a folha.\n\nA conta pode mudar pelo contrato ou pelo acordo coletivo. Confirme com o contador.\n\nComente ATESTADO que eu te mando a planilha de faltas da equipe.",
+     "hashtags": [
+      "#departamentopessoal",
+      "#clt",
+      "#pequenasempresas",
+      "#varejo",
+      "#gestao"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Seu funcionário faltou no sábado. Você desconta?\n\nCom motivo previsto em lei, não desconta. Exemplos: doença com atestado, casamento (até 3 dias) e morte de parente próximo (até 2 dias). A lista é maior.\nFontes: Lei 605/1949, art. 6º, § 1º (https://planalto.gov.br/ccivil_03/leis/l0605.htm) e CLT, art. 473 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nSem motivo, o funcionário perde o dia e também o repouso da semana (Lei 605/1949, art. 6º). Exemplo: salário de R$ 3.000 ÷ 30 = R$ 100 por dia. Desconto de R$ 200.\n\nNa prática: peça o comprovante antes de descontar e confirme a conta com o contador.\n\nComente ATESTADO que eu te mando a planilha de faltas da equipe.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Falta no sábado de maior movimento: descontar ou não?\n\nCom motivo previsto em lei, não desconta. Exemplos: doença com atestado, casamento (até 3 dias) e morte de parente próximo (até 2 dias). A lista é maior.\nFontes: Lei 605/1949, art. 6º, § 1º (https://planalto.gov.br/ccivil_03/leis/l0605.htm) e CLT, art. 473 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nSem motivo, o funcionário perde o dia e também o repouso da semana (Lei 605/1949, art. 6º). Exemplo: salário de R$ 3.000 ÷ 30 = R$ 100 por dia. Desconto de R$ 200.\n\nE com 6 a 14 faltas sem motivo em 12 meses, as férias caem de 30 para 24 dias (CLT, art. 130).\n\nO que eu faria esta semana:\n1. Pergunte o motivo no mesmo dia, por mensagem.\n2. Peça o comprovante: atestado, certidão ou declaração.\n3. Confira a lista da CLT e o acordo do sindicato.\n4. Anote no ponto: com motivo ou sem motivo.\n5. Mande ao contador antes de fechar a folha.\n\nA conta pode mudar pelo contrato ou pelo acordo coletivo. Confirme com o contador.\n\nComente ATESTADO que eu te mando a planilha de faltas da equipe.",
+     "hashtags": [
+      "#departamentopessoal",
+      "#gestao",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras, sem número gigante; conferir_capa ok (brilho 220,4; desvio 62,9)",
+     "título legível no recorte 3:4",
+     "s2 e s3 animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 (cena 3 ajustada após a 1ª reprovação da área segura; maior pausa 1,1 s) e LinkedIn 1080x1350, 20,6 s; 1º quadro ok; áudio ok",
+     "fonte na arte e links na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA ATESTADO com planilha recalculada em materiais/",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": true,
+   "modulo": "Vendas",
+   "fundo": "night",
+   "titulo": "Fila no caixa. Quem desiste?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: fila no caixa na semana do Natal — chegam 30 clientes por hora e o caixa atende 20 (exemplo); separar o embrulho baixa o atendimento de 3 para 2 minutos e a fila para de crescer",
+    "cliente_ideal": "Dono de loja com um caixa só, que cobra e embrulha ao mesmo tempo na semana do Natal",
+    "objetivo": "alcance",
+    "cta": "Comente FILA que eu te mando a planilha da fila do caixa.",
+    "teste_do_envio": "Mandaria para o gerente da loja, para separar caixa e embrulho na segunda-feira"
+   },
+   "material": {
+    "nome": "Planilha da fila do caixa (xlsx com fórmulas: fila, espera e tempo máximo por atendimento em 3 cenários)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-fila-do-caixa.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "10 pessoas na fila depois de 1 hora",
+     "fonte": "exemplo (conta)",
+     "frase": "60 ÷ 3 min = 20 atendidos; 30 − 20 = 10",
+     "url": null
+    },
+    {
+     "dado": "Só cobrando: 30 por hora",
+     "fonte": "exemplo (conta)",
+     "frase": "60 ÷ 2 min = 30; chegam 30, a fila não cresce",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p3/poster_reel.jpg",
+   "previa_asset": "6ade72d918d669d0b81cf99941411001",
+   "midias_asset": [
+    "2dad76b9f8d4e8eb9d5bc7dda8f5798b"
+   ],
+   "posters_asset": [
+    "6ade72d918d669d0b81cf99941411001"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-19/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Fila no caixa. Quem desiste da compra?\n\nExemplo: chegam 30 clientes por hora e cada atendimento leva 3 minutos. O caixa atende 20. Depois de 1 hora, são 10 pessoas na fila.\n\nSe outra pessoa embrulha, o caixa só cobra: 2 minutos por cliente, 30 por hora. A fila não cresce.\n\nNa prática, até o dia 24:\n1. Cronometre 5 atendimentos.\n2. Um cobra, outro embrulha.\n3. Deixe troco e sacola prontos antes do pico.\n\nValores de exemplo. Use os números da sua loja.\n\nComente FILA que eu te mando a planilha da fila do caixa.",
+     "hashtags": [
+      "#varejo",
+      "#vendas",
+      "#natal",
+      "#pequenasempresas",
+      "#lojafisica"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Quantas pessoas cabem na fila do seu caixa antes de alguém desistir?\n\nExemplo: chegam 30 clientes por hora e o caixa atende 20. Em 1 hora, são 10 na fila.\n\nNa prática: até o dia 24, um cobra e outro embrulha.\n\nComente FILA que eu te mando a planilha da fila do caixa.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,1 s, 4 cenas; título e fila visíveis no quadro 0; conferir_capa ok (brilho 49,9; desvio 45,6)",
+     "reel.py: área segura ok (frase reduzida após a 1ª reprovação), maior pausa 0,5 s, áudio com 15 efeitos",
+     "valores marcados como exemplo e recalculados na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "miniatura com a fila completa conferida",
+     "CTA FILA com planilha pronta em materiais/",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

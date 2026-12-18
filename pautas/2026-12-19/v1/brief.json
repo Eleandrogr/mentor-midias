@@ -1,0 +1,40 @@
+{
+ "contexto": "Sábado, 19/12, último sábado antes do Natal. Último 1º quadro previsto: reel de 18/12 em night, então 19/12 abre em blue, cloud, night. 18/12: carrossel Contratos e reel Estoque; 19/12: carrossel Pessoas e reel Vendas.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 1/5: reel curto (12,1 s) que abre com cena ilustrada (pessoas entrando na fila do caixa) em vez de barras. Comparar com os reels curtos de 11 a 12 s que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: peças que voltam nas trocas depois do Natal precisam de lugar, conferência e lançamento no estoque",
+  "cliente_ideal": "Dono de loja que abre no dia 26 e deixa as peças trocadas numa caixa embaixo do balcão",
+  "objetivo": "lead (resposta DEVOLUÇÃO)",
+  "cta": "Responda este story com DEVOLUÇÃO e eu te mando a planilha das peças que voltam",
+  "teste_do_envio": "Mandaria para quem fica no balcão no dia 26, para separar o canto das trocas antes"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "dor",
+  "tema": "Pessoas: falta no sábado de movimento — com motivo na lei não desconta (Lei 605/1949, art. 6º, § 1º; CLT, art. 473); sem motivo perde o dia e o repouso (Lei 605/1949, art. 6º); de 6 a 14 faltas em 12 meses as férias caem para 24 dias (CLT, art. 130)",
+  "cliente_ideal": "Dono de comércio com a loja cheia no último sábado antes do Natal e um funcionário que não apareceu",
+  "objetivo": "salvamento",
+  "cta": "Comente ATESTADO que eu te mando a planilha de faltas da equipe.",
+  "teste_do_envio": "Mandaria para o gerente ou para quem fecha o ponto, para pedir o comprovante antes de descontar"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: fila no caixa na semana do Natal — chegam 30 clientes por hora e o caixa atende 20 (exemplo); separar o embrulho baixa o atendimento de 3 para 2 minutos e a fila para de crescer",
+  "cliente_ideal": "Dono de loja com um caixa só, que cobra e embrulha ao mesmo tempo na semana do Natal",
+  "objetivo": "alcance",
+  "cta": "Comente FILA que eu te mando a planilha da fila do caixa.",
+  "teste_do_envio": "Mandaria para o gerente da loja, para separar caixa e embrulho na segunda-feira"
+ }
+}

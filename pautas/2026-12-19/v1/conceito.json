@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "ficha das peças que voltaram, cada uma com destino",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "com motivo R$ 0 × sem motivo R$ 200",
+  "quebra_de_padrao": "'R$ 0' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3622
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras de chegada × atendimento",
+   "ousada": "a fila se forma na tela, pessoa por pessoa",
+   "estranha": "tela vazia com um cronômetro de 30 minutos",
+   "escolhida": "ousada",
+   "por_que": "a segura repete o gráfico de ontem; a estranha ficaria parada"
+  },
+  "quebra_de_padrao": "'−1 min' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3623
+ }
+]
