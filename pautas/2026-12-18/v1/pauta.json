@@ -1,0 +1,324 @@
+{
+ "data": "2026-12-18",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Contratos",
+ "pilar": "Contratos",
+ "tema": "Sexta, 18 de dezembro: mensalidades que ninguém usa (story), contrato assinado pelo celular (carrossel) e grade de tamanhos (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-18T00:59:38Z",
+ "atualizado_em": "2026-12-18T00:59:38Z",
+ "prazo_texto": "Aprove até as 6h40 de 18/12 (a tarefa de agendamento roda às 6h43)",
+ "teste": null,
+ "confirme": [
+  "Story: 'Pago mensalidade de quê?' e os passos em 1ª pessoa. Se não for o seu hábito, troque por 'Sua empresa paga mensalidade de quê?' e os passos no imperativo.",
+  "Story: as 4 mensalidades e o total de R$ 1.380 são exemplo, marcado na arte. Ok?",
+  "Carrossel: gancho 'Meu cliente assinou pelo celular. Vale?' na sua voz. Se não for a sua situação, troque por 'Seu cliente assinou pelo celular. Vale?'.",
+  "Carrossel: 'Vale, se os dois aceitam' e a dispensa das 2 testemunhas com provedor de assinatura. É a orientação que você dá? O seu advogado confirma?",
+  "Carrossel: 6 dias no papel × 1 dia pelo celular é exemplo. Ok?",
+  "Reel: 'Sobrou camisa. Cadê a M?' e 'Comprei igual. Vendi diferente.' na sua voz. Se não é o seu caso, troque por 'Comprou igual. Vendeu diferente.'.",
+  "Reel: a grade (12 de cada, 36 vendas, 24 sobras) é exemplo. Ok?",
+  "Você responde FATURA, ASSINATURA e GRADE na sexta e no sábado? O PDF e as 2 planilhas já estão em materiais/."
+ ],
+ "observacoes": "Pauta produzida na noite de 17/12 a pedido do Eleandro: a tarefa das 05:47 de 17/12 terminou em cerca de 1 minuto sem gravar a pauta. BUFFER: o conector segue ligado a geresrozan@gmail.com ('My organization'); list_posts na organização da Mentor devolveu 403 'Account is not allowed to perform this action'. Sem reconectar a conta da Mentor, esta pauta não será agendada, mesmo aprovada. Sem métricas novas: usados os aprendizados de 10/12. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Story Financeiro repete o módulo do reel de 17/12 em outro formato (carrossel e reel seguem a regra: Contratos e Estoque). Sem teste hoje (17/12 teve o 5/5 do reel curto).",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: gráfico já visível no quadro 0 do reel, duração de 12 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Sexta, 18/12. Último 1º quadro previsto: reel de 17/12 em night, então 18/12 abre em blue, cloud, night. 17/12: carrossel Pessoas e reel Financeiro; 18/12: carrossel Contratos e reel Estoque."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "blue",
+   "titulo": "Pago mensalidade de quê?",
+   "angulo": "pergunta do dia",
+   "brief": {
+    "angulo": "pergunta do dia",
+    "tema": "Financeiro: achar no cartão da empresa as mensalidades que ninguém usa e cancelar antes de janeiro",
+    "cliente_ideal": "Dono de PME com aplicativos e serviços no cartão da empresa, sem lista de quem usa cada um",
+    "objetivo": "lead (resposta FATURA)",
+    "cta": "Responda este story com FATURA e eu te mando a planilha das mensalidades",
+    "teste_do_envio": "Mandaria para quem cuida do financeiro, para marcar quem usa cada mensalidade"
+   },
+   "arte": "Pago mensalidade de quê? / Ninguém usa? Eu cancelo. / No cartão da empresa (exemplo): App de entrega R$ 90, Ana; Site antigo R$ 60, ninguém; Editor de fotos R$ 55, ninguém; Backup na nuvem R$ 35, todos. Sem uso, em 12 meses: R$ 1.380 / 1 Abro as 3 últimas faturas · 2 Escrevo quem usa cada mensalidade · 3 Sem uso: vejo a multa e cancelo / Responda este story com FATURA e eu te mando a planilha das mensalidades. / Hoje, 12h15, no feed: contrato assinado pelo celular.",
+   "material": {
+    "nome": "Planilha das mensalidades da empresa (xlsx com fórmulas: total em 12 meses, o que cancelar e economia)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-mensalidades-da-empresa.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 1.380 em 12 meses",
+     "fonte": "exemplo (conta)",
+     "frase": "(60 + 55) × 12 = 1.380; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p1/story.png",
+   "previa_asset": "a883fca5a1e2094e1001a82b80e18670",
+   "midias_asset": [
+    "a883fca5a1e2094e1001a82b80e18670"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 137,3; desvio 61,0)",
+     "conteúdo dentro da área segura; título 90px, logo 64px",
+     "fundo blue (17/12 termina em night)",
+     "valores marcados como exemplo e recalculados",
+     "CTA FATURA com planilha recalculada (economia R$ 1.380) em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "cloud",
+   "titulo": "Meu cliente assinou pelo celular. Vale?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Contratos: validade da assinatura eletrônica (MP 2.200-2/2001, art. 10) e dispensa de testemunhas no contrato eletrônico com provedor de assinatura (CPC, art. 784, § 4º)",
+    "cliente_ideal": "Dono de empresa de serviço ou comércio que fecha contrato à distância e não sabe se a assinatura pelo celular segura uma cobrança",
+    "objetivo": "salvamento",
+    "cta": "Comente ASSINATURA que eu te mando o checklist do contrato digital",
+    "teste_do_envio": "Mandaria para o sócio ou para o advogado, para incluírem o aceite no modelo de contrato"
+   },
+   "material": {
+    "nome": "Checklist do contrato digital (PDF, 1 página, com frase de aceite para adaptar)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/checklist-contrato-digital.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "Outro meio de assinatura eletrônica vale se as partes o aceitam",
+     "fonte": "MP 2.200-2/2001, art. 10, § 2º",
+     "frase": "(paráfrase da página) a MP não impede outro meio de comprovar autoria e integridade, inclusive com certificado fora da ICP-Brasil, se aceito pelas partes ou pela pessoa a quem for oposto",
+     "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm"
+    },
+    {
+     "dado": "Com certificado ICP-Brasil, presume-se verdadeira em relação a quem assinou",
+     "fonte": "MP 2.200-2/2001, art. 10, § 1º",
+     "frase": "(paráfrase da página) declarações com certificação da ICP-Brasil presumem-se verdadeiras em relação aos signatários",
+     "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm"
+    },
+    {
+     "dado": "No contrato eletrônico com provedor de assinatura, testemunhas são dispensadas",
+     "fonte": "CPC, art. 784, § 4º, incluído pela Lei 14.620/2023, art. 34",
+     "frase": "dispensada a assinatura de testemunhas quando sua integridade for conferida por provedor de assinatura",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm"
+    },
+    {
+     "dado": "No papel, 2 testemunhas para o documento particular ser título executivo",
+     "fonte": "CPC, art. 784, III (conferido no Migalhas, coluna CPC na prática; a página do CPC no Planalto não foi aberta)",
+     "frase": "documento particular assinado pelas partes e por 2 (duas) testemunhas",
+     "url": "https://www.migalhas.com.br/coluna/cpc-na-pratica/390187/a-recente-alteracao-do-cpc-15--lei-14-620-23--contratos-eletronicos"
+    },
+    {
+     "dado": "6 dias no papel × 1 dia pelo celular",
+     "fonte": "exemplo (conta)",
+     "frase": "tempo ilustrativo, marcado como exemplo na capa e no vídeo",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/capa.png",
+   "previa_asset": "04985b31dcdf09ba094218b0647dce26",
+   "midias_asset": [
+    "04985b31dcdf09ba094218b0647dce26",
+    "1e8278574ae1683ec8938f19f5739b85",
+    "cfce505d079da38d7ce93e3c9c56b2fb",
+    "9406078dc9f3a1a1b0b734e881337cdc",
+    "e7c837b63fa4a0ca62b4d770b036f366"
+   ],
+   "posters_asset": [
+    null,
+    "28fe7e7496476af7b2a1e463cbebef08",
+    "0001a5a61ed260b51b6a294d7766a18e",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Meu cliente assinou o contrato pelo celular. Vale?\n\nVale, se as partes aceitam esse meio de assinatura (MP 2.200-2/2001, art. 10, § 2º). Com certificado ICP-Brasil, a lei já presume que a assinatura é verdadeira (§ 1º).\nFonte: https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm\n\nE se ele não pagar? No papel, o contrato particular precisa de 2 testemunhas para ser cobrado por execução. No eletrônico, a lei dispensa as testemunhas quando o provedor de assinatura confere a integridade do arquivo (CPC, art. 784, § 4º).\nFonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm\n\nNa prática, esta semana:\n1. Escreva no contrato que as partes aceitam a assinatura eletrônica.\n2. Confira nome, CPF e se a pessoa pode assinar pela empresa.\n3. Envie por um provedor de assinatura. Foto da assinatura no WhatsApp não é isso.\n4. Baixe o PDF e o registro, com data, hora e código.\n5. Guarde os 2 na pasta do cliente.\n\nAlguns contratos pedem escritura ou cartório. Confirme o seu caso com o advogado.\n\nComente ASSINATURA que eu te mando o checklist do contrato digital.",
+     "hashtags": [
+      "#contratos",
+      "#assinaturaeletronica",
+      "#pequenasempresas",
+      "#gestao",
+      "#empreendedorismo"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Seu cliente assina contrato pelo celular?\n\nVale, se as partes aceitam esse meio de assinatura (MP 2.200-2/2001, art. 10, § 2º).\nFonte: https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm\n\nE com provedor de assinatura, a lei dispensa as 2 testemunhas para cobrar por execução (CPC, art. 784, § 4º).\nFonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm\n\nNa prática: inclua hoje no seu modelo a frase em que as partes aceitam a assinatura eletrônica. Confirme o texto com o advogado.\n\nComente ASSINATURA que eu te mando o checklist do contrato digital.",
+     "hashtags": [
+      "#contratos"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "O seu modelo de contrato diz que as partes aceitam a assinatura eletrônica?\n\nA MP 2.200-2/2001 (art. 10, § 2º) admite assinatura fora da ICP-Brasil quando as partes aceitam esse meio. E o CPC (art. 784, § 4º, incluído pela Lei 14.620/2023) dispensa testemunhas no título eletrônico quando o provedor de assinatura confere a integridade do documento.\nFontes: https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm\n\nO que eu faria esta semana:\n1. Escreva no contrato que as partes aceitam a assinatura eletrônica.\n2. Confira nome, CPF e se a pessoa pode assinar pela empresa.\n3. Envie por um provedor de assinatura. Foto da assinatura no WhatsApp não é isso.\n4. Baixe o PDF e o registro, com data, hora e código.\n5. Guarde os 2 na pasta do cliente.\n\nAlguns contratos pedem escritura ou cartório. Confirme o seu caso com o advogado.\n\nComente ASSINATURA que eu te mando o checklist do contrato digital.",
+     "hashtags": [
+      "#contratos",
+      "#gestao",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras, sem número gigante; conferir_capa ok (brilho 225; desvio 57,1)",
+     "título no miolo, legível no recorte 3:4",
+     "s2 e s3 animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,6 s",
+     "Facebook 1080x1920 (maior pausa 0,7 s) e LinkedIn 1080x1350, 20,6 s; 1º quadro ok; áudio ok",
+     "fonte na arte e links do Planalto na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA ASSINATURA com PDF pronto em materiais/",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Sobrou camisa. Cadê a M?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: comprar a mesma quantidade de cada tamanho deixa as pontas paradas e falta o tamanho que vende (exemplo); repor pela venda por tamanho",
+    "cliente_ideal": "Dono de loja de roupa ou calçado com arara cheia em dezembro e sem o tamanho que o cliente pede",
+    "objetivo": "alcance",
+    "cta": "Comente GRADE que eu te mando a planilha da grade por tamanho",
+    "teste_do_envio": "Mandaria para quem faz as compras da loja, para mudar a grade do próximo pedido"
+   },
+   "material": {
+    "nome": "Planilha da grade por tamanho (xlsx com fórmulas: % da venda por tamanho e grade da próxima compra)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-grade-por-tamanho.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "24 camisas paradas, nenhuma M",
+     "fonte": "exemplo (conta)",
+     "frase": "12 de cada tamanho (60) − vendas 4, 7, 12, 11 e 2 (36) = sobra 8, 5, 0, 1 e 10 (24)",
+     "url": null
+    },
+    {
+     "dado": "M e G: 23 das 36 vendas",
+     "fonte": "exemplo (conta)",
+     "frase": "12 + 11 = 23",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p3/poster_reel.jpg",
+   "previa_asset": "9f207daa6eb97f10758d2681bfce1172",
+   "midias_asset": [
+    "00080ea46ed6df203653ff09dbb3dd16"
+   ],
+   "posters_asset": [
+    "9f207daa6eb97f10758d2681bfce1172"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-18/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Sobrou camisa na arara. Cadê a M?\n\nExemplo: comprei 12 de cada tamanho. Vendi 36. M e G foram 23 dessas vendas.\nSobraram 24 camisas. Nenhuma é M.\n\nNa prática, antes de repor:\n1. Conte a venda por tamanho.\n2. Reponha primeiro o que acabou.\n3. O que sobra nas pontas vira oferta.\n\nO tamanho que acabou cedo pode vender mais do que aparece na conta. Na dúvida, arredonde para cima.\n\nValores de exemplo. Use os números da sua loja.\n\nComente GRADE que eu te mando a planilha da grade por tamanho.",
+     "hashtags": [
+      "#estoque",
+      "#lojaderoupa",
+      "#varejo",
+      "#pequenasempresas",
+      "#gestaodeestoque"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Qual tamanho acaba primeiro na sua loja?\n\nExemplo: 12 camisas de cada tamanho. M e G foram 23 das 36 vendas. Sobraram 24 camisas, nenhuma M.\n\nNa prática: conte hoje a venda por tamanho e reponha primeiro o que acabou.\n\nComente GRADE que eu te mando a planilha da grade por tamanho.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12 s, 4 cenas; título e gráfico visíveis no quadro 0; conferir_capa ok (brilho 48,4; desvio 42,3)",
+     "reel.py: área segura ok (gráfico reduzido após a 1ª reprovação), maior pausa 0,9 s, áudio com 21 efeitos",
+     "valores marcados como exemplo e recalculados na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "miniatura com o gráfico completo conferida",
+     "CTA GRADE com planilha pronta em materiais/",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

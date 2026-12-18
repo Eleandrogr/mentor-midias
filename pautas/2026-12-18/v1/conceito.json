@@ -1,0 +1,21 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "fatura com as linhas sem uso acesas e a soma do ano",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "2 testemunhas × 0 lado a lado",
+  "quebra_de_padrao": "§ gigante no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3612
+ },
+ {
+  "peca": "p3",
+  "escolhida": "arara em barras com o vazio tracejado no M",
+  "quebra_de_padrao": "'M G' gigante na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3613
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "contexto": "Sexta, 18/12. Último 1º quadro previsto: reel de 17/12 em night, então 18/12 abre em blue, cloud, night. 17/12: carrossel Pessoas e reel Financeiro; 18/12: carrossel Contratos e reel Estoque.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "pergunta do dia",
+  "tema": "Financeiro: achar no cartão da empresa as mensalidades que ninguém usa e cancelar antes de janeiro",
+  "cliente_ideal": "Dono de PME com aplicativos e serviços no cartão da empresa, sem lista de quem usa cada um",
+  "objetivo": "lead (resposta FATURA)",
+  "cta": "Responda este story com FATURA e eu te mando a planilha das mensalidades",
+  "teste_do_envio": "Mandaria para quem cuida do financeiro, para marcar quem usa cada mensalidade"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Contratos",
+  "angulo": "educativo",
+  "tema": "Contratos: validade da assinatura eletrônica (MP 2.200-2/2001, art. 10) e dispensa de testemunhas no contrato eletrônico com provedor de assinatura (CPC, art. 784, § 4º)",
+  "cliente_ideal": "Dono de empresa de serviço ou comércio que fecha contrato à distância e não sabe se a assinatura pelo celular segura uma cobrança",
+  "objetivo": "salvamento",
+  "cta": "Comente ASSINATURA que eu te mando o checklist do contrato digital",
+  "teste_do_envio": "Mandaria para o sócio ou para o advogado, para incluírem o aceite no modelo de contrato"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: comprar a mesma quantidade de cada tamanho deixa as pontas paradas e falta o tamanho que vende (exemplo); repor pela venda por tamanho",
+  "cliente_ideal": "Dono de loja de roupa ou calçado com arara cheia em dezembro e sem o tamanho que o cliente pede",
+  "objetivo": "alcance",
+  "cta": "Comente GRADE que eu te mando a planilha da grade por tamanho",
+  "teste_do_envio": "Mandaria para quem faz as compras da loja, para mudar a grade do próximo pedido"
+ }
+}
