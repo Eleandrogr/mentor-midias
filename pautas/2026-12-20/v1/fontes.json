@@ -1,0 +1,68 @@
+{
+ "p1": [
+  {
+   "dado": "R$ 350",
+   "fonte": "exemplo (conta)",
+   "frase": "120 + 80 + 150 = 350; nomes e valores marcados como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Retenção de 10% sobre o total quando o lucro pago passa de R$ 50 mil no mês",
+   "fonte": "Lei 15.270/2025 (art. 6º-A da Lei 9.250/1995)",
+   "frase": "\"superior a R$ 50.000,00 (cinquenta mil reais) em um mesmo mês fica sujeito à retenção na fonte\"",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+  },
+  {
+   "dado": "Dois pagamentos no mesmo mês são somados",
+   "fonte": "Lei 15.270/2025 (art. 6º-A, § 2º, da Lei 9.250/1995)",
+   "frase": "\"deve ser recalculado de modo a considerar o total dos valores pagos\"",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+  },
+  {
+   "dado": "Lucro até 2025 com distribuição aprovada até 31/12/2025 pode ficar fora",
+   "fonte": "Lei 15.270/2025 (art. 6º-A, § 3º, da Lei 9.250/1995)",
+   "frase": "(paráfrase da página) resultados até 2025, distribuição aprovada até 31/12/2025, pagamento nos termos do ato de aprovação",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+  },
+  {
+   "dado": "Os 10% incidem sobre o valor todo",
+   "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 4",
+   "frase": "\"O IRRF incidirá sobre o valor total do pagamento de lucros ou dividendos superiores a R$ 50.000,00\"",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+  },
+  {
+   "dado": "Abaixo de R$ 600 mil no ano, o retido pode ser restituído",
+   "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 4",
+   "frase": "\"o valor do IRRF retido pela empresa sobre os lucros distribuídos poderá ser restituído ao contribuinte\"",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+  },
+  {
+   "dado": "Simples Nacional: a Receita aplica a retenção",
+   "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 10",
+   "frase": "\"a isenção prevista no art. 14 da Lei Complementar nº 123/06 deixou de ser aplicada\"",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+  },
+  {
+   "dado": "Simples Nacional: decisões divergentes na Justiça",
+   "fonte": "Barbieri Advogados (atualizado em nov/2026), fonte secundária",
+   "frase": "(paráfrase da página) TRF3 com decisões opostas em 27/07 e 09/10/2026; ADI 7.917 sem julgamento no STF",
+   "url": "https://www.barbieriadvogados.com/simples-nacional-tributacao-dividendos/"
+  },
+  {
+   "dado": "R$ 6 mil retidos, R$ 54 mil recebidos",
+   "fonte": "exemplo (conta)",
+   "frase": "60.000 × 10% = 6.000; 60.000 − 6.000 = 54.000; marcado como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "2 livres para vender",
+   "fonte": "exemplo (conta)",
+   "frase": "5 − 3 = 2; vendendo 3, sobram 2 para 3 reservas: falta 1",
+   "url": null
+  }
+ ]
+}

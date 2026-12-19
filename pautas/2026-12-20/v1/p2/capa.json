@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Vou tirar o lucro do ano. Pago imposto?",
+ "apoio": "Exemplo: tudo no mesmo mês. Fonte: Lei 15.270/2025.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Tiro R$",
+    "valor": 60
+   },
+   {
+    "rotulo": "Recebo R$",
+    "valor": 54,
+    "destaque": true
+   }
+  ],
+  "sufixo": " mil"
+ },
+ "chamada": "Arraste para ver o limite do mês"
+}

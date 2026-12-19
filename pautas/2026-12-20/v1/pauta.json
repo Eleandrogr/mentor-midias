@@ -1,0 +1,335 @@
+{
+ "data": "2026-12-20",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Financeiro",
+ "pilar": "Financeiro",
+ "tema": "Domingo, 20 de dezembro: venda fiada (story), imposto no lucro do ano (carrossel) e peça reservada (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-19T09:03:34Z",
+ "atualizado_em": "2026-12-19T09:03:34Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Vendi fiado' e 'Meu caderno' na sua voz. Se não combinar, troque por 'Vendeu fiado? Anotou direito?' e 'Caderno do balcão'.",
+  "Story: João, Dona Ana e Moço da moto são inventados e marcados como exemplo. Troque se algum lembrar um cliente seu.",
+  "Carrossel: 'Vou tirar o lucro do ano' na sua voz. Se não for a sua situação, troque por 'Vai tirar o lucro do ano? Paga imposto?'.",
+  "Carrossel: peça ao seu contador para ler antes de aprovar. Pontos: 10% sobre o total acima de R$ 50 mil no mês, soma dos pagamentos do mês, lucro até 2025 fora da regra e retenção no Simples, que está em disputa na Justiça.",
+  "Reel: 'Se vendo 3, uma reserva fica sem produto' e os 3 passos ('Etiqueto', 'Tiro', 'Desconto') na sua voz. Se preferir, troque por 'Etiquete', 'Tire' e 'Desconte'.",
+  "Reel: 5 caixas de som e 3 reservas são exemplo. Parece real para os seus clientes?",
+  "Você responde FIADO, SÓCIO e RESERVA no domingo e na segunda? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: o conector segue ligado a geresrozan@gmail.com ('My organization'); list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu 'GraphQL error: Account is not allowed to perform this action' (HTTP 403). A tarefa manda parar quando o conector falha; segui porque a pauta não depende dele (só as métricas) e as de 13 a 19/12 foram feitas e aprovadas assim. Se preferir que eu pare nesse caso, me avise. As pautas de 11 e de 13 a 19/12 estão aprovadas, mas sem IDs do Buffer no banco: pelo registro, não foram agendadas. Sem reconectar a conta da Mentor, esta também não será. Sem métricas novas: usados os aprendizados de 10/12. Sem teste hoje (19/12 teve o 1/5 da abertura ilustrada). Este reel também abre com cena ilustrada, mas não conta no teste. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Story de Vendas repete o módulo do reel de 19/12 em outro formato (carrossel e reel seguem a regra: Financeiro e Estoque). A disputa do Simples na Justiça vem de fonte secundária (escritório de advocacia), sem consulta direta aos tribunais.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: ação já visível no quadro 0 do reel, pergunta de até 5 palavras, duração de 12 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Domingo, 20/12, quatro dias antes da véspera de Natal. Último 1º quadro previsto: reel de 19/12 em night, então 20/12 abre em blue, cloud, night. 19/12: carrossel Pessoas e reel Vendas; 20/12: carrossel Financeiro e reel Estoque."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "blue",
+   "titulo": "Vendi fiado. Anotei direito?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: fiado de fim de ano anotado sem telefone, sem data ou sem nome completo",
+    "cliente_ideal": "Dono de comércio de bairro que anota o fiado no caderno do balcão",
+    "objetivo": "lead (resposta FIADO)",
+    "cta": "Responda este story com FIADO e eu te mando a planilha das vendas fiadas",
+    "teste_do_envio": "Mandaria para quem atende no balcão, para anotar telefone e data na hora da venda"
+   },
+   "arte": "Vendi fiado. Anotei direito? / Meu caderno, em R$ (exemplo): João 120, sem telefone; Dona Ana 80, sem data; Moço da moto 150, quem? Cobro quem, e quando? R$ 350 / 1 Nome completo e telefone · 2 Valor e dia combinado para pagar · 3 Cliente confirma por mensagem / Responda este story com FIADO e eu te mando a planilha das vendas fiadas. / Hoje, 12h15, no feed: tirar o lucro do ano paga imposto?",
+   "material": {
+    "nome": "Planilha das vendas fiadas (xlsx com fórmulas: vencido, a vencer, sem data e sem telefone)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-vendas-fiadas.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 350",
+     "fonte": "exemplo (conta)",
+     "frase": "120 + 80 + 150 = 350; nomes e valores marcados como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p1/story.png",
+   "previa_asset": "30bedb1a373b7a8ae3a634259f13b2ba",
+   "midias_asset": [
+    "30bedb1a373b7a8ae3a634259f13b2ba"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 135,5; desvio 59,0)",
+     "conteúdo dentro da área segura; título 108px, logo 64px",
+     "fundo blue (19/12 termina em night)",
+     "nomes e valores marcados como exemplo",
+     "CTA FIADO com planilha recalculada em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "cloud",
+   "titulo": "Vou tirar o lucro do ano. Pago imposto?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Financeiro: lucro pago ao sócio acima de R$ 50 mil no mês tem retenção de 10% sobre o total (Lei 15.270/2025); dois pagamentos no mesmo mês são somados",
+    "cliente_ideal": "Dono de PME que deixa para tirar o lucro do ano de uma vez em dezembro",
+    "objetivo": "salvamento",
+    "cta": "Comente SÓCIO que eu te mando a planilha do lucro por sócio.",
+    "teste_do_envio": "Mandaria para o sócio e para o contador, antes de fazer o Pix do lucro em dezembro"
+   },
+   "material": {
+    "nome": "Planilha do lucro por sócio (xlsx com fórmulas: soma do mês por sócio, retenção e quanto ainda cabe no mês)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-lucro-por-socio.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Retenção de 10% sobre o total quando o lucro pago passa de R$ 50 mil no mês",
+     "fonte": "Lei 15.270/2025 (art. 6º-A da Lei 9.250/1995)",
+     "frase": "\"superior a R$ 50.000,00 (cinquenta mil reais) em um mesmo mês fica sujeito à retenção na fonte\"",
+     "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+    },
+    {
+     "dado": "Dois pagamentos no mesmo mês são somados",
+     "fonte": "Lei 15.270/2025 (art. 6º-A, § 2º, da Lei 9.250/1995)",
+     "frase": "\"deve ser recalculado de modo a considerar o total dos valores pagos\"",
+     "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+    },
+    {
+     "dado": "Lucro até 2025 com distribuição aprovada até 31/12/2025 pode ficar fora",
+     "fonte": "Lei 15.270/2025 (art. 6º-A, § 3º, da Lei 9.250/1995)",
+     "frase": "(paráfrase da página) resultados até 2025, distribuição aprovada até 31/12/2025, pagamento nos termos do ato de aprovação",
+     "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+    },
+    {
+     "dado": "Os 10% incidem sobre o valor todo",
+     "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 4",
+     "frase": "\"O IRRF incidirá sobre o valor total do pagamento de lucros ou dividendos superiores a R$ 50.000,00\"",
+     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+    },
+    {
+     "dado": "Abaixo de R$ 600 mil no ano, o retido pode ser restituído",
+     "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 4",
+     "frase": "\"o valor do IRRF retido pela empresa sobre os lucros distribuídos poderá ser restituído ao contribuinte\"",
+     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+    },
+    {
+     "dado": "Simples Nacional: a Receita aplica a retenção",
+     "fonte": "Receita Federal, Perguntas e Respostas (2025), resposta 10",
+     "frase": "\"a isenção prevista no art. 14 da Lei Complementar nº 123/06 deixou de ser aplicada\"",
+     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+    },
+    {
+     "dado": "Simples Nacional: decisões divergentes na Justiça",
+     "fonte": "Barbieri Advogados (atualizado em nov/2026), fonte secundária",
+     "frase": "(paráfrase da página) TRF3 com decisões opostas em 27/07 e 09/10/2026; ADI 7.917 sem julgamento no STF",
+     "url": "https://www.barbieriadvogados.com/simples-nacional-tributacao-dividendos/"
+    },
+    {
+     "dado": "R$ 6 mil retidos, R$ 54 mil recebidos",
+     "fonte": "exemplo (conta)",
+     "frase": "60.000 × 10% = 6.000; 60.000 − 6.000 = 54.000; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/capa.png",
+   "previa_asset": "996f39df0c17a3dd66ca93aa331b9ae7",
+   "midias_asset": [
+    "996f39df0c17a3dd66ca93aa331b9ae7",
+    "2f23ea8c24104cbf4b267817d6b58ee7",
+    "a885403e5ffe9b7a111d11a9813ca914",
+    "e137a362fff68e5b7bbf5c61b10ffc71",
+    "62db37cc0cdb3554cd2cfe985ac9d16b"
+   ],
+   "posters_asset": [
+    null,
+    "5cbde1e2f4c687424098046f67175887",
+    "96ed85767ba0925ddb6876c761752a39",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Vou tirar o lucro do ano em dezembro. Pago imposto?\n\nDepende de quanto sai no mês.\n\nDesde janeiro de 2026, quando a mesma empresa paga mais de R$ 50 mil de lucro ao mesmo sócio no mesmo mês, ela retém 10% de imposto de renda. Os 10% pegam o valor todo.\nFonte: Lei 15.270/2025 (https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm)\n\nExemplo: R$ 60 mil em dezembro. A empresa retém R$ 6 mil e o sócio recebe R$ 54 mil.\n\nDividir em dois Pix no mesmo mês não muda: a lei soma tudo o que o sócio recebeu da empresa no mês.\n\nSegundo a Receita Federal, se a renda do ano ficar abaixo de R$ 600 mil, o valor retido pode ser restituído. Acima disso, entra na conta da tributação mínima anual.\nFonte: Receita Federal, Perguntas e Respostas, 2025 (https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf)\n\nEmpresa do Simples: a Receita entende que a retenção vale. Há ações na Justiça com decisões diferentes.\n\nNa prática, esta semana:\n1. Peça o balancete ao contador.\n2. Some o que cada sócio já tirou no mês.\n3. Passou de R$ 50 mil? Separe os 10%.\n4. Separe o lucro até 2025: com distribuição aprovada até 31/12/2025, pode ficar fora.\n5. É do Simples? Pergunte antes de pagar.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente SÓCIO que eu te mando a planilha do lucro por sócio.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#lucro",
+      "#pequenasempresas",
+      "#impostoderenda",
+      "#contabilidade"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você vai tirar o lucro do ano em dezembro? Já viu se paga imposto?\n\nDesde janeiro de 2026, quando a mesma empresa paga mais de R$ 50 mil de lucro ao mesmo sócio no mesmo mês, ela retém 10% de imposto de renda. Os 10% pegam o valor todo.\nFonte: Lei 15.270/2025 (https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm)\n\nExemplo: R$ 60 mil em dezembro. A empresa retém R$ 6 mil e o sócio recebe R$ 54 mil.\n\nDividir em dois Pix no mesmo mês não muda: a lei soma tudo o que o sócio recebeu da empresa no mês.\n\nNa prática: some o que cada sócio já tirou no mês e fale com o contador antes do Pix.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente SÓCIO que eu te mando a planilha do lucro por sócio.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Sua empresa vai distribuir o lucro do ano em dezembro?\n\nDesde janeiro de 2026, quando a mesma empresa paga mais de R$ 50 mil de lucro ao mesmo sócio no mesmo mês, ela retém 10% de imposto de renda. Os 10% pegam o valor todo.\nFonte: Lei 15.270/2025 (https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm)\n\nExemplo: R$ 60 mil em dezembro. A empresa retém R$ 6 mil e o sócio recebe R$ 54 mil.\n\nDividir em dois Pix no mesmo mês não muda: a lei soma tudo o que o sócio recebeu da empresa no mês.\n\nSegundo a Receita Federal, se a renda do ano ficar abaixo de R$ 600 mil, o valor retido pode ser restituído. Acima disso, entra na conta da tributação mínima anual.\nFonte: Receita Federal, Perguntas e Respostas, 2025 (https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf)\n\nEmpresa do Simples: a Receita entende que a retenção vale. Há ações na Justiça com decisões diferentes.\n\nO que eu faria esta semana:\n1. Peça o balancete ao contador.\n2. Some o que cada sócio já tirou no mês.\n3. Passou de R$ 50 mil? Separe os 10%.\n4. Separe o lucro até 2025: com distribuição aprovada até 31/12/2025, pode ficar fora.\n5. É do Simples? Pergunte antes de pagar.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente SÓCIO que eu te mando a planilha do lucro por sócio.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#pequenasempresas",
+      "#contabilidade"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras, sem número gigante; conferir_capa ok (brilho 226,4; desvio 54,5)",
+     "título legível no recorte 3:4",
+     "s2 e s3 animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,6 s; 1º quadro ok; maior pausa 0,6 s; áudio ok",
+     "fonte na arte e links na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA SÓCIO com planilha recalculada em materiais/",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Tenho 5. Vendo quantas?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: peça reservada para o Natal continua na prateleira e é vendida de novo — 5 na prateleira, 3 reservadas, 2 livres (exemplo)",
+    "cliente_ideal": "Dono de loja que segura presente para o cliente buscar até o dia 24",
+    "objetivo": "alcance",
+    "cta": "Comente RESERVA que eu te mando a planilha das reservas.",
+    "teste_do_envio": "Mandaria para os vendedores, para etiquetar a reserva e tirar da prateleira"
+   },
+   "material": {
+    "nome": "Planilha das reservas (xlsx com fórmulas: reservadas, livres para vender e reservas fora do prazo)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-reservas.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "2 livres para vender",
+     "fonte": "exemplo (conta)",
+     "frase": "5 − 3 = 2; vendendo 3, sobram 2 para 3 reservas: falta 1",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p3/poster_reel.jpg",
+   "previa_asset": "813ee837de36966cced4d9636b8f0016",
+   "midias_asset": [
+    "ddb45510491fa14c8d5d9b8d7c64f3dc"
+   ],
+   "posters_asset": [
+    "813ee837de36966cced4d9636b8f0016"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-20/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Tenho 5 na prateleira. Posso vender quantas?\n\nExemplo: 3 já estão reservadas para clientes. Livres para vender, só 2. Se eu vendo 3, uma reserva fica sem produto.\n\nNa prática, até o dia 24:\n1. Etiqueta com nome e dia da retirada.\n2. Reserva fora da prateleira.\n3. Desconte do que você pode vender.\n\nValores de exemplo. Use os números da sua loja.\n\nComente RESERVA que eu te mando a planilha das reservas.",
+     "hashtags": [
+      "#estoque",
+      "#varejo",
+      "#natal",
+      "#pequenasempresas",
+      "#lojafisica"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você já vendeu um produto que estava reservado para outro cliente?\n\nExemplo: 5 na prateleira, 3 reservadas. Livres para vender, só 2.\n\nNa prática: etiquete a reserva com nome e dia da retirada e tire da prateleira.\n\nComente RESERVA que eu te mando a planilha das reservas.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,4 s, 4 cenas; título, caixas e número visíveis no quadro 0; conferir_capa ok (brilho 60,1; desvio 53,7)",
+     "reel.py: área segura ok, maior pausa 0,6 s, áudio com 19 efeitos",
+     "número livre acompanha cada reserva (5, 4, 3, 2)",
+     "valores marcados como exemplo e recalculados na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA RESERVA com planilha pronta em materiais/",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

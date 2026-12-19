@@ -1,0 +1,37 @@
+{
+ "contexto": "Domingo, 20/12, quatro dias antes da véspera de Natal. Último 1º quadro previsto: reel de 19/12 em night, então 20/12 abre em blue, cloud, night. 19/12: carrossel Pessoas e reel Vendas; 20/12: carrossel Financeiro e reel Estoque.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: fiado de fim de ano anotado sem telefone, sem data ou sem nome completo",
+  "cliente_ideal": "Dono de comércio de bairro que anota o fiado no caderno do balcão",
+  "objetivo": "lead (resposta FIADO)",
+  "cta": "Responda este story com FIADO e eu te mando a planilha das vendas fiadas",
+  "teste_do_envio": "Mandaria para quem atende no balcão, para anotar telefone e data na hora da venda"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Financeiro",
+  "angulo": "educativo",
+  "tema": "Financeiro: lucro pago ao sócio acima de R$ 50 mil no mês tem retenção de 10% sobre o total (Lei 15.270/2025); dois pagamentos no mesmo mês são somados",
+  "cliente_ideal": "Dono de PME que deixa para tirar o lucro do ano de uma vez em dezembro",
+  "objetivo": "salvamento",
+  "cta": "Comente SÓCIO que eu te mando a planilha do lucro por sócio.",
+  "teste_do_envio": "Mandaria para o sócio e para o contador, antes de fazer o Pix do lucro em dezembro"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: peça reservada para o Natal continua na prateleira e é vendida de novo — 5 na prateleira, 3 reservadas, 2 livres (exemplo)",
+  "cliente_ideal": "Dono de loja que segura presente para o cliente buscar até o dia 24",
+  "objetivo": "alcance",
+  "cta": "Comente RESERVA que eu te mando a planilha das reservas.",
+  "teste_do_envio": "Mandaria para os vendedores, para etiquetar a reserva e tirar da prateleira"
+ }
+}

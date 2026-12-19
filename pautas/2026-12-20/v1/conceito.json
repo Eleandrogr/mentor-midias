@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "caderno do fiado com as anotações que faltam",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "tiro 60, recebo 54; dois Pix de 30 dão na mesma",
+  "quebra_de_padrao": "'10%' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3542
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras de estoque × reserva",
+   "ousada": "as caixas da prateleira viram reservas com nome e o número livre cai",
+   "estranha": "prateleira vazia e só os nomes",
+   "escolhida": "ousada",
+   "por_que": "a segura fica para a cena 2; a estranha não mostra a conta"
+  },
+  "quebra_de_padrao": "'5 − 3' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3543
+ }
+]
