@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css"><style>
+  .cena .camera { padding: 250px 88px 340px 88px; justify-content: space-between; }
+  .q { font-family: "Saira", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 90px; line-height: .93; }
+  .r { font-family: "Saira", sans-serif; font-weight: 800; text-transform: uppercase; font-size: 52px; line-height: 1; color: var(--night); margin-top: 14px; }
+  .moeda { position: absolute; right: -200px; top: 560px; width: 420px; height: 420px; border-radius: 50%; border: 34px solid rgba(30,39,46,.12); }
+  .ex { background: #F5F6FA; color: var(--night); border-radius: 30px; padding: 24px 30px 22px; box-shadow: 0 14px 30px rgba(30,39,46,.22); }
+  .ex .tt { display: flex; justify-content: space-between; align-items: baseline; font-size: 38px; font-weight: 600; }
+  .ex .tt small { font: 600 26px "Geist Mono", monospace; color: #5B6670; text-transform: uppercase; }
+  .bar { display: grid; grid-template-columns: repeat(11, 1fr); gap: 10px; align-items: end; height: 170px; margin-top: 18px; }
+  .bar i { display: block; border-radius: 8px 8px 0 0; background: #C5CBD3; }
+  .ax { display: grid; grid-template-columns: repeat(11, 1fr); gap: 10px; font: 600 24px "Geist Mono", monospace; color: #5B6670; text-align: center; margin-top: 8px; }
+  .ex .eq { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; font: 600 38px "Geist Mono", monospace; border-top: 2px solid #E1E5EA; padding-top: 12px; }
+  .ex .eq b { font: 800 76px "Saira"; color: var(--blue); line-height: 1; white-space: nowrap; }
+  .ps { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .ps .p { display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: center; font-size: 38px; line-height: 1.15; }
+  .ps .n { width: 56px; height: 56px; border-radius: 12px; background: var(--night); color: #fff; font: 800 34px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .resp { border: 3px solid rgba(255,255,255,.55); border-radius: 28px; padding: 14px 36px; }
+  .resp .p1 { font-size: 38px; font-weight: 600; }
+  .resp .k { font-family: "Saira", sans-serif; font-weight: 800; font-size: 84px; line-height: .9; margin: 2px 0; color: var(--night); }
+  .resp .s { font-size: 34px; line-height: 1.15; color: rgba(255,255,255,.95); }
+  .resp .c { font-size: 30px; margin-top: 8px; padding-top: 8px; border-top: 2px solid rgba(255,255,255,.3); color: #fff; }
+
+ .moeda{display:none} .r{font-size:48px !important;white-space:nowrap}
+ .cxd{position:absolute;right:-190px;top:560px;width:420px;height:420px;border:34px solid rgba(30,39,46,.12);border-radius:40px}
+ .ln{margin-top:20px}.ln .l{display:flex;justify-content:space-between;font-size:36px;font-weight:600;align-items:baseline}.ln .l b{font:800 56px "Saira";line-height:1}
+ .g{display:grid;grid-template-columns:repeat(12,1fr);gap:9px;margin-top:10px}.g i{height:50px;border-radius:9px;background:#C5CBD3}.g i.v{background:transparent;border:3px dashed #A3AFB8}.g i.a{background:var(--blue)}
+ .ps .p{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:center;font-size:38px;line-height:1.15}
+
+ .rel{position:absolute;right:-210px;top:590px;width:440px;height:440px;border:34px solid rgba(30,39,46,.12);border-radius:50%}
+ .h{display:grid;grid-template-columns:270px 1fr 170px;align-items:center;gap:22px;margin-top:20px;font-size:38px;font-weight:600;white-space:nowrap}
+ .h .tr{height:54px;border-radius:12px;background:#E1E5EA;position:relative;overflow:hidden}.h .tr i{position:absolute;top:0;bottom:0;border-radius:12px;background:#AEB7C1}
+ .h b{font:600 38px "Geist Mono",monospace;text-align:right}.h.d{color:var(--blue)}.h.d .tr i{background:var(--blue)}
+ .h .fx{font:600 32px "Geist Mono",monospace;color:#5B6670;display:flex;align-items:center;justify-content:center;height:100%}
+
+ .r{white-space:normal !important;font-size:50px !important}
+ .m{display:grid;grid-template-columns:1fr 150px 190px;align-items:baseline;gap:18px;font-size:38px;font-weight:600;padding:13px 0;border-bottom:2px solid #E1E5EA}
+ .m b{font:600 38px "Geist Mono",monospace;text-align:right}.m span:last-child{text-align:right;color:#5B6670;font-weight:400}
+ .m.d{color:var(--blue)}.m.d span:last-child{color:var(--blue);font-weight:600}
+ .tt2{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;font-size:38px;font-weight:600}.tt2 b{font:800 72px "Saira";line-height:1;color:var(--blue);white-space:nowrap}
+ .cart{position:absolute;right:-250px;top:560px;width:520px;height:330px;border:34px solid rgba(30,39,46,.12);border-radius:50px;transform:rotate(-12deg)}
+
+ .m{grid-template-columns:1fr 90px 250px} .resp .s{margin-top:16px}
+ .seta{position:absolute;right:-150px;top:560px;width:420px;height:420px;border:40px solid rgba(30,39,46,.12);border-radius:50%;border-left-color:transparent}
+
+ .m{grid-template-columns:1fr 150px 250px}
+ .ex{position:relative;padding-left:64px}.ex:before{content:"";position:absolute;left:38px;top:0;bottom:0;width:4px;background:#B9D9F5}
+ .cad{position:absolute;right:-170px;top:520px;width:440px;height:560px;border:36px solid rgba(30,39,46,.12);border-radius:44px;transform:rotate(12deg)}
+ .fal{color:var(--blue) !important;font-weight:600 !important}
+
+ .ex{padding-left:30px}.ex:before{display:none}
+ .m{grid-template-columns:1fr 150px 250px}
+ .moe{position:absolute;right:-190px;top:540px;width:460px;height:460px;border:36px solid rgba(30,39,46,.12);border-radius:50%}
+ .m.f{color:var(--blue)}.m.f span:last-child{color:var(--blue);font-weight:600}
+</style></head><body>
+<section class="cena blue"><div class="moe livre"></div><div class="camera">
+<img class="logo" src="marca/logos/mentor-logo-sobre-azul.svg" style="height:64px;align-self:flex-start">
+<div><div class="q" style="font-size:108px">Dia 24 vem aí. Tenho troco?</div></div>
+<div><div class="ex"><div class="tt"><span>Venda de R$ 37, nota de R$ 100</span><small>exemplo</small></div><div class="m "><span>Notas de R$ 50</span><b>4</b><span>troco usa 1</span></div><div class="m "><span>Notas de R$ 10</span><b>5</b><span>troco usa 1</span></div><div class="m f"><span>Moedas de R$ 1</span><b>3</b><span>troco usa 3</span></div>
+<div class="tt2"><span>Dá troco para só</span><b>1 cliente</b></div></div>
+<div class="ps" style="margin-top:24px"><div class="p"><span class="n">1</span><span>Conto hoje as moedas e as notas baixas</span></div><div class="p"><span class="n">2</span><span>Separo o troco de cada dia até o dia 24</span></div><div class="p"><span class="n">3</span><span>Busco o que falta até quarta, dia 23</span></div></div></div>
+<div class="resp"><div class="p1">Responda este story com</div><div class="k">TROCO</div><div class="s">e eu te mando a planilha do troco do caixa.</div><div class="c">Hoje, 12h15, no feed: dispensar antes do fim do contrato.</div></div>
+</div></section></body></html>

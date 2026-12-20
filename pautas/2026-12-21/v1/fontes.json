@@ -1,0 +1,62 @@
+{
+ "p1": [
+  {
+   "dado": "Troco para só 1 cliente",
+   "fonte": "exemplo (conta)",
+   "frase": "100 − 37 = 63 = 50 + 10 + 3 × 1; com 3 moedas de R$ 1, dá para 1 troco; quantidades marcadas como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Metade da remuneração até o fim do contrato",
+   "fonte": "CLT, art. 479",
+   "frase": "\"Nos contratos que tenham termo estipulado, o empregador que, sem justa causa, despedir o empregado\" (segue, em paráfrase: paga, como indenização e pela metade, a remuneração até o fim do contrato)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Com cláusula de saída antecipada, vale a regra do contrato sem prazo (aviso prévio)",
+   "fonte": "CLT, art. 481",
+   "frase": "\"Aos contratos por prazo determinado, que contiverem cláusula asseguratória do direito recíproco de rescisão\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Prazo de até 10 dias para pagar",
+   "fonte": "CLT, art. 477, § 6º (texto conferido também na CLT comentada do Aurum)",
+   "frase": "(paráfrase) pagamento em até dez dias contados a partir do término do contrato",
+   "url": "https://www.aurum.com.br/blog/clt-comentado/art-477-a-486-clt/"
+  },
+  {
+   "dado": "Multa de 40% do FGTS na saída antecipada",
+   "fonte": "Decreto 99.684/1990, arts. 9º, § 1º, e 14",
+   "frase": "\"importância igual a quarenta por cento do montante\"; o art. 14 equipara a saída antecipada sem justa causa, \"sem prejuízo\" do art. 479 da CLT",
+   "url": "https://www.planalto.gov.br/ccivil_03/Decreto/D99684.htm"
+  },
+  {
+   "dado": "TST confirma a multa de 40% (7ª Turma)",
+   "fonte": "Migalhas, 30/03/2026, processo Ag-AIRR-1158-35.2021.5.06.0011",
+   "frase": "(paráfrase) saída antecipada em contrato a termo equivale à dispensa sem justa causa",
+   "url": "https://www.migalhas.com.br/quentes/452886/tst-rescisao-antecipada-de-experiencia-gera-multa-de-40-do-fgts"
+  },
+  {
+   "dado": "Temporário de agência (Lei 6.019/1974) tem outra regra",
+   "fonte": "Migalhas, 20/10/2019, TST 1ª Turma, RR-1709-85.2017.5.09.0006",
+   "frase": "\"norma especial que regula expressamente os direitos do trabalhador\"",
+   "url": "https://www.migalhas.com.br/quentes/313074/empresa-nao-devera-pagar-multa-por-rescindir-contrato-de-trabalho-temporario"
+  },
+  {
+   "dado": "R$ 1.000",
+   "fonte": "exemplo (conta)",
+   "frase": "de 27/12 a 25/01 são 30 dias; 2.000 ÷ 30 × 30 = 2.000; metade = 1.000; marcado como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 1.820 no mês",
+   "fonte": "exemplo (conta)",
+   "frase": "187 − 180 = 7; 7 × 10 = 70 por dia; 70 × 26 = 1.820; marcado como exemplo no vídeo e na legenda",
+   "url": null
+  }
+ ]
+}

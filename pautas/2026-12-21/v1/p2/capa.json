@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Contratei até janeiro. Posso dispensar antes?",
+ "apoio": "Exemplo: faltam 30 dias, salário de R$ 2 mil. Fonte: CLT, art. 479.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Falta R$",
+    "valor": 2
+   },
+   {
+    "rotulo": "Pago R$",
+    "valor": 1,
+    "destaque": true
+   }
+  ],
+  "sufixo": " mil"
+ },
+ "chamada": "Arraste para ver a conta"
+}

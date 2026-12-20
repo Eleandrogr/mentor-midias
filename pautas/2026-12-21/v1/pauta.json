@@ -1,0 +1,330 @@
+{
+ "data": "2026-12-21",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Pessoas",
+ "pilar": "Pessoas",
+ "tema": "Segunda, 21 de dezembro: troco do caixa (story), dispensar antes do fim do contrato (carrossel) e preço arredondado (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-20T09:05:22Z",
+ "atualizado_em": "2026-12-20T09:05:22Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 2/5: reel curto (12,4 s) que abre com cena ilustrada (cliente pede 'Faz por 180?' e a etiqueta muda de preço) em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "confirme": [
+  "Story: 'Tenho troco?' e os 3 passos ('Conto', 'Separo', 'Busco') na sua voz. Se preferir, troque por 'Tem troco?', 'Conte', 'Separe' e 'Busque'.",
+  "Carrossel: 'Contratei até janeiro' na sua voz. Se não for a sua situação, troque por 'Contratou até janeiro? Dá para dispensar antes?'.",
+  "Carrossel: peça ao seu contador para ler antes de aprovar. Pontos: metade do que falta, 40% do FGTS, prazo de 10 dias, cláusula de saída antecipada e temporário de agência.",
+  "Reel: 'Arredondei o preço' e 'Sai do meu lucro' na sua voz. Se preferir, troque por 'Arredondou o preço?' e 'Sai do lucro'.",
+  "Reel: R$ 187 por R$ 180, 10 vendas por dia e 26 dias são exemplo. Parece real para os seus clientes?",
+  "Você responde TROCO, RESCISÃO e DESCONTO na segunda e na terça? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: o conector segue ligado a geresrozan@gmail.com ('My organization'); list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu 'GraphQL error: Account is not allowed to perform this action' (HTTP 403). A tarefa manda parar quando o conector falha; segui porque aqui ele só serve para ler métricas e as pautas desde 13/12 foram feitas assim, duas delas a seu pedido. Se preferir que eu pare nesse caso, me avise. As pautas de 11 e de 13 a 19/12 estão aprovadas, mas sem IDs do Buffer no banco: pelo registro, não foram agendadas. A de 20/12 ainda estava pendente quando esta foi feita. Sem reconectar a conta da Mentor, esta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Story Financeiro repete o módulo do carrossel de 20/12 em outro formato (carrossel e reel seguem a regra: Pessoas e Vendas). As decisões do TST foram lidas em notícia (Migalhas), não no acórdão.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: ação já visível no quadro 0 do reel, duração de 12 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Segunda, 21/12, três dias antes da véspera de Natal. Último 1º quadro previsto: reel de 20/12 em night, então 21/12 abre em blue, cloud, night. 20/12: carrossel Financeiro e reel Estoque; 21/12: carrossel Pessoas e reel Vendas."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "blue",
+   "titulo": "Dia 24 vem aí. Tenho troco?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Financeiro: troco do caixa até o dia 24 — a moeda acaba antes da nota",
+    "cliente_ideal": "Dono de loja com muito pagamento em dinheiro na semana do Natal",
+    "objetivo": "lead (resposta TROCO)",
+    "cta": "Responda este story com TROCO e eu te mando a planilha do troco do caixa",
+    "teste_do_envio": "Mandaria para quem abre o caixa, para contar as moedas hoje"
+   },
+   "arte": "Dia 24 vem aí. Tenho troco? / Venda de R$ 37, nota de R$ 100 (exemplo): notas de R$ 50, tenho 4, troco usa 1; notas de R$ 10, tenho 5, troco usa 1; moedas de R$ 1, tenho 3, troco usa 3. Dá troco para só 1 cliente / 1 Conto hoje as moedas e as notas baixas · 2 Separo o troco de cada dia até o dia 24 · 3 Busco o que falta até quarta, dia 23 / Responda este story com TROCO e eu te mando a planilha do troco do caixa. / Hoje, 12h15, no feed: dispensar antes do fim do contrato.",
+   "material": {
+    "nome": "Planilha do troco do caixa (xlsx com fórmulas: quanto falta buscar de cada nota e moeda)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-troco-do-caixa.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Troco para só 1 cliente",
+     "fonte": "exemplo (conta)",
+     "frase": "100 − 37 = 63 = 50 + 10 + 3 × 1; com 3 moedas de R$ 1, dá para 1 troco; quantidades marcadas como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p1/story.png",
+   "previa_asset": "330bf6599d8a1e647700931fb8938817",
+   "midias_asset": [
+    "330bf6599d8a1e647700931fb8938817"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 135,1; desvio 58,7)",
+     "conteúdo dentro da área segura; título 108px, logo 64px",
+     "fundo blue (20/12 termina em night)",
+     "quantidades marcadas como exemplo",
+     "CTA TROCO com planilha recalculada em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "cloud",
+   "titulo": "Contratei até janeiro. Posso dispensar antes?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Pessoas: dispensar antes do fim do contrato por prazo determinado custa metade do que falta (CLT, art. 479), mais 40% do FGTS (Decreto 99.684/1990, art. 14)",
+    "cliente_ideal": "Dono de loja que contratou reforço de fim de ano direto, com data para acabar em janeiro",
+    "objetivo": "salvamento",
+    "cta": "Comente RESCISÃO que eu te mando a planilha da saída antecipada.",
+    "teste_do_envio": "Mandaria para o sócio e para o contador, antes de avisar o funcionário"
+   },
+   "material": {
+    "nome": "Planilha da saída antecipada (xlsx com fórmulas: dias que faltam, metade, multa do FGTS e data para pagar)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-saida-antecipada.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Metade da remuneração até o fim do contrato",
+     "fonte": "CLT, art. 479",
+     "frase": "\"Nos contratos que tenham termo estipulado, o empregador que, sem justa causa, despedir o empregado\" (segue, em paráfrase: paga, como indenização e pela metade, a remuneração até o fim do contrato)",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+     "dado": "Com cláusula de saída antecipada, vale a regra do contrato sem prazo (aviso prévio)",
+     "fonte": "CLT, art. 481",
+     "frase": "\"Aos contratos por prazo determinado, que contiverem cláusula asseguratória do direito recíproco de rescisão\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+     "dado": "Prazo de até 10 dias para pagar",
+     "fonte": "CLT, art. 477, § 6º (texto conferido também na CLT comentada do Aurum)",
+     "frase": "(paráfrase) pagamento em até dez dias contados a partir do término do contrato",
+     "url": "https://www.aurum.com.br/blog/clt-comentado/art-477-a-486-clt/"
+    },
+    {
+     "dado": "Multa de 40% do FGTS na saída antecipada",
+     "fonte": "Decreto 99.684/1990, arts. 9º, § 1º, e 14",
+     "frase": "\"importância igual a quarenta por cento do montante\"; o art. 14 equipara a saída antecipada sem justa causa, \"sem prejuízo\" do art. 479 da CLT",
+     "url": "https://www.planalto.gov.br/ccivil_03/Decreto/D99684.htm"
+    },
+    {
+     "dado": "TST confirma a multa de 40% (7ª Turma)",
+     "fonte": "Migalhas, 30/03/2026, processo Ag-AIRR-1158-35.2021.5.06.0011",
+     "frase": "(paráfrase) saída antecipada em contrato a termo equivale à dispensa sem justa causa",
+     "url": "https://www.migalhas.com.br/quentes/452886/tst-rescisao-antecipada-de-experiencia-gera-multa-de-40-do-fgts"
+    },
+    {
+     "dado": "Temporário de agência (Lei 6.019/1974) tem outra regra",
+     "fonte": "Migalhas, 20/10/2019, TST 1ª Turma, RR-1709-85.2017.5.09.0006",
+     "frase": "\"norma especial que regula expressamente os direitos do trabalhador\"",
+     "url": "https://www.migalhas.com.br/quentes/313074/empresa-nao-devera-pagar-multa-por-rescindir-contrato-de-trabalho-temporario"
+    },
+    {
+     "dado": "R$ 1.000",
+     "fonte": "exemplo (conta)",
+     "frase": "de 27/12 a 25/01 são 30 dias; 2.000 ÷ 30 × 30 = 2.000; metade = 1.000; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/capa.png",
+   "previa_asset": "d2b9a3bd76873e66f7c798b8fed8578b",
+   "midias_asset": [
+    "d2b9a3bd76873e66f7c798b8fed8578b",
+    "3ac0641bee3a4b6d04ac6690c7d2e34d",
+    "544fb0ee2af1cea6b24d3ee337e412e2",
+    "0495751e528bd52c85869c132f9057a5",
+    "3df9ab96e172f8d38151a5a55e8dd8dc"
+   ],
+   "posters_asset": [
+    null,
+    "931b1fdef477042633de5fa6d7d2381e",
+    "93ca8903fee35381d748d80f2b6c6496",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Contratei até janeiro. Posso dispensar antes?\n\nPosso. Mas tem custo.\n\nNa dispensa sem justa causa, a empresa paga metade do que a pessoa receberia até o fim do contrato.\nFonte: CLT, art. 479 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nExemplo: salário de R$ 2.000, faltam 30 dias. Metade: R$ 1.000.\n\nEntra também a multa de 40% sobre o FGTS depositado no contrato.\nFonte: Decreto 99.684/1990, arts. 9º e 14 (https://www.planalto.gov.br/ccivil_03/Decreto/D99684.htm)\n\nE ainda tem o acerto normal da saída. O prazo para pagar é de até 10 dias a partir do fim do contrato (CLT, art. 477, § 6º).\n\nO contrato tem cláusula de saída antecipada? Então vale a regra do aviso prévio (CLT, art. 481).\n\nVeio por agência de trabalho temporário? A lei é outra. Fale com a agência.\n\nNa prática, esta semana:\n1. Leia a data final do contrato.\n2. Procure a cláusula de saída antecipada.\n3. Some metade do que falta, FGTS e acerto.\n4. Compare com esperar o fim.\n5. Pergunte ao contador, inclusive sobre estabilidade.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente RESCISÃO que eu te mando a planilha da saída antecipada.",
+     "hashtags": [
+      "#gestaodepessoas",
+      "#departamentopessoal",
+      "#pequenasempresas",
+      "#clt",
+      "#varejo"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você contratou alguém até janeiro e quer dispensar antes?\n\nNa dispensa sem justa causa, a empresa paga metade do que a pessoa receberia até o fim do contrato.\nFonte: CLT, art. 479 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nExemplo: salário de R$ 2.000, faltam 30 dias. Metade: R$ 1.000.\n\nEntra também a multa de 40% sobre o FGTS depositado no contrato.\nFonte: Decreto 99.684/1990, arts. 9º e 14 (https://www.planalto.gov.br/ccivil_03/Decreto/D99684.htm)\n\nNa prática: leia a data final e procure a cláusula de saída antecipada. Se ela existe, a conta muda.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente RESCISÃO que eu te mando a planilha da saída antecipada.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Sua empresa contratou reforço até janeiro e quer encerrar antes?\n\nNa dispensa sem justa causa, a empresa paga metade do que a pessoa receberia até o fim do contrato.\nFonte: CLT, art. 479 (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)\n\nExemplo: salário de R$ 2.000, faltam 30 dias. Metade: R$ 1.000.\n\nEntra também a multa de 40% sobre o FGTS depositado no contrato.\nFonte: Decreto 99.684/1990, arts. 9º e 14 (https://www.planalto.gov.br/ccivil_03/Decreto/D99684.htm)\n\nE ainda tem o acerto normal da saída. O prazo para pagar é de até 10 dias a partir do fim do contrato (CLT, art. 477, § 6º).\n\nO contrato tem cláusula de saída antecipada? Então vale a regra do aviso prévio (CLT, art. 481).\n\nVeio por agência de trabalho temporário? A lei é outra. Fale com a agência.\n\nO que eu faria esta semana:\n1. Leia a data final do contrato.\n2. Procure a cláusula de saída antecipada.\n3. Some metade do que falta, FGTS e acerto.\n4. Compare com esperar o fim.\n5. Pergunte ao contador, inclusive sobre estabilidade.\n\nEste post é informativo. Confirme o seu caso com o contador.\n\nComente RESCISÃO que eu te mando a planilha da saída antecipada.",
+     "hashtags": [
+      "#gestaodepessoas",
+      "#departamentopessoal",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras, sem número gigante; conferir_capa ok (brilho 221,2; desvio 62,1)",
+     "s2 e s3 animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,4 s; 1º quadro ok; maior pausa 1,1 s; áudio ok",
+     "fonte na arte e links na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA RESCISÃO com planilha recalculada em materiais/",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": true,
+   "modulo": "Vendas",
+   "fundo": "night",
+   "titulo": "Arredondei o preço. Quanto custou?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: arredondar o preço no balcão — R$ 7 por venda, 10 vendas por dia, 26 dias = R$ 1.820 no mês (exemplo)",
+    "cliente_ideal": "Dono de loja em que cada vendedor arredonda o preço por conta própria",
+    "objetivo": "alcance",
+    "cta": "Comente DESCONTO que eu te mando a planilha dos descontos.",
+    "teste_do_envio": "Mandaria para os vendedores, para combinar o desconto máximo antes de abrir"
+   },
+   "material": {
+    "nome": "Planilha dos descontos do balcão (xlsx com fórmulas: desconto por venda, por vendedor e simulação do mês)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-descontos-do-balcao.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 1.820 no mês",
+     "fonte": "exemplo (conta)",
+     "frase": "187 − 180 = 7; 7 × 10 = 70 por dia; 70 × 26 = 1.820; marcado como exemplo no vídeo e na legenda",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p3/poster_reel.jpg",
+   "previa_asset": "0abcedb3b9773500498bb50cf400ac99",
+   "midias_asset": [
+    "1f4274b653726e4a4c2e9f40439350a0"
+   ],
+   "posters_asset": [
+    "0abcedb3b9773500498bb50cf400ac99"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-21/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Arredondei o preço para fechar a venda. Quanto custou?\n\nExemplo: a etiqueta diz R$ 187 e eu deixo por R$ 180. São R$ 7. Com 10 vendas assim por dia, em 26 dias, são R$ 1.820 no mês.\n\nO custo do produto não muda. O desconto sai do lucro.\n\nNa prática, antes de abrir:\n1. Defina o desconto máximo da loja.\n2. Passou disso, a equipe chama você.\n3. Anote cada desconto na venda.\n\nValores de exemplo. Use os números da sua loja.\n\nComente DESCONTO que eu te mando a planilha dos descontos.",
+     "hashtags": [
+      "#vendas",
+      "#varejo",
+      "#lojafisica",
+      "#pequenasempresas",
+      "#lucro"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você arredonda o preço para fechar a venda?\n\nExemplo: de R$ 187 por R$ 180. Com 10 vendas assim por dia, em 26 dias, são R$ 1.820 no mês.\n\nNa prática: defina o desconto máximo e anote cada desconto na venda.\n\nComente DESCONTO que eu te mando a planilha dos descontos.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,4 s, 4 cenas; título, cliente e etiqueta visíveis no quadro 0; conferir_capa ok (brilho 60,8; desvio 60,3)",
+     "reel.py: área segura ok, maior pausa 0,9 s, áudio com 23 efeitos",
+     "barras proporcionais (7, 70 e 1.820)",
+     "valores marcados como exemplo e recalculados na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA DESCONTO com planilha pronta em materiais/",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

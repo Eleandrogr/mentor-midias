@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "a moeda é o gargalo: dá troco para só 1 cliente",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "linha do contrato: trabalhou × falta, e metade do que falta vira custo",
+  "quebra_de_padrao": "'½' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3552
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras de desconto por dia e por mês",
+   "ousada": "cliente pede, a etiqueta troca de preço e 7 moedas saem",
+   "estranha": "só a etiqueta encolhendo, sem texto",
+   "escolhida": "ousada",
+   "por_que": "a segura fica para a cena 2; a estranha não explica a conta"
+  },
+  "quebra_de_padrao": "'− 7' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3553
+ }
+]

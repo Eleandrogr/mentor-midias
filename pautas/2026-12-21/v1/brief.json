@@ -1,0 +1,40 @@
+{
+ "contexto": "Segunda, 21/12, três dias antes da véspera de Natal. Último 1º quadro previsto: reel de 20/12 em night, então 21/12 abre em blue, cloud, night. 20/12: carrossel Financeiro e reel Estoque; 21/12: carrossel Pessoas e reel Vendas.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 2/5: reel curto (12,4 s) que abre com cena ilustrada (cliente pede 'Faz por 180?' e a etiqueta muda de preço) em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "dor",
+  "tema": "Financeiro: troco do caixa até o dia 24 — a moeda acaba antes da nota",
+  "cliente_ideal": "Dono de loja com muito pagamento em dinheiro na semana do Natal",
+  "objetivo": "lead (resposta TROCO)",
+  "cta": "Responda este story com TROCO e eu te mando a planilha do troco do caixa",
+  "teste_do_envio": "Mandaria para quem abre o caixa, para contar as moedas hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: dispensar antes do fim do contrato por prazo determinado custa metade do que falta (CLT, art. 479), mais 40% do FGTS (Decreto 99.684/1990, art. 14)",
+  "cliente_ideal": "Dono de loja que contratou reforço de fim de ano direto, com data para acabar em janeiro",
+  "objetivo": "salvamento",
+  "cta": "Comente RESCISÃO que eu te mando a planilha da saída antecipada.",
+  "teste_do_envio": "Mandaria para o sócio e para o contador, antes de avisar o funcionário"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: arredondar o preço no balcão — R$ 7 por venda, 10 vendas por dia, 26 dias = R$ 1.820 no mês (exemplo)",
+  "cliente_ideal": "Dono de loja em que cada vendedor arredonda o preço por conta própria",
+  "objetivo": "alcance",
+  "cta": "Comente DESCONTO que eu te mando a planilha dos descontos.",
+  "teste_do_envio": "Mandaria para os vendedores, para combinar o desconto máximo antes de abrir"
+ }
+}
