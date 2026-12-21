@@ -1,0 +1,92 @@
+{
+ "p1": {
+  "titulo": "Encomenda de Natal ainda na loja?",
+  "arte": "Encomenda de Natal ainda na loja? / Encomendas sem retirar (exemplo): Cesta de Natal, sinal pago, sem data; Kit presente, pago, dia 24, 10h; Peça ajustada, sinal pago, sem data. Sem data para buscar: 2 de 3 / 1 Separo quem ainda não retirou · 2 Mando mensagem hoje com dia e hora · 3 Anoto quem confirmou e o que falta pagar / Responda este story com RETIRADA e eu te mando a planilha das encomendas. / Hoje, 12h15, no feed: quitar o carnê antes.",
+  "redes": {
+   "instagram": {
+    "horario": "08:40",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "facebook": {
+    "horario": "08:45",
+    "legenda": "",
+    "hashtags": [],
+    "tipo": "story"
+   },
+   "linkedin": null
+  }
+ },
+ "p2": {
+  "titulo": "O cliente quer quitar o carnê antes. Dou desconto?",
+  "arte": null,
+  "redes": {
+   "instagram": {
+    "horario": "12:15",
+    "legenda": "O cliente quer quitar o carnê antes. Dou desconto?\n\nDou. Os juros que ainda não correram saem da conta.\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nE se atrasar? A multa por atraso vai até 2% do valor da parcela (CDC, art. 52, § 1º).\n\nNa prática, esta semana:\n1. Ache a taxa de juros do carnê.\n2. Traga cada parcela para hoje: parcela ÷ (1 + taxa), uma vez por mês que falta.\n3. Some e mostre a conta ao cliente, por escrito.\n4. Dê recibo de quitação e baixe o carnê no mesmo dia.\n5. Confirme o cálculo com o contador antes de usar no balcão.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+    "hashtags": [
+     "#crediario",
+     "#varejo",
+     "#pequenasempresas",
+     "#lojafisica",
+     "#gestaofinanceira"
+    ],
+    "tipo": "post"
+   },
+   "facebook": {
+    "horario": "12:30",
+    "legenda": "O seu cliente quer quitar o carnê antes do prazo?\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nNa prática: ache a taxa do carnê, traga cada parcela para hoje e mostre a conta por escrito.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+    "hashtags": [
+     "#pequenasempresas"
+    ],
+    "tipo": "reel"
+   },
+   "linkedin": {
+    "horario": "12:45",
+    "legenda": "Sua empresa vende no crediário próprio? Em janeiro vai aparecer cliente querendo quitar antes.\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nE se atrasar? A multa por atraso vai até 2% do valor da parcela (CDC, art. 52, § 1º).\n\nO que eu faria esta semana:\n1. Ache a taxa de juros do carnê.\n2. Traga cada parcela para hoje: parcela ÷ (1 + taxa), uma vez por mês que falta.\n3. Some e mostre a conta ao cliente, por escrito.\n4. Dê recibo de quitação e baixe o carnê no mesmo dia.\n5. Confirme o cálculo com o contador antes de usar no balcão.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+    "hashtags": [
+     "#gestaofinanceira",
+     "#varejo",
+     "#pequenasempresas"
+    ]
+   }
+  }
+ },
+ "p3": {
+  "titulo": "Sumiu uma peça. Quanto preciso vender?",
+  "arte": null,
+  "redes": {
+   "instagram": {
+    "horario": "18:30",
+    "legenda": "Sumiu uma peça da prateleira. Quanto preciso vender para repor?\n\nExemplo: a peça me custou R$ 40 e o meu lucro é de 10% em cada venda. Para ganhar esses R$ 40 de volta, preciso vender R$ 400. Uma peça por semana vira R$ 1.600 de venda no mês, sem lucro nenhum.\n\nNa prática, esta semana:\n1. Anote tudo que quebra ou some.\n2. Dê baixa no estoque com o motivo.\n3. Conte os 10 itens mais caros toda semana.\n\nValores de exemplo. Use o custo e o lucro da sua loja.\n\nComente PERDA que eu te mando a planilha de perdas.",
+    "hashtags": [
+     "#estoque",
+     "#varejo",
+     "#lojafisica",
+     "#pequenasempresas",
+     "#gestaodeestoque"
+    ],
+    "tipo": "reel"
+   },
+   "facebook": {
+    "horario": "18:45",
+    "legenda": "Você sabe quanto precisa vender para repor uma peça que sumiu?\n\nExemplo: peça de R$ 40, lucro de 10% por venda. São R$ 400 de venda só para repor.\n\nNa prática: anote cada perda e dê baixa no estoque com o motivo.\n\nComente PERDA que eu te mando a planilha de perdas.",
+    "hashtags": [
+     "#varejo"
+    ],
+    "tipo": "reel"
+   },
+   "linkedin": null
+  }
+ },
+ "confirme": [
+  "Story: 'Separo', 'Mando mensagem' e 'Anoto' na sua voz; as 3 encomendas são exemplo. Se preferir, troque por 'Separe', 'Mande' e 'Anote'.",
+  "Carrossel: 'Dou. Os juros que não correram saem.' na sua voz. Se preferir, troque por 'Sim. É direito do cliente.'.",
+  "Carrossel: peça ao seu contador para ler antes de aprovar. Pontos: desconto calculado trazendo cada parcela para hoje pela taxa do carnê (dias ÷ 30), quitação parcial e multa de até 2%. O CDC fala em redução proporcional dos juros; a forma de cálculo é a nossa sugestão.",
+  "Carrossel: seus clientes vendem no carnê ou crediário próprio? Se não, o tema serve menos; posso trocar.",
+  "Reel: 'Sumiu uma peça' e 'Vendo e não ganho nada' na sua voz. Se preferir, troque por 'Sumiu uma peça?' e 'Você vende e não ganha nada'.",
+  "Reel: peça de R$ 40 e lucro de 10% são exemplo. Parecem reais para os seus clientes?",
+  "Você responde RETIRADA, QUITAR e PERDA na terça e na quarta? As 3 planilhas já estão em materiais/."
+ ]
+}

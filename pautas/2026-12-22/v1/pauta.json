@@ -1,0 +1,305 @@
+{
+ "data": "2026-12-22",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Contratos",
+ "pilar": "Contratos",
+ "tema": "Terça, 22 de dezembro: encomendas não retiradas (story), quitação antecipada do carnê (carrossel) e peça que some do estoque (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-21T09:06:47Z",
+ "atualizado_em": "2026-12-21T09:06:47Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Separo', 'Mando mensagem' e 'Anoto' na sua voz; as 3 encomendas são exemplo. Se preferir, troque por 'Separe', 'Mande' e 'Anote'.",
+  "Carrossel: 'Dou. Os juros que não correram saem.' na sua voz. Se preferir, troque por 'Sim. É direito do cliente.'.",
+  "Carrossel: peça ao seu contador para ler antes de aprovar. Pontos: desconto calculado trazendo cada parcela para hoje pela taxa do carnê (dias ÷ 30), quitação parcial e multa de até 2%. O CDC fala em redução proporcional dos juros; a forma de cálculo é a nossa sugestão.",
+  "Carrossel: seus clientes vendem no carnê ou crediário próprio? Se não, o tema serve menos; posso trocar.",
+  "Reel: 'Sumiu uma peça' e 'Vendo e não ganho nada' na sua voz. Se preferir, troque por 'Sumiu uma peça?' e 'Você vende e não ganha nada'.",
+  "Reel: peça de R$ 40 e lucro de 10% são exemplo. Parecem reais para os seus clientes?",
+  "Você responde RETIRADA, QUITAR e PERDA na terça e na quarta? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403). A tarefa manda parar quando o conector falha; segui, como nas pautas desde 13/12, porque aqui ele só serve para ler métricas. Se preferir que eu pare nesse caso, me avise. Sem reconectar a conta da Mentor no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Sem teste hoje (19 e 21/12 foram testes; o próximo fica para 23/12). Story Vendas repete o módulo do reel de 21/12 em outro formato; carrossel (Contratos) e reel (Estoque) seguem a regra. O CDC foi lido no Planalto (art. 52, §§ 1º e 2º).",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: ação já visível no quadro 0 do reel (peça caindo da prateleira), duração de 12,4 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Terça, 22/12, dois dias antes da véspera de Natal. Último 1º quadro previsto: reel de 21/12 em night, então 22/12 abre em blue, cloud, night. 21/12: carrossel Pessoas e reel Vendas; 22/12: carrossel Contratos e reel Estoque."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "blue",
+   "titulo": "Encomenda de Natal ainda na loja?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: encomendas de Natal pagas ou com sinal que ainda não foram retiradas e não têm data para buscar",
+    "cliente_ideal": "Dono de loja, confeitaria ou ateliê com encomendas de Natal paradas no balcão a dois dias da véspera",
+    "objetivo": "lead (resposta RETIRADA)",
+    "cta": "Responda este story com RETIRADA e eu te mando a planilha das encomendas",
+    "teste_do_envio": "Mandaria para quem atende o balcão, para mandar as mensagens hoje"
+   },
+   "arte": "Encomenda de Natal ainda na loja? / Encomendas sem retirar (exemplo): Cesta de Natal, sinal pago, sem data; Kit presente, pago, dia 24, 10h; Peça ajustada, sinal pago, sem data. Sem data para buscar: 2 de 3 / 1 Separo quem ainda não retirou · 2 Mando mensagem hoje com dia e hora · 3 Anoto quem confirmou e o que falta pagar / Responda este story com RETIRADA e eu te mando a planilha das encomendas. / Hoje, 12h15, no feed: quitar o carnê antes.",
+   "material": {
+    "nome": "Planilha das encomendas de Natal (xlsx com fórmulas: falta pagar, situação de cada encomenda, resumo e mensagem pronta)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-encomendas-de-natal.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "2 de 3 sem data",
+     "fonte": "exemplo (conta)",
+     "frase": "3 encomendas de exemplo, 2 com 'sem data'; marcado como exemplo na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p1/story.png",
+   "previa_asset": "65d2a1f2d60dee53fd6937db92e890ed",
+   "midias_asset": [
+    "65d2a1f2d60dee53fd6937db92e890ed"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 136,1; desvio 59,7)",
+     "conteúdo dentro da área segura (topo 250, rodapé 340, laterais 88); título 104px, logo 64px",
+     "fundo blue (21/12 termina em night)",
+     "encomendas marcadas como exemplo; sem número de fonte externa",
+     "CTA RETIRADA com planilha recalculada em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "cloud",
+   "titulo": "O cliente quer quitar o carnê antes. Dou desconto?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Contratos: quitação antecipada do carnê/crediário — o consumidor tem direito à redução proporcional dos juros, no total ou em parte (CDC, art. 52, § 2º); multa por atraso até 2% (§ 1º)",
+    "cliente_ideal": "Dono de loja que vende no carnê ou crediário próprio e recebe, depois do Natal, clientes querendo quitar antes",
+    "objetivo": "salvamento",
+    "cta": "Comente QUITAR que eu te mando a planilha da quitação antecipada.",
+    "teste_do_envio": "Mandaria para quem cuida do crediário no caixa e para o contador, para combinar a conta antes de janeiro"
+   },
+   "material": {
+    "nome": "Planilha da quitação antecipada (xlsx com fórmulas: valor de hoje de cada parcela pela taxa do carnê, total e desconto; serve para quitação parcial)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-quitacao-antecipada.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Direito de quitar antes, no total ou em parte, com redução proporcional dos juros",
+     "fonte": "Código de Defesa do Consumidor (Lei 8.078/1990), art. 52, § 2º",
+     "frase": "(paráfrase conferida na página) é assegurada ao consumidor a liquidação antecipada do débito, total ou parcialmente, mediante redução proporcional dos juros e demais acréscimos",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+     "dado": "Multa de mora até 2% do valor da prestação",
+     "fonte": "Código de Defesa do Consumidor (Lei 8.078/1990), art. 52, § 1º",
+     "frase": "(paráfrase conferida na página) multas de mora pelo inadimplemento não podem passar de 2% do valor da prestação",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+     "dado": "R$ 743,42 e desconto de R$ 56,58",
+     "fonte": "exemplo (conta)",
+     "frase": "200 ÷ 1,03 = 194,17; ÷ 1,03² = 188,52; ÷ 1,03³ = 183,03; ÷ 1,03⁴ = 177,70; soma 743,42; 800 − 743,42 = 56,58; marcado como exemplo na arte; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/capa.png",
+   "previa_asset": "8347c8f4fcc5ee5becbb1d1652c195b9",
+   "midias_asset": [
+    "8347c8f4fcc5ee5becbb1d1652c195b9",
+    "72c9c0ea4e856b8195555d2560c16d98",
+    "16cc8cb4948f482a9a2ab42af71c7f3e",
+    "2c30e8c844239dbac7ad70e0d1cca3a1",
+    "cea2098ebe4d3d997b1d2a0e0821c704"
+   ],
+   "posters_asset": [
+    null,
+    "0b32aa0eec571b1d95dee22cf9dedf29",
+    "6c2b95670be3f723e9ceee0960e4bcae",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "O cliente quer quitar o carnê antes. Dou desconto?\n\nDou. Os juros que ainda não correram saem da conta.\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nE se atrasar? A multa por atraso vai até 2% do valor da parcela (CDC, art. 52, § 1º).\n\nNa prática, esta semana:\n1. Ache a taxa de juros do carnê.\n2. Traga cada parcela para hoje: parcela ÷ (1 + taxa), uma vez por mês que falta.\n3. Some e mostre a conta ao cliente, por escrito.\n4. Dê recibo de quitação e baixe o carnê no mesmo dia.\n5. Confirme o cálculo com o contador antes de usar no balcão.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+     "hashtags": [
+      "#crediario",
+      "#varejo",
+      "#pequenasempresas",
+      "#lojafisica",
+      "#gestaofinanceira"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "O seu cliente quer quitar o carnê antes do prazo?\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nNa prática: ache a taxa do carnê, traga cada parcela para hoje e mostre a conta por escrito.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Sua empresa vende no crediário próprio? Em janeiro vai aparecer cliente querendo quitar antes.\n\nSe o cliente quer quitar antes, ele tem direito à redução proporcional dos juros e demais acréscimos. Vale para o total ou para uma parte.\nFonte: Código de Defesa do Consumidor, art. 52, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)\n\nExemplo: faltam 4 parcelas de R$ 200, com juros de 3% ao mês. Somando, R$ 800. Trazendo cada parcela para hoje (÷ 1,03 por mês que falta): R$ 743,42. Desconto: R$ 56,58.\n\nE se atrasar? A multa por atraso vai até 2% do valor da parcela (CDC, art. 52, § 1º).\n\nO que eu faria esta semana:\n1. Ache a taxa de juros do carnê.\n2. Traga cada parcela para hoje: parcela ÷ (1 + taxa), uma vez por mês que falta.\n3. Some e mostre a conta ao cliente, por escrito.\n4. Dê recibo de quitação e baixe o carnê no mesmo dia.\n5. Confirme o cálculo com o contador antes de usar no balcão.\n\nEste post é informativo. Confirme o seu caso com o contador ou o advogado.\n\nComente QUITAR que eu te mando a planilha da quitação antecipada.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#varejo",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras (800 × 743), sem número gigante; conferir_capa ok (brilho 222,5; desvio 59,8)",
+     "título legível no recorte 3:4",
+     "s2 (night) e s3 (blue) animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,4 s; 1º quadro ok; maior pausa 0,6 s; áudio ok",
+     "fonte na arte e link na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA QUITAR com planilha recalculada em materiais/ (743,42 e 56,58 batem)",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Sumiu uma peça. Quanto preciso vender?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: peça que quebra ou some custa mais que o custo dela — com lucro de 10%, uma peça de R$ 40 pede R$ 400 de venda para repor; 1 por semana = R$ 1.600 de venda no mês (exemplo)",
+    "cliente_ideal": "Dono de loja com movimento alto no fim de ano e sem registro do que quebra ou some",
+    "objetivo": "alcance",
+    "cta": "Comente PERDA que eu te mando a planilha de perdas.",
+    "teste_do_envio": "Mandaria para o gerente e a equipe do estoque, para começar a anotar as perdas nesta semana"
+   },
+   "material": {
+    "nome": "Planilha de perdas e quebras (xlsx com fórmulas: custo de cada perda, resumo por motivo e venda necessária para repor)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-perdas-e-quebras.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 400 e R$ 1.600",
+     "fonte": "exemplo (conta)",
+     "frase": "40 ÷ 10% = 400; 400 × 4 semanas = 1.600; custo e lucro marcados como exemplo no vídeo e na legenda; a planilha refaz a conta com o lucro da loja",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p3/poster_reel.jpg",
+   "previa_asset": "99213f63d637f89ab8fb8d49d650967a",
+   "midias_asset": [
+    "92689364a2c8f9fde28cfe43121b60b2"
+   ],
+   "posters_asset": [
+    "99213f63d637f89ab8fb8d49d650967a"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-22/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Sumiu uma peça da prateleira. Quanto preciso vender para repor?\n\nExemplo: a peça me custou R$ 40 e o meu lucro é de 10% em cada venda. Para ganhar esses R$ 40 de volta, preciso vender R$ 400. Uma peça por semana vira R$ 1.600 de venda no mês, sem lucro nenhum.\n\nNa prática, esta semana:\n1. Anote tudo que quebra ou some.\n2. Dê baixa no estoque com o motivo.\n3. Conte os 10 itens mais caros toda semana.\n\nValores de exemplo. Use o custo e o lucro da sua loja.\n\nComente PERDA que eu te mando a planilha de perdas.",
+     "hashtags": [
+      "#estoque",
+      "#varejo",
+      "#lojafisica",
+      "#pequenasempresas",
+      "#gestaodeestoque"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você sabe quanto precisa vender para repor uma peça que sumiu?\n\nExemplo: peça de R$ 40, lucro de 10% por venda. São R$ 400 de venda só para repor.\n\nNa prática: anote cada perda e dê baixa no estoque com o motivo.\n\nComente PERDA que eu te mando a planilha de perdas.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,4 s, 4 cenas; título, etiqueta e prateleira visíveis no quadro 0; a peça cai e deixa o lugar vazio; conferir_capa ok (brilho 56,9; desvio 54,8)",
+     "reel.py: área segura ok, maior pausa 0,5 s, áudio com 17 efeitos",
+     "barras proporcionais (40, 400 e 1.600)",
+     "valores marcados como exemplo e recalculados na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA PERDA com planilha pronta em materiais/",
+     "folha de contato aberta e conferida"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

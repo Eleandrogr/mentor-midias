@@ -1,0 +1,37 @@
+{
+ "contexto": "Terça, 22/12, dois dias antes da véspera de Natal. Último 1º quadro previsto: reel de 21/12 em night, então 22/12 abre em blue, cloud, night. 21/12: carrossel Pessoas e reel Vendas; 22/12: carrossel Contratos e reel Estoque.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: encomendas de Natal pagas ou com sinal que ainda não foram retiradas e não têm data para buscar",
+  "cliente_ideal": "Dono de loja, confeitaria ou ateliê com encomendas de Natal paradas no balcão a dois dias da véspera",
+  "objetivo": "lead (resposta RETIRADA)",
+  "cta": "Responda este story com RETIRADA e eu te mando a planilha das encomendas",
+  "teste_do_envio": "Mandaria para quem atende o balcão, para mandar as mensagens hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Contratos",
+  "angulo": "educativo",
+  "tema": "Contratos: quitação antecipada do carnê/crediário — o consumidor tem direito à redução proporcional dos juros, no total ou em parte (CDC, art. 52, § 2º); multa por atraso até 2% (§ 1º)",
+  "cliente_ideal": "Dono de loja que vende no carnê ou crediário próprio e recebe, depois do Natal, clientes querendo quitar antes",
+  "objetivo": "salvamento",
+  "cta": "Comente QUITAR que eu te mando a planilha da quitação antecipada.",
+  "teste_do_envio": "Mandaria para quem cuida do crediário no caixa e para o contador, para combinar a conta antes de janeiro"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: peça que quebra ou some custa mais que o custo dela — com lucro de 10%, uma peça de R$ 40 pede R$ 400 de venda para repor; 1 por semana = R$ 1.600 de venda no mês (exemplo)",
+  "cliente_ideal": "Dono de loja com movimento alto no fim de ano e sem registro do que quebra ou some",
+  "objetivo": "alcance",
+  "cta": "Comente PERDA que eu te mando a planilha de perdas.",
+  "teste_do_envio": "Mandaria para o gerente e a equipe do estoque, para começar a anotar as perdas nesta semana"
+ }
+}

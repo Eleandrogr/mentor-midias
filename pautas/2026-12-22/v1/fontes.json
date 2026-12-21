@@ -1,0 +1,38 @@
+{
+ "p1": [
+  {
+   "dado": "2 de 3 sem data",
+   "fonte": "exemplo (conta)",
+   "frase": "3 encomendas de exemplo, 2 com 'sem data'; marcado como exemplo na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Direito de quitar antes, no total ou em parte, com redução proporcional dos juros",
+   "fonte": "Código de Defesa do Consumidor (Lei 8.078/1990), art. 52, § 2º",
+   "frase": "(paráfrase conferida na página) é assegurada ao consumidor a liquidação antecipada do débito, total ou parcialmente, mediante redução proporcional dos juros e demais acréscimos",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  {
+   "dado": "Multa de mora até 2% do valor da prestação",
+   "fonte": "Código de Defesa do Consumidor (Lei 8.078/1990), art. 52, § 1º",
+   "frase": "(paráfrase conferida na página) multas de mora pelo inadimplemento não podem passar de 2% do valor da prestação",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  {
+   "dado": "R$ 743,42 e desconto de R$ 56,58",
+   "fonte": "exemplo (conta)",
+   "frase": "200 ÷ 1,03 = 194,17; ÷ 1,03² = 188,52; ÷ 1,03³ = 183,03; ÷ 1,03⁴ = 177,70; soma 743,42; 800 − 743,42 = 56,58; marcado como exemplo na arte; recalculado na planilha",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 400 e R$ 1.600",
+   "fonte": "exemplo (conta)",
+   "frase": "40 ÷ 10% = 400; 400 × 4 semanas = 1.600; custo e lucro marcados como exemplo no vídeo e na legenda; a planilha refaz a conta com o lucro da loja",
+   "url": null
+  }
+ ]
+}

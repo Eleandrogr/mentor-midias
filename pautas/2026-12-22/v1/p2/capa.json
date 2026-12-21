@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "O cliente quer quitar o carnê antes. Dou desconto?",
+ "apoio": "Exemplo: faltam 4 parcelas de R$ 200, juros de 3% ao mês. Fonte: CDC, art. 52, § 2º.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Somando R$",
+    "valor": 800
+   },
+   {
+    "rotulo": "Hoje R$",
+    "valor": 743,
+    "destaque": true
+   }
+  ],
+  "sufixo": ""
+ },
+ "chamada": "Arraste para ver a conta"
+}

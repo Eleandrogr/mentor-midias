@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "lista de encomendas com 2 de 3 sem data de retirada",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "cada parcela encolhe ao voltar para hoje; a soma cai de 800 para 743",
+  "quebra_de_padrao": "'%' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3562
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras 40 → 400 → 1.600",
+   "ousada": "a peça cai da prateleira e deixa o lugar vazio com a etiqueta de R$ 40",
+   "estranha": "só o lugar vazio na prateleira, sem texto",
+   "escolhida": "ousada",
+   "por_que": "a segura fica para a cena 2; a estranha não explica a conta"
+  },
+  "quebra_de_padrao": "'× 10' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3563
+ }
+]
