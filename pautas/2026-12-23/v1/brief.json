@@ -1,0 +1,40 @@
+{
+ "contexto": "Quarta, 23/12, véspera da véspera de Natal. Último 1º quadro previsto: reel de 22/12 em night, então 23/12 abre em blue, cloud, night. 22/12: carrossel Contratos e reel Estoque; 23/12: carrossel Pessoas e reel Financeiro.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 3/5: reel curto (12,6 s) que abre com cena ilustrada (gaveta do caixa cheia, etiqueta 'R$ 10.000 vendidos no dia') em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Contratos",
+  "angulo": "dor",
+  "tema": "Contratos: contratos que a empresa paga (aluguel, sistema, internet) e reajustam em janeiro sem o dono ter conferido índice e valor novo",
+  "cliente_ideal": "Dono de pequena empresa que paga aluguel e serviços mensais e só descobre o reajuste quando o boleto de janeiro chega",
+  "objetivo": "lead (resposta REAJUSTE)",
+  "cta": "Responda este story com REAJUSTE e eu te mando a planilha dos reajustes",
+  "teste_do_envio": "Mandaria para o sócio ou para quem paga as contas, para conferir os contratos antes de janeiro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: intervalo mínimo de 11 horas entre jornadas (CLT, art. 66) na escala de 23 para 24/12 e de 30 para 31/12; hora extra até 2 por dia com no mínimo 50% (art. 59)",
+  "cliente_ideal": "Dono de loja que estende o horário no fim de ano e quer a mesma equipe fechando à noite e abrindo cedo no dia seguinte",
+  "objetivo": "salvamento",
+  "cta": "Comente DESCANSO que eu te mando a planilha das 11 horas.",
+  "teste_do_envio": "Mandaria para o gerente que monta a escala e para o contador, para ajustar os turnos de 24 e 31 hoje"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Financeiro",
+  "angulo": "dor",
+  "tema": "Financeiro: o caixa cheio do Natal não é todo do dono — de R$ 10.000 vendidos, saem R$ 6.000 de mercadoria para repor e R$ 900 de imposto e taxa do cartão; sobram R$ 3.100 antes das contas fixas (exemplo)",
+  "cliente_ideal": "Dono de loja que vê o caixa cheio na semana do Natal e pensa em retirar ou gastar antes de separar reposição e imposto",
+  "objetivo": "alcance",
+  "cta": "Comente SOBRA que eu te mando a planilha do caixa do Natal.",
+  "teste_do_envio": "Mandaria para o sócio, para combinarem quanto retirar do caixa de dezembro"
+ }
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "lista de contratos com 2 de 3 reajustando em janeiro",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "barra de 9 h ao lado da de 11 h; a volta muda de 7h para 9h",
+  "quebra_de_padrao": "'11' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3564
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras 10.000 → 6.000 → 900 → 3.100",
+   "ousada": "gaveta do caixa cheia com a etiqueta 'R$ 10.000 vendidos no dia'",
+   "estranha": "notas saindo da gaveta uma a uma, sem texto",
+   "escolhida": "ousada",
+   "por_que": "é o teste 3/5 de abertura ilustrada; a segura fica para a cena 2"
+  },
+  "quebra_de_padrao": "'− 6.900' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3565
+ }
+]

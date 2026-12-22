@@ -1,0 +1,44 @@
+{
+ "p1": [
+  {
+   "dado": "2 de 3 reajustam em janeiro",
+   "fonte": "exemplo (conta)",
+   "frase": "3 contratos de exemplo, 2 com mês 'janeiro'; marcado como exemplo na arte; nenhum índice com valor",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Mínimo de 11 horas consecutivas de descanso entre duas jornadas",
+   "fonte": "CLT (Decreto-Lei 5.452/1943), art. 66",
+   "frase": "Entre 2 (duas) jornadas de trabalho haverá um período mínimo de 11 (onze) horas consecutivas para descanso.",
+   "url": "https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Hora extra: até 2 por dia, por acordo individual, convenção ou acordo coletivo",
+   "fonte": "CLT, art. 59, caput",
+   "frase": "A duração diária do trabalho poderá ser acrescida de horas extras, em número não excedente de duas (...)",
+   "url": "https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Hora extra pelo menos 50% acima da hora normal",
+   "fonte": "CLT, art. 59, § 1º (redação da Lei 13.467/2017)",
+   "frase": "A remuneração da hora extra será, pelo menos, 50% (cinquenta por cento) superior à da hora normal.",
+   "url": "https://planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "9 h de descanso; volta às 9h",
+   "fonte": "exemplo (conta)",
+   "frase": "22h → 7h = 9 h; 22h + 11 h = 9h do dia seguinte; marcado como exemplo na arte; recalculado na planilha",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Sobra de R$ 3.100",
+   "fonte": "exemplo (conta)",
+   "frase": "10.000 − 6.000 (60% de mercadoria) − 600 (6% de imposto) − 300 (3% de taxa) = 3.100; percentuais marcados como exemplo no vídeo e na legenda; a planilha refaz a conta com os percentuais da loja",
+   "url": null
+  }
+ ]
+}
