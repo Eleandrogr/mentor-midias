@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Fechei às 22h. Abro às 7h com a mesma equipe?",
+ "apoio": "Exemplo: saída às 22h do dia 23. Fonte: CLT, art. 66.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Descanso",
+    "valor": 9
+   },
+   {
+    "rotulo": "Mínimo",
+    "valor": 11,
+    "destaque": true
+   }
+  ],
+  "sufixo": " h"
+ },
+ "chamada": "Arraste para ver a conta"
+}
