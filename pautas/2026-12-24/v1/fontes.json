@@ -1,0 +1,56 @@
+{
+ "p1": [
+  {
+   "dado": "2 de 3 acabaram antes do dia 24",
+   "fonte": "exemplo (conta)",
+   "frase": "3 produtos de exemplo, 2 com data de fim antes de 24/12; marcado como exemplo na arte; sem número de fonte externa",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Defeito oculto: posso rejeitar a coisa (devolver)",
+   "fonte": "Código Civil (Lei 10.406/2002), art. 441",
+   "frase": "A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos (...)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "dado": "Ou fico com ela e peço abatimento no preço",
+   "fonte": "Código Civil, art. 442",
+   "frase": "Em vez de rejeitar a coisa, redibindo o contrato (art. 441), pode o adquirente reclamar abatimento no preço.",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "dado": "Bem móvel: 30 dias contados da entrega efetiva",
+   "fonte": "Código Civil, art. 445, caput",
+   "frase": "(...) no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva (...)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "dado": "Defeito que só pode ser conhecido depois: da ciência, até 180 dias (móvel)",
+   "fonte": "Código Civil, art. 445, § 1º",
+   "frase": "(...) o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis (...)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "dado": "Com cláusula de garantia: avisar em 30 dias da descoberta",
+   "fonte": "Código Civil, art. 446",
+   "frase": "(...) o adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob pena de decadência.",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "dado": "Entrega em 05/12 → prazo até 04/01",
+   "fonte": "exemplo (conta)",
+   "frase": "05/12/2026 + 30 dias = 04/01/2027; marcado como exemplo na arte; a planilha refaz a conta",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 1.000 parados; R$ 1.400 com 30% de desconto; R$ 400 acima do custo",
+   "fonte": "exemplo (conta)",
+   "frase": "40 × 25 = 1.000; 50 × 0,70 = 35; 40 × 35 = 1.400; 1.400 − 1.000 = 400; marcado como exemplo no vídeo e na legenda; recalculado na planilha",
+   "url": null
+  }
+ ]
+}

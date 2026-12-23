@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "A mercadoria do Natal veio com defeito. Ainda reclamo?",
+ "apoio": "Compra entre empresas. Fonte: Código Civil, art. 445.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Defeito escondido",
+    "valor": 30
+   },
+   {
+    "rotulo": "Aparece depois (máx.)",
+    "valor": 180,
+    "destaque": true
+   }
+  ],
+  "sufixo": " dias"
+ },
+ "chamada": "Arraste para ver os prazos"
+}

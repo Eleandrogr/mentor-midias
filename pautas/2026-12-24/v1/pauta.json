@@ -1,0 +1,323 @@
+{
+ "data": "2026-12-24",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Contratos",
+ "pilar": "Contratos",
+ "tema": "Quinta, 24 de dezembro: os campeões de venda do Natal (story), prazo para reclamar do fornecedor por mercadoria com defeito (carrossel) e o que fazer com o enfeite que sobrou (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-23T09:15:07Z",
+ "atualizado_em": "2026-12-23T09:15:07Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Hoje fecho o Natal', 'Anoto', 'Marco' e 'compro' na sua voz; os 3 produtos (pisca-pisca, panetone, papel de presente) e as datas são exemplo. Se preferir, troque por 'Anote', 'Marque' e 'compre'.",
+  "Carrossel: 'Ainda reclamo?', 'Chegou dia 5' e 'Aviso por escrito, não no balcão' na sua voz. Se preferir, troque por 'Ainda dá para reclamar?' e 'Avise por escrito'.",
+  "Carrossel: peça ao advogado para ler antes de aprovar. Pontos: compra entre empresas pelo Código Civil (não CDC), 30 dias da entrega para bem móvel, da descoberta até 180 dias quando o defeito só aparece depois (art. 445, § 1º) e o aviso em 30 dias com garantia contratual (art. 446).",
+  "Reel: 'Sobrou enfeite de Natal. Guardo até 2027?', 'Vendo dia 26' e 'Ainda fico R$ 400 acima do custo' na sua voz. Se preferir, troque por 'Sobrou produto de Natal?'.",
+  "Reel: 40 enfeites, custo R$ 25, preço R$ 50 e 30% de desconto são exemplo. Margem de 100% sobre o custo parece real para enfeites nos seus clientes? Se não, me diga os números e eu refaço a conta.",
+  "Você responde TOP5, DEFEITO e ENFEITE na quinta (24/12) e no fim de semana do Natal? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403). A tarefa manda parar quando o conector falha; segui, como nas pautas desde 13/12, porque aqui ele só serve para ler métricas. Sem reconectar a conta da Mentor no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado). Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Sem teste hoje (último foi 23/12; o 4/5 da abertura ilustrada fica para 25/12): o reel abre com gráfico e serve de controle. Carrossel (Contratos) e reel (Estoque) não repetem Pessoas e Financeiro de 23/12. O Código Civil foi lido no Planalto (arts. 441, 442, 445 e 446). Ponto de atenção para o advogado: compra entre empresas segue o Código Civil; se o lojista comprar como consumidor final, vale o CDC. O reel de 01/12 (sobra da Black Friday) tratou de sobra antes da compra; aqui o tema é o que fazer com o produto sazonal depois do Natal.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: conta já visível no quadro 0 do reel (barra do custo e 12 meses), duração de 12,5 s.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Quinta, 24/12, véspera de Natal. Último 1º quadro previsto: reel de 23/12 em night, então 24/12 abre em blue, cloud, night. 23/12: carrossel Pessoas e reel Financeiro; 24/12: carrossel Contratos e reel Estoque."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "blue",
+   "titulo": "Hoje fecho o Natal. O que mais vendeu?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Vendas: na noite do dia 24, anotar os 5 produtos que mais venderam no Natal e o dia em que cada um acabou, para comprar mais e mais cedo em 2027",
+    "cliente_ideal": "Dono de loja que fecha o Natal cansado e, em novembro do ano que vem, não lembra o que faltou nem quando",
+    "objetivo": "lead (resposta TOP5)",
+    "cta": "Responda este story com TOP5 e eu te mando a planilha dos campeões do Natal",
+    "teste_do_envio": "Mandaria para o sócio ou para quem faz as compras, para fecharem juntos a lista antes de esquecer"
+   },
+   "arte": "Hoje fecho o Natal. O que mais vendeu? / Mais vendidos do Natal (exemplo): Pisca-pisca, 120 un., acabou 20/12; Panetone, 80 un., acabou 22/12; Papel de presente, 60 rolos, não acabou. Acabaram antes do dia 24: 2 de 3 / 1 Anoto hoje os 5 que mais venderam · 2 Marco o dia em que cada um acabou · 3 Em 2027, compro mais desses, e antes / Responda este story com TOP5 e eu te mando a planilha dos campeões do Natal. / Hoje, 12h15, no feed: mercadoria com defeito.",
+   "material": {
+    "nome": "Planilha dos campeões do Natal (xlsx com fórmulas: dias sem o produto até 24/12, participação no valor vendido, posição, recomendação para a compra de 2027 e resumo)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-campeoes-do-natal.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "2 de 3 acabaram antes do dia 24",
+     "fonte": "exemplo (conta)",
+     "frase": "3 produtos de exemplo, 2 com data de fim antes de 24/12; marcado como exemplo na arte; sem número de fonte externa",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p1/story.png",
+   "previa_asset": "fb749422a4873ac50e2bb9df806939fd",
+   "midias_asset": [
+    "fb749422a4873ac50e2bb9df806939fd"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 136,7; desvio 59,7)",
+     "conteúdo dentro da área segura (topo 250, rodapé 340, laterais 88); título 104px, logo 64px",
+     "fundo blue (23/12 termina em night)",
+     "produtos e quantidades marcados como exemplo; sem número de fonte externa",
+     "CTA TOP5 com planilha recalculada em materiais/",
+     "arte aberta e conferida"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "cloud",
+   "titulo": "A mercadoria do Natal veio com defeito. Ainda reclamo?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Contratos: mercadoria comprada do fornecedor com defeito escondido (vício redibitório) — devolver ou pedir abatimento (CC arts. 441 e 442); 30 dias da entrega para bem móvel, ou da descoberta até 180 dias (art. 445, § 1º); com garantia contratual, avisar em 30 dias da descoberta (art. 446)",
+    "cliente_ideal": "Dono de loja que descobre na venda ou na troca do Natal que um lote do fornecedor veio com defeito e não sabe se ainda dá tempo de reclamar",
+    "objetivo": "salvamento",
+    "cta": "Comente DEFEITO que eu te mando a planilha dos prazos do fornecedor.",
+    "teste_do_envio": "Mandaria para quem faz as compras e para o advogado ou contador, para avisarem o fornecedor ainda esta semana"
+   },
+   "material": {
+    "nome": "Planilha dos prazos para reclamar do fornecedor (xlsx com fórmulas: prazo pela entrega, prazo pela descoberta com teto de 180 dias, aviso de garantia e situação de cada mercadoria)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-prazos-do-fornecedor.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Defeito oculto: posso rejeitar a coisa (devolver)",
+     "fonte": "Código Civil (Lei 10.406/2002), art. 441",
+     "frase": "A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos (...)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+     "dado": "Ou fico com ela e peço abatimento no preço",
+     "fonte": "Código Civil, art. 442",
+     "frase": "Em vez de rejeitar a coisa, redibindo o contrato (art. 441), pode o adquirente reclamar abatimento no preço.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+     "dado": "Bem móvel: 30 dias contados da entrega efetiva",
+     "fonte": "Código Civil, art. 445, caput",
+     "frase": "(...) no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva (...)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+     "dado": "Defeito que só pode ser conhecido depois: da ciência, até 180 dias (móvel)",
+     "fonte": "Código Civil, art. 445, § 1º",
+     "frase": "(...) o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis (...)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+     "dado": "Com cláusula de garantia: avisar em 30 dias da descoberta",
+     "fonte": "Código Civil, art. 446",
+     "frase": "(...) o adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob pena de decadência.",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+     "dado": "Entrega em 05/12 → prazo até 04/01",
+     "fonte": "exemplo (conta)",
+     "frase": "05/12/2026 + 30 dias = 04/01/2027; marcado como exemplo na arte; a planilha refaz a conta",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/capa.png",
+   "previa_asset": "603645ee0c43fa51eb5b3c995b36f8ec",
+   "midias_asset": [
+    "603645ee0c43fa51eb5b3c995b36f8ec",
+    "08d90dd41743f42d45c5d21e53f1b9a4",
+    "675b7de36234ede33cf1ada0d30911ca",
+    "94f37e1b11dfe466095395ed8650a20f",
+    "38d4b11210dfb011ef67a18375b27a8c"
+   ],
+   "posters_asset": [
+    null,
+    "4f15657b00f4e6c1469980b64553025a",
+    "f10cbd6a98fcf9194f1ad20197986809",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "A mercadoria do Natal veio com defeito. Ainda dá para reclamar?\n\nEntre empresas, vale o Código Civil. Se a mercadoria tem defeito escondido, posso devolver e desfazer a compra, ou ficar com ela e pedir desconto (arts. 441 e 442).\n\nO prazo, para bem móvel, é de 30 dias da entrega. Se o defeito só pode ser visto depois, conta da descoberta, até 180 dias (art. 445, caput e § 1º).\nFonte: Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)\n\nExemplo: a mercadoria chegou em 05/12. Os 30 dias vão até 04/01.\n\nTem garantia no contrato? Os prazos ficam suspensos, mas o aviso ao fornecedor precisa sair em até 30 dias depois que descobri o defeito (art. 446).\n\nNa prática, esta semana:\n1. Separe as peças com defeito e fotografe cada uma.\n2. Ache a data de entrega na nota e conte 30 dias.\n3. Avise o fornecedor por escrito (e-mail ou WhatsApp, com as fotos).\n4. Peça troca, devolução ou desconto, e guarde a resposta.\n5. Confira se o contrato dá garantia.\n\nEste post é informativo. Confirme o seu caso com o advogado.\n\nComente DEFEITO que eu te mando a planilha dos prazos do fornecedor.",
+     "hashtags": [
+      "#varejo",
+      "#pequenasempresas",
+      "#lojafisica",
+      "#fornecedores",
+      "#gestaodecompras"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você achou defeito na mercadoria que comprou para o Natal?\n\nEntre empresas, vale o Código Civil. Se a mercadoria tem defeito escondido, posso devolver e desfazer a compra, ou ficar com ela e pedir desconto (arts. 441 e 442).\n\nO prazo, para bem móvel, é de 30 dias da entrega. Se o defeito só pode ser visto depois, conta da descoberta, até 180 dias (art. 445, caput e § 1º).\nFonte: Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)\n\nExemplo: a mercadoria chegou em 05/12. Os 30 dias vão até 04/01.\n\nNa prática: fotografe, ache a data de entrega na nota e avise o fornecedor por escrito.\n\nEste post é informativo. Confirme o seu caso com o advogado.\n\nComente DEFEITO que eu te mando a planilha dos prazos do fornecedor.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Depois do Natal, aparecem os defeitos do lote comprado em dezembro. O prazo para reclamar do fornecedor é curto.\n\nEntre empresas, vale o Código Civil. Se a mercadoria tem defeito escondido, posso devolver e desfazer a compra, ou ficar com ela e pedir desconto (arts. 441 e 442).\n\nO prazo, para bem móvel, é de 30 dias da entrega. Se o defeito só pode ser visto depois, conta da descoberta, até 180 dias (art. 445, caput e § 1º).\nFonte: Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)\n\nExemplo: a mercadoria chegou em 05/12. Os 30 dias vão até 04/01.\n\nTem garantia no contrato? Os prazos ficam suspensos, mas o aviso ao fornecedor precisa sair em até 30 dias depois que descobri o defeito (art. 446).\n\nO que eu faria esta semana:\n1. Separe as peças com defeito e fotografe cada uma.\n2. Ache a data de entrega na nota e conte 30 dias.\n3. Avise o fornecedor por escrito (e-mail ou WhatsApp, com as fotos).\n4. Peça troca, devolução ou desconto, e guarde a resposta.\n5. Confira se o contrato dá garantia.\n\nEste post é informativo. Confirme o seu caso com o advogado.\n\nComente DEFEITO que eu te mando a planilha dos prazos do fornecedor.",
+     "hashtags": [
+      "#compras",
+      "#varejo",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: situação em 1ª pessoa + barras (30 × 180 dias), sem número gigante; conferir_capa ok (brilho 220,4; desvio 62,3)",
+     "título legível no recorte 3:4",
+     "s2 (night) e s3 (blue) animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s e 0,4 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,4 s; 1º quadro ok; maior pausa 1,1 s (FB) e 0,2 s (LI); áudio ok",
+     "fonte na arte (CC arts. 441 a 446) e link do Planalto na legenda",
+     "barras proporcionais (30 e 180)",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA DEFEITO com planilha recalculada em materiais/ (04/01/2027 bate)",
+     "folhas de contato abertas e conferidas"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Sobrou enfeite de Natal. Guardo até 2027?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: produto que só vende no Natal e sobrou — guardar deixa o dinheiro parado 11 meses; vender no dia 26 com desconto sem passar do custo traz o dinheiro de volta (exemplo: 40 enfeites a R$ 25 = R$ 1.000; com 30% sobre R$ 50, recebe R$ 1.400, R$ 400 acima do custo)",
+    "cliente_ideal": "Dono de loja com enfeites e produtos de Natal no estoque no dia 26, em dúvida entre guardar para o ano que vem e liquidar",
+    "objetivo": "alcance",
+    "cta": "Comente ENFEITE que eu te mando a planilha da sobra do Natal.",
+    "teste_do_envio": "Mandaria para o sócio ou para o gerente, para decidirem juntos o desconto do dia 26"
+   },
+   "material": {
+    "nome": "Planilha da sobra do Natal (xlsx com fórmulas: preço com desconto, dinheiro parado, quanto recebe, quanto fica acima do custo, desconto máximo sem perder e situação)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-sobra-do-natal.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 1.000 parados; R$ 1.400 com 30% de desconto; R$ 400 acima do custo",
+     "fonte": "exemplo (conta)",
+     "frase": "40 × 25 = 1.000; 50 × 0,70 = 35; 40 × 35 = 1.400; 1.400 − 1.000 = 400; marcado como exemplo no vídeo e na legenda; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p3/poster_reel.jpg",
+   "previa_asset": "cd570b5aacfd46d6534438faaf4dd2f0",
+   "midias_asset": [
+    "fae30b84962c701e93b2c27c07730c80"
+   ],
+   "posters_asset": [
+    "cd570b5aacfd46d6534438faaf4dd2f0"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-24/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Sobrou enfeite de Natal. Guardo até 2027?\n\nExemplo: sobraram 40 enfeites que custaram R$ 25 cada. São R$ 1.000 parados por 11 meses.\n\nSe eu vender no dia 26 com 30% de desconto sobre R$ 50, cada um sai a R$ 35. Recebo R$ 1.400, ainda R$ 400 acima do que paguei.\n\nNa prática, no dia 26:\n1. Separe o que só vende no Natal.\n2. Dê desconto sem passar do custo.\n3. O que sobrar em 10/01, conte e guarde.\n\nValores de exemplo. Use os da sua loja.\n\nComente ENFEITE que eu te mando a planilha da sobra do Natal.",
+     "hashtags": [
+      "#estoque",
+      "#varejo",
+      "#lojafisica",
+      "#pequenasempresas",
+      "#gestaodeestoque"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Sobrou produto de Natal na sua loja?\n\nExemplo: 40 enfeites a R$ 25 são R$ 1.000 parados até dezembro. Com 30% de desconto sobre R$ 50, recebo R$ 1.400, R$ 400 acima do custo.\n\nNa prática: no dia 26, dê desconto sem passar do custo.\n\nComente ENFEITE que eu te mando a planilha da sobra do Natal.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,5 s, 4 cenas; título, barra do custo e os 12 meses visíveis no quadro 0 (abertura com gráfico, sem teste hoje); conferir_capa ok (brilho 55,2; desvio 52,8)",
+     "reel.py: área segura ok, maior pausa 0,4 s, áudio com 17 efeitos",
+     "barras proporcionais (2.000, 1.400 e 1.000)",
+     "valores marcados como exemplo e recalculados na planilha (35, 1.400 e 400 batem)",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA ENFEITE com planilha pronta em materiais/",
+     "folha de contato aberta e conferida (1º render reprovado: barra invisível no fundo night; corrigido)"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

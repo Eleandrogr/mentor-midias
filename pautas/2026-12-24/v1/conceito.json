@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "lista dos 3 mais vendidos com o dia em que acabaram; 2 de 3 antes do dia 24",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "barra de 30 dias ao lado da de 180; data limite 04/01 no s3",
+  "quebra_de_padrao": "'30' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3566
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barra do custo R$ 1.000 e 12 meses, 11 parados",
+   "ousada": "caixa de enfeites fechada indo para o depósito",
+   "estranha": "calendário de 2027 virando sozinho",
+   "escolhida": "segura",
+   "por_que": "dia sem teste: abertura com gráfico como controle do teste da abertura ilustrada"
+  },
+  "quebra_de_padrao": "'− 30%' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3567
+ }
+]

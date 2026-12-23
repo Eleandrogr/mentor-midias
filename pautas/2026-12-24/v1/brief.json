@@ -1,0 +1,37 @@
+{
+ "contexto": "Quinta, 24/12, véspera de Natal. Último 1º quadro previsto: reel de 23/12 em night, então 24/12 abre em blue, cloud, night. 23/12: carrossel Pessoas e reel Financeiro; 24/12: carrossel Contratos e reel Estoque.",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Vendas: na noite do dia 24, anotar os 5 produtos que mais venderam no Natal e o dia em que cada um acabou, para comprar mais e mais cedo em 2027",
+  "cliente_ideal": "Dono de loja que fecha o Natal cansado e, em novembro do ano que vem, não lembra o que faltou nem quando",
+  "objetivo": "lead (resposta TOP5)",
+  "cta": "Responda este story com TOP5 e eu te mando a planilha dos campeões do Natal",
+  "teste_do_envio": "Mandaria para o sócio ou para quem faz as compras, para fecharem juntos a lista antes de esquecer"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Contratos",
+  "angulo": "educativo",
+  "tema": "Contratos: mercadoria comprada do fornecedor com defeito escondido (vício redibitório) — devolver ou pedir abatimento (CC arts. 441 e 442); 30 dias da entrega para bem móvel, ou da descoberta até 180 dias (art. 445, § 1º); com garantia contratual, avisar em 30 dias da descoberta (art. 446)",
+  "cliente_ideal": "Dono de loja que descobre na venda ou na troca do Natal que um lote do fornecedor veio com defeito e não sabe se ainda dá tempo de reclamar",
+  "objetivo": "salvamento",
+  "cta": "Comente DEFEITO que eu te mando a planilha dos prazos do fornecedor.",
+  "teste_do_envio": "Mandaria para quem faz as compras e para o advogado ou contador, para avisarem o fornecedor ainda esta semana"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: produto que só vende no Natal e sobrou — guardar deixa o dinheiro parado 11 meses; vender no dia 26 com desconto sem passar do custo traz o dinheiro de volta (exemplo: 40 enfeites a R$ 25 = R$ 1.000; com 30% sobre R$ 50, recebe R$ 1.400, R$ 400 acima do custo)",
+  "cliente_ideal": "Dono de loja com enfeites e produtos de Natal no estoque no dia 26, em dúvida entre guardar para o ano que vem e liquidar",
+  "objetivo": "alcance",
+  "cta": "Comente ENFEITE que eu te mando a planilha da sobra do Natal.",
+  "teste_do_envio": "Mandaria para o sócio ou para o gerente, para decidirem juntos o desconto do dia 26"
+ }
+}
