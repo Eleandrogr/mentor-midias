@@ -1,0 +1,40 @@
+{
+ "contexto": "Sexta, 25/12, Natal. Último 1º quadro previsto: reel de 24/12 em night, então 25/12 abre em blue, cloud, night. 24/12: carrossel Contratos e reel Estoque; 25/12: carrossel Vendas e reel Financeiro. Teste em dia alternado: 23/12 foi o 3/5, hoje o 4/5.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 4/5: reel curto (12,6 s) que abre com cena ilustrada (maquininha com 'R$ 30.000' e comprovante 1x/3x) em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Pessoas",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Pessoas: escala do feriado de 1º de janeiro — feriado trabalhado é pago em dobro, salvo outro dia de folga (Lei 605/1949, art. 9º); no comércio, abrir no feriado depende da convenção coletiva",
+  "cliente_ideal": "Dono de loja que vai abrir ou fazer inventário no dia 1º e ainda não combinou com a equipe quem trabalha e como compensa",
+  "objetivo": "lead (resposta ESCALA)",
+  "cta": "Responda este story com ESCALA e eu te mando a planilha da escala do Ano-Novo",
+  "teste_do_envio": "Mandaria para o gerente e para o contador, para fecharem a escala e a folha de janeiro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Vendas",
+  "angulo": "educativo",
+  "tema": "Vendas: prever a venda de janeiro com a queda da própria loja — janeiro ÷ dezembro do ano passado × dezembro deste ano; meta por dia (exemplo: 39 ÷ 60 = 65%; 70 mil × 65% = 45.500; ÷ 26 dias = 1.750)",
+  "cliente_ideal": "Dono de loja que fechou um dezembro forte e vai comprar e montar a escala de janeiro como se o movimento continuasse",
+  "objetivo": "salvamento",
+  "cta": "Comente JANEIRO que eu te mando a planilha da previsão de janeiro.",
+  "teste_do_envio": "Mandaria para quem faz as compras e para o gerente, para ajustarem pedido e escala antes do dia 2"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Financeiro",
+  "angulo": "dor",
+  "tema": "Financeiro: venda parcelada no cartão em dezembro não entra toda em janeiro — exemplo: R$ 30.000 no crédito, metade em 1x e metade em 3x; janeiro recebe R$ 20.000, fevereiro e março R$ 5.000 cada (antes das taxas)",
+  "cliente_ideal": "Dono de loja que vendeu bem no cartão no Natal e vai pagar as contas de janeiro contando com o total vendido",
+  "objetivo": "alcance",
+  "cta": "Comente PARCELA que eu te mando a planilha do que entra em janeiro.",
+  "teste_do_envio": "Mandaria para o sócio ou para quem cuida do financeiro, para montarem o caixa de janeiro com o que de fato cai"
+ }
+}

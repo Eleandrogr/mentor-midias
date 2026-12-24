@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "escala de exemplo do dia 1º (2 trabalham, 1 folga) com a regra 'dobro ou folga' em destaque",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "barras dez × jan da própria loja; previsão e meta por dia no s3",
+  "quebra_de_padrao": "'65%' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3568
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras janeiro/fevereiro/março crescendo no quadro 0",
+   "ousada": "maquininha com R$ 30.000 e comprovante 1x/3x saindo",
+   "estranha": "notas de dinheiro voando para três meses do calendário",
+   "escolhida": "ousada",
+   "por_que": "teste 4/5 da abertura ilustrada"
+  },
+  "quebra_de_padrao": "'20 mil' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3569
+ }
+]

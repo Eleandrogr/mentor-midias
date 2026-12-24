@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Janeiro chega. Quanto vou vender?",
+ "apoio": "Conta com as vendas da própria loja. Valores de exemplo.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Dez/26",
+    "valor": 70
+   },
+   {
+    "rotulo": "Jan/27 previsto",
+    "valor": 45.5,
+    "destaque": true
+   }
+  ],
+  "sufixo": " mil"
+ },
+ "chamada": "Arraste para ver a conta"
+}

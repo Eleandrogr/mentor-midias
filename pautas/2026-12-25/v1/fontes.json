@@ -1,0 +1,38 @@
+{
+ "p1": [
+  {
+   "dado": "Feriado trabalhado: remuneração em dobro, salvo outro dia de folga",
+   "fonte": "Lei 605/1949, art. 9º (Planalto)",
+   "frase": "(paráfrase da página) quando não for possível suspender o trabalho no feriado, a remuneração será paga em dobro, salvo se o empregador determinar outro dia de folga",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+  },
+  {
+   "dado": "Comércio em geral: abrir no feriado depende de convenção coletiva",
+   "fonte": "Agência Gov, portaria do MTE de 22/07/2026",
+   "frase": "o funcionamento do comércio em feriados \"dependerá de autorização por meio de Convenção Coletiva de Trabalho\"",
+   "url": "https://agenciagov.ebc.com.br/noticias/202607/portaria-regulamenta-o-trabalho-no-comercio-durante-os-feriados"
+  },
+  {
+   "dado": "Escala de exemplo: 2 de 3 trabalham",
+   "fonte": "exemplo (conta)",
+   "frase": "Ana, Bruno e Carla são exemplo; marcado na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Janeiro = 65% de dezembro; previsão R$ 45.500; R$ 1.750 por dia",
+   "fonte": "exemplo (conta)",
+   "frase": "39.000 ÷ 60.000 = 0,65; 70.000 × 0,65 = 45.500; 45.500 ÷ 26 = 1.750; marcado como exemplo na arte e na legenda; recalculado na planilha",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "R$ 30.000 vendidos; janeiro recebe R$ 20.000; fevereiro e março R$ 5.000",
+   "fonte": "exemplo (conta)",
+   "frase": "15.000 (1x) + 15.000 ÷ 3 = 20.000; 5.000 em fevereiro e 5.000 em março; 1 parcela a cada 30 dias, antes das taxas; marcado como exemplo no vídeo e na legenda; recalculado na planilha",
+   "url": null
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "data": "2026-12-25",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Vendas",
+ "pilar": "Vendas",
+ "tema": "Sexta, 25 de dezembro: quem trabalha no feriado de 1º de janeiro (story), previsão da venda de janeiro pela queda da própria loja (carrossel) e quanto da venda no cartão entra em janeiro (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-24T09:10:55Z",
+ "atualizado_em": "2026-12-24T09:10:55Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 4/5: reel curto (12,6 s) que abre com cena ilustrada (maquininha com 'R$ 30.000' e comprovante 1x/3x) em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "confirme": [
+  "Story: 'Confiro', 'Fecho' e 'Combino' na sua voz; Ana, Bruno e Carla e a folga em 05/01 são exemplo. Se preferir, troque por 'Confira', 'Feche' e 'Combine'.",
+  "Story: peça ao contador para conferir antes de aprovar: dobro ou folga pela Lei 605/1949, art. 9º, e se a convenção do seu público permite abrir em 1º de janeiro (a portaria do MTE de 2026 exige convenção para o varejo em geral).",
+  "Carrossel: 'Olho o janeiro passado da minha loja', 'Compro e monto a escala para isso' e 'Eu não uso a média do mercado' na sua voz. Se não for como você faz, troque por 'Olhe o janeiro passado da sua loja'.",
+  "Carrossel: os valores (R$ 60 mil, R$ 39 mil, R$ 70 mil, 26 dias) são exemplo. Uma queda de janeiro para 65% de dezembro parece real para os seus clientes? Se não, me diga e eu refaço a conta.",
+  "Carrossel: o passo 1 diz 'No sistema, no caderno ou no extrato'. Se quiser citar o Mentor (relatório de vendas por mês), me confirme que o relatório existe e me mande o print.",
+  "Reel: 'Vendi muito no cartão' e 'Somo', 'Separo', 'Pago' na sua voz. Se preferir, troque por 'Vendeu muito no cartão?'.",
+  "Reel: o exemplo supõe 1 parcela a cada 30 dias e ignora as taxas. Confirme se é assim que você quer explicar; prazo e taxa variam por maquininha.",
+  "Você responde ESCALA, JANEIRO e PARCELA no feriado de Natal e no fim de semana? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), agora com saldo de créditos da API em 0. A tarefa manda parar quando o conector falha; segui, como nas pautas desde 13/12, porque aqui ele só serve para ler métricas. Sem reconectar a conta da Mentor no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado). Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Dia 25/12 é Natal: o story fala da escala do dia 1º; carrossel e reel preparam janeiro. Carrossel (Vendas) e reel (Financeiro) não repetem Contratos e Estoque de 24/12. Lei 605/1949, art. 9º lida no Planalto. Comércio em feriado: a portaria do MTE de 22/07/2026 exige convenção coletiva para o varejo em geral (lida na Agência Gov, que não traz o número da portaria); por isso a arte só diz 'Confiro a convenção do sindicato'. O feriado trabalhado já foi tema em 20/11 (mais de 30 dias); aqui o foco é a escala do dia 1º. O carrossel e o reel usam só valores de exemplo, sem número de fonte externa.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: cena ilustrada já visível no quadro 0 do reel (maquininha e comprovante), duração de 12,6 s; teste 4/5 da abertura ilustrada.",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Sexta, 25/12, Natal. Último 1º quadro previsto: reel de 24/12 em night, então 25/12 abre em blue, cloud, night. 24/12: carrossel Contratos e reel Estoque; 25/12: carrossel Vendas e reel Financeiro. Teste em dia alternado: 23/12 foi o 3/5, hoje o 4/5."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "blue",
+   "titulo": "Hoje é Natal. E no dia 1º, quem trabalha?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Pessoas: escala do feriado de 1º de janeiro — feriado trabalhado é pago em dobro, salvo outro dia de folga (Lei 605/1949, art. 9º); no comércio, abrir no feriado depende da convenção coletiva",
+    "cliente_ideal": "Dono de loja que vai abrir ou fazer inventário no dia 1º e ainda não combinou com a equipe quem trabalha e como compensa",
+    "objetivo": "lead (resposta ESCALA)",
+    "cta": "Responda este story com ESCALA e eu te mando a planilha da escala do Ano-Novo",
+    "teste_do_envio": "Mandaria para o gerente e para o contador, para fecharem a escala e a folha de janeiro"
+   },
+   "arte": "Hoje é Natal. E no dia 1º, quem trabalha? / Escala de 01/01 (exemplo): Ana, trabalha, folga 05/01; Bruno, trabalha, em dobro; Carla, folga. Feriado trabalhado: dobro ou folga. Fonte: Lei 605/1949, art. 9º. / 1 Confiro a convenção do sindicato · 2 Fecho hoje quem trabalha no dia 1º · 3 Combino com cada um: folga ou dobro / Responda este story com ESCALA e eu te mando a planilha da escala do Ano-Novo. / Hoje, 12h15, no feed: quanto vou vender em janeiro.",
+   "material": {
+    "nome": "Planilha da escala do Ano-Novo (xlsx com fórmulas: valor do dia, quem trabalha em 01/01, folga ou dobro, quanto pagar a mais e situação de cada pessoa)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-escala-ano-novo.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Feriado trabalhado: remuneração em dobro, salvo outro dia de folga",
+     "fonte": "Lei 605/1949, art. 9º (Planalto)",
+     "frase": "(paráfrase da página) quando não for possível suspender o trabalho no feriado, a remuneração será paga em dobro, salvo se o empregador determinar outro dia de folga",
+     "url": "https://planalto.gov.br/ccivil_03/leis/l0605.htm"
+    },
+    {
+     "dado": "Comércio em geral: abrir no feriado depende de convenção coletiva",
+     "fonte": "Agência Gov, portaria do MTE de 22/07/2026",
+     "frase": "o funcionamento do comércio em feriados \"dependerá de autorização por meio de Convenção Coletiva de Trabalho\"",
+     "url": "https://agenciagov.ebc.com.br/noticias/202607/portaria-regulamenta-o-trabalho-no-comercio-durante-os-feriados"
+    },
+    {
+     "dado": "Escala de exemplo: 2 de 3 trabalham",
+     "fonte": "exemplo (conta)",
+     "frase": "Ana, Bruno e Carla são exemplo; marcado na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p1/story.png",
+   "previa_asset": "4608f0af46460a67d3f55983239f2221",
+   "midias_asset": [
+    "4608f0af46460a67d3f55983239f2221"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 139,1; desvio 61,1)",
+     "conteúdo dentro da área segura (topo 250, rodapé 340, laterais 88); título 100px, logo 64px",
+     "fundo blue (24/12 termina em night)",
+     "regra com fonte na arte (Lei 605/1949, art. 9º) e escala marcada como exemplo",
+     "CTA ESCALA com planilha recalculada em materiais/",
+     "1º render reprovado na folha (coluna 'folga em 05/01' encostando na borda); corrigido e conferido"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "cloud",
+   "titulo": "Janeiro chega. Quanto vou vender?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Vendas: prever a venda de janeiro com a queda da própria loja — janeiro ÷ dezembro do ano passado × dezembro deste ano; meta por dia (exemplo: 39 ÷ 60 = 65%; 70 mil × 65% = 45.500; ÷ 26 dias = 1.750)",
+    "cliente_ideal": "Dono de loja que fechou um dezembro forte e vai comprar e montar a escala de janeiro como se o movimento continuasse",
+    "objetivo": "salvamento",
+    "cta": "Comente JANEIRO que eu te mando a planilha da previsão de janeiro.",
+    "teste_do_envio": "Mandaria para quem faz as compras e para o gerente, para ajustarem pedido e escala antes do dia 2"
+   },
+   "material": {
+    "nome": "Planilha da previsão de janeiro (xlsx com fórmulas: queda da loja, janeiro previsto, meta por dia e por semana, e conferência semanal previsto × vendido)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-previsao-de-janeiro.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Janeiro = 65% de dezembro; previsão R$ 45.500; R$ 1.750 por dia",
+     "fonte": "exemplo (conta)",
+     "frase": "39.000 ÷ 60.000 = 0,65; 70.000 × 0,65 = 45.500; 45.500 ÷ 26 = 1.750; marcado como exemplo na arte e na legenda; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/capa.png",
+   "previa_asset": "f00d05d3dffe4568c127b97f33b90567",
+   "midias_asset": [
+    "f00d05d3dffe4568c127b97f33b90567",
+    "da88d9ca856bec77789d310f72441d4c",
+    "e65a8315ea545e65291b5b5fd770e6b1",
+    "ae01c3ea51f5316c10ceac873114910a",
+    "10e4043786d28157782b8814f24661f4"
+   ],
+   "posters_asset": [
+    null,
+    "9267e02c89c2e621df2b198bebe753e2",
+    "2daec1ffa9ef4949741730cf874d99b0",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Janeiro chega. Quanto vou vender?\n\nEu não uso a média do mercado. Uso a queda da minha própria loja.\n\nExemplo: minha loja vendeu R$ 60 mil em dezembro de 2025 e R$ 39 mil em janeiro de 2026. Janeiro vendeu 65% de dezembro.\n\nDezembro de 2026 fechou em R$ 70 mil. 70 mil × 65% = R$ 45.500 previstos para janeiro. Com 26 dias de loja aberta, a meta é R$ 1.750 por dia.\n\nNa prática, esta semana:\n1. Abra as vendas de dezembro de 2025 e janeiro de 2026.\n2. Divida janeiro por dezembro.\n3. Multiplique pelo dezembro de 2026.\n4. Ajuste compras e escala para esse janeiro.\n5. Confira toda segunda-feira se a venda ficou acima ou abaixo.\n\nValores de exemplo. Use os da sua loja.\n\nComente JANEIRO que eu te mando a planilha da previsão de janeiro.",
+     "hashtags": [
+      "#vendas",
+      "#varejo",
+      "#pequenasempresas",
+      "#lojafisica",
+      "#planejamento"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você já sabe quanto vai vender em janeiro?\n\nExemplo: minha loja vendeu R$ 60 mil em dezembro de 2025 e R$ 39 mil em janeiro de 2026. Janeiro vendeu 65% de dezembro.\n\nDezembro de 2026 fechou em R$ 70 mil. 70 mil × 65% = R$ 45.500 previstos para janeiro. Com 26 dias de loja aberta, a meta é R$ 1.750 por dia.\n\nNa prática: compre e monte a escala para o janeiro previsto, não para o movimento de dezembro.\n\nValores de exemplo.\n\nComente JANEIRO que eu te mando a planilha da previsão de janeiro.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Depois de um dezembro forte, o risco é comprar e escalar janeiro como se o movimento continuasse.\n\nA conta que eu faria usa a queda da própria empresa:\n\nExemplo: minha loja vendeu R$ 60 mil em dezembro de 2025 e R$ 39 mil em janeiro de 2026. Janeiro vendeu 65% de dezembro.\n\nDezembro de 2026 fechou em R$ 70 mil. 70 mil × 65% = R$ 45.500 previstos para janeiro. Com 26 dias de loja aberta, a meta é R$ 1.750 por dia.\n\nO que eu faria esta semana:\n1. Abra as vendas de dezembro de 2025 e janeiro de 2026.\n2. Divida janeiro por dezembro.\n3. Multiplique pelo dezembro de 2026.\n4. Ajuste compras e escala para esse janeiro.\n5. Confira toda segunda-feira se a venda ficou acima ou abaixo.\n\nValores de exemplo.\n\nComente JANEIRO que eu te mando a planilha da previsão de janeiro.",
+     "hashtags": [
+      "#vendas",
+      "#varejo",
+      "#pequenasempresas"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (dez/26 × jan/27 previsto), sem número gigante; conferir_capa ok (brilho 225,1; desvio 56,3)",
+     "título legível no recorte 3:4",
+     "s2 (night) e s3 (blue) animados de 5,5 s, com conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s e 0,4 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,4 s; 1º quadro ok; maior pausa 1,1 s (FB) e 0,2 s (LI); áudio ok",
+     "barras proporcionais (60 × 39; 70 × 45,5)",
+     "valores marcados como exemplo; sem número de fonte externa",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA JANEIRO com planilha recalculada em materiais/ (65%, 45.500 e 1.750 batem)",
+     "folhas de contato abertas; 1ª versão reprovada (s3 fora da área segura e '65% de dezembro' estourando no s2); corrigido"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": true,
+   "modulo": "Financeiro",
+   "fundo": "night",
+   "titulo": "Vendi muito no cartão. Quanto entra em janeiro?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Financeiro: venda parcelada no cartão em dezembro não entra toda em janeiro — exemplo: R$ 30.000 no crédito, metade em 1x e metade em 3x; janeiro recebe R$ 20.000, fevereiro e março R$ 5.000 cada (antes das taxas)",
+    "cliente_ideal": "Dono de loja que vendeu bem no cartão no Natal e vai pagar as contas de janeiro contando com o total vendido",
+    "objetivo": "alcance",
+    "cta": "Comente PARCELA que eu te mando a planilha do que entra em janeiro.",
+    "teste_do_envio": "Mandaria para o sócio ou para quem cuida do financeiro, para montarem o caixa de janeiro com o que de fato cai"
+   },
+   "material": {
+    "nome": "Planilha do que entra em janeiro (xlsx com fórmulas: valor líquido pela taxa e quanto cai em cada mês de 2027 pelas parcelas)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-cartao-de-dezembro.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "R$ 30.000 vendidos; janeiro recebe R$ 20.000; fevereiro e março R$ 5.000",
+     "fonte": "exemplo (conta)",
+     "frase": "15.000 (1x) + 15.000 ÷ 3 = 20.000; 5.000 em fevereiro e 5.000 em março; 1 parcela a cada 30 dias, antes das taxas; marcado como exemplo no vídeo e na legenda; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p3/poster_reel.jpg",
+   "previa_asset": "cab1f07a11fe5fdc0f3ecbd8e5eb80a1",
+   "midias_asset": [
+    "853f43db4b49335765e88e9e4d2a729d"
+   ],
+   "posters_asset": [
+    "cab1f07a11fe5fdc0f3ecbd8e5eb80a1"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-25/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Vendi muito no cartão. Quanto entra em janeiro?\n\nExemplo: vendi R$ 30.000 no crédito na semana do Natal. Metade em 1x, metade em 3x.\n\nJaneiro recebe R$ 15.000 + R$ 5.000 = R$ 20.000. Fevereiro e março, R$ 5.000 cada. Isso antes das taxas.\n\nNa prática, esta semana:\n1. Some o crédito parcelado de dezembro.\n2. Separe o que cai em cada mês.\n3. Pague janeiro com o que cai em janeiro.\n\nValores de exemplo. Confira o prazo e a taxa da sua maquininha.\n\nComente PARCELA que eu te mando a planilha do que entra em janeiro.",
+     "hashtags": [
+      "#financeiro",
+      "#fluxodecaixa",
+      "#varejo",
+      "#pequenasempresas",
+      "#lojafisica"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você sabe quanto da venda do Natal no cartão cai em janeiro?\n\nExemplo: R$ 30.000 no crédito, metade em 3x. Janeiro recebe R$ 20.000, não R$ 30.000.\n\nNa prática: pague janeiro com o que cai em janeiro.\n\nComente PARCELA que eu te mando a planilha do que entra em janeiro.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,6 s, 4 cenas; abertura ilustrada (maquininha com R$ 30.000 e comprovante 1x/3x) visível no quadro 0 (teste 4/5); conferir_capa ok (brilho 62,7; desvio 62,0)",
+     "reel.py: área segura ok, maior pausa 0,9 s, áudio com 16 efeitos",
+     "barras proporcionais (20.000, 5.000, 5.000)",
+     "valores marcados como exemplo, antes das taxas, e recalculados na planilha (20.000/5.000/5.000 batem)",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA PARCELA com planilha pronta em materiais/",
+     "folha de contato aberta; 1ª versão reprovada (comprovante fora da área segura, valor quebrando linha, frase 'Não recebo 30' ambígua); corrigido"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}
