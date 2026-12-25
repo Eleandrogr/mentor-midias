@@ -1,0 +1,37 @@
+{
+ "contexto": "Sábado, 26/12, dia seguinte ao Natal. Último 1º quadro previsto: reel de 25/12 em night, então 26/12 abre em blue, cloud, night. 25/12: carrossel Vendas e reel Financeiro; 26/12: carrossel Contratos e reel Pessoas. Sem teste hoje (dia alternado: 25/12 foi o 4/5).",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Financeiro: listar no sábado depois do Natal as contas que vencem em janeiro, com data e valor, e comparar com o que entra no caixa (exemplo: aluguel 3.000 + fornecedor do Natal 8.000 + cartão da empresa 2.500 = 13.500)",
+  "cliente_ideal": "Dono de loja que pagou dezembro com o movimento do Natal e ainda não olhou o que vence em janeiro, quando a venda cai",
+  "objetivo": "lead (resposta CONTAS)",
+  "cta": "Responda este story com CONTAS e eu te mando a planilha das contas de janeiro",
+  "teste_do_envio": "Mandaria para o sócio ou para quem paga as contas, para montarem juntos a lista de janeiro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Contratos",
+  "angulo": "educativo",
+  "tema": "Contratos: troca de presente sem defeito na loja física — a lei não obriga (o arrependimento de 7 dias do CDC, art. 49, é para compra fora do estabelecimento), mas a política que a loja anuncia vira obrigação (CDC, art. 30); escrever a política de troca em 5 linhas",
+  "cliente_ideal": "Dono de loja de roupa, calçado ou presente que vai receber fila de troca no sábado depois do Natal sem regra escrita, e cada vendedor decide de um jeito",
+  "objetivo": "salvamento",
+  "cta": "Comente TROCA que eu te mando o modelo da política de troca.",
+  "teste_do_envio": "Mandaria para o gerente e para quem fica no caixa, para todos trocarem pela mesma regra"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Pessoas",
+  "angulo": "dor",
+  "tema": "Pessoas: férias coletivas em janeiro — aviso com 15 dias de antecedência e períodos de no mínimo 10 dias (CLT, art. 139); ME e EPP dispensadas de comunicar o Ministério do Trabalho (LC 123/2006, art. 51, V); exemplo: férias de 11 a 20/01 → aviso até 27/12",
+  "cliente_ideal": "Dono de loja ou pequena indústria que pensa em fechar alguns dias em janeiro, quando o movimento cai, e não sabe que o aviso tem prazo",
+  "objetivo": "alcance",
+  "cta": "Comente FÉRIAS que eu te mando o modelo do aviso de férias coletivas.",
+  "teste_do_envio": "Mandaria para o contador e para o sócio, para decidirem a data ainda neste fim de semana"
+ }
+}

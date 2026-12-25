@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="marca/reel.css"><style>
+  .cx { margin-top: 44px; background: rgba(245,246,250,.08); border: 2px solid rgba(245,246,250,.22); border-radius: 24px; padding: 30px 34px; }
+  .cx .l { display: flex; justify-content: space-between; align-items: baseline; font-size: 44px; gap: 20px; }
+  .cx .l b { font: 600 50px "Geist Mono", monospace; color: #F5F6FA; white-space: nowrap; }
+  .vol { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 24px; }
+  .vol .tr { height: 110px; border-radius: 16px; position: relative; overflow: hidden; background: rgba(245,246,250,.10); }
+  .vol .tr i { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 16px; background: var(--cyan); }
+  .vol .ax { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; font: 600 30px "Geist Mono", monospace; margin-top: 10px; color: #A3AFB8; text-align: center; }
+  .giro { margin-top: 36px; display: flex; align-items: baseline; gap: 26px; }
+  .giro b { font: 800 200px "Saira"; line-height: .85; color: var(--cyan); }
+  .giro span { font-size: 54px; font-weight: 600; line-height: 1.1; }
+  .ct { margin-top: 70px; display: flex; flex-direction: column; gap: 46px; }
+  .ct .f { font: 600 52px "Geist Mono", monospace; line-height: 1.1; white-space: nowrap; }
+  .ct .f small { display: block; font: 400 36px "Geist", sans-serif; opacity: .95; margin-top: 8px; white-space: normal; }
+  .ct .f.r { color: var(--night); }
+  .res2 { margin-top: 60px; display: flex; align-items: baseline; gap: 24px; }
+  .res2 b { font: 800 180px "Saira"; line-height: .85; color: var(--night); }
+  .res2 span { font-size: 42px; font-weight: 600; line-height: 1.1; }
+  .bigm { position: absolute; font: 800 380px "Saira"; line-height: .8; color: rgba(30,39,46,.14); white-space: nowrap; }
+  .passos { margin-top: 70px; display: flex; flex-direction: column; gap: 60px; }
+  .passos .p { display: grid; grid-template-columns: 90px 1fr; gap: 26px; align-items: center; font-size: 58px; line-height: 1.15; }
+  .passos .n { width: 90px; height: 90px; border-radius: 14px; background: var(--blue); color: #fff; font: 800 42px "Saira"; display: flex; align-items: center; justify-content: center; }
+  .cta { font-family: "Saira", sans-serif; font-weight: 800; line-height: .9; color: var(--night); }
+
+.cal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.cal .d{height:190px;border-radius:20px;background:rgba(245,246,250,.08);border:2px solid rgba(245,246,250,.22);padding:18px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.cal .d span{font-size:32px;font-weight:600;color:#A3AFB8}.cal .d b{font:800 96px "Saira";line-height:.85}
+.cal .d.x{border:4px solid #F5F6FA}.cal .d.x span{color:#F5F6FA}
+.cal .d.ok{background:var(--cyan);border-color:var(--cyan);color:var(--night)}.cal .d.ok span{color:var(--night)}
+.mv{margin-top:34px;display:flex;flex-direction:column;gap:26px}
+.mv .m{background:#F5F6FA;color:var(--night);border-radius:26px;padding:26px 32px}
+.mv .m small{display:block;font-size:36px;color:#5B6670;font-weight:600}
+.mv .m div{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font:800 84px "Saira";line-height:1;white-space:nowrap}
+.mv .m div em{font:600 36px "Geist";font-style:normal}.mv .m div u{text-decoration:none;color:var(--blue)}
+
+.esc{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;align-items:end;height:330px;margin-top:34px}
+.esc .c{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.esc .c b{font:600 36px "Geist Mono",monospace;margin-bottom:10px}
+.esc .c i{display:block;border-radius:12px 12px 0 0;background:#5D6A75}.esc .c.k i{background:var(--cyan)}.esc .c.k b{color:var(--cyan)}
+.eix{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;text-align:center;font:600 30px "Geist Mono",monospace;color:#A3AFB8;margin-top:10px}
+.tot{display:flex;align-items:baseline;gap:24px;margin-top:26px}.tot b{font:800 170px "Saira";line-height:.85;color:var(--cyan);white-space:nowrap;width:600px}.tot span{font-size:40px;font-weight:600;line-height:1.1}
+
+.gr{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;align-items:end;height:330px;margin-top:28px}
+.gr .c{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.gr .c b{font:600 46px "Geist Mono",monospace;margin-bottom:10px}
+.gr .c i{display:block;border-radius:14px 14px 0 0;background:#5D6A75}
+.gr .c.k i{height:230px;background:transparent;border:5px dashed var(--cyan);border-bottom:0}.gr .c.k b{color:var(--cyan);font-size:64px}
+.tm{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center;font:800 54px "Saira";margin-top:12px}.tm .k{color:var(--cyan)}
+.vd{display:flex;flex-direction:column;gap:18px;margin-top:40px}
+.vd .l{display:grid;grid-template-columns:90px 1fr 70px;gap:18px;align-items:center;font:800 48px "Saira"}
+.vd .t{height:56px;position:relative}.vd .t i{position:absolute;inset:0 auto 0 0;border-radius:12px;background:rgba(255,255,255,.5)}.vd .k{color:var(--night)}.vd .k .t i{background:var(--night)}
+.vd .l b{font:600 44px "Geist Mono",monospace;text-align:right}
+
+.fl{display:grid;grid-template-columns:190px 1fr;gap:26px;margin-top:40px;align-items:stretch}
+.cxa{background:rgba(245,246,250,.08);border:3px solid #A3AFB8;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;font:600 34px "Geist"}
+.cxa u{display:block;width:104px;height:74px;border-radius:12px;border:6px solid #F5F6FA;position:relative}.cxa u:after{content:"";position:absolute;left:50%;bottom:-30px;width:72px;height:12px;margin-left:-36px;border-radius:6px;background:#F5F6FA}
+.gt{display:grid;grid-template-columns:repeat(5,1fr);gap:22px 14px}
+.pes{display:flex;flex-direction:column;align-items:center;gap:8px}.pes i{width:54px;height:54px;border-radius:50%;background:#7C8994}.pes s{width:84px;height:92px;border-radius:42px 42px 12px 12px;background:#7C8994}
+.pes.k i,.pes.k s{background:var(--cyan)}
+.at{margin-top:44px;display:flex;flex-direction:column;gap:34px}
+.at .h{display:flex;justify-content:space-between;align-items:baseline;font-size:44px;font-weight:600}.at .h b{font:600 44px "Geist Mono",monospace;white-space:nowrap}
+.at .t{height:84px;border-radius:16px;margin-top:12px;position:relative;background:rgba(255,255,255,.16);overflow:hidden}.at .t i{position:absolute;inset:0 auto 0 0;border-radius:16px;background:rgba(255,255,255,.6)}
+.at .k{color:var(--night)}.at .k .t i{background:var(--night)}
+
+.pr5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px;padding-bottom:22px;border-bottom:14px solid #46535E}
+.pr5 .x{position:relative;height:280px}.pr5 .x>div{position:absolute;inset:0;border-radius:18px}
+.pr5 .g{background:var(--cyan)}.pr5 .g:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:22px;margin-left:-11px;background:rgba(30,39,46,.28)}.pr5 .g:after{content:"";position:absolute;left:0;right:0;top:78px;height:22px;background:rgba(30,39,46,.28)}
+.num{position:relative;width:170px;height:190px}.num b{position:absolute;left:0;top:0;width:170px !important;height:190px;background:var(--night);font-size:210px !important;line-height:190px !important}
+.pr5 .z{background:#2C3740;border:4px dashed #A3AFB8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:800 46px "Saira";color:#F5F6FA}.pr5 .z small{font:600 25px "Geist";color:#A3AFB8}
+
+.bal{display:flex;align-items:flex-end;gap:24px;margin-top:34px}
+.bal .pes i{width:84px;height:84px;background:#A3AFB8}.bal .pes s{width:130px;height:90px;background:#A3AFB8}
+.bal .f{position:relative;background:#F5F6FA;color:var(--night);border-radius:30px;padding:26px 38px;font-size:56px;font-weight:600;margin-bottom:60px}.bal .f:before{content:"";position:absolute;left:-22px;bottom:26px;border:16px solid transparent;border-right-color:#F5F6FA;border-left:0}
+.etq{position:relative;height:250px;margin-top:30px;width:760px}
+.etq>div{position:absolute;inset:0;border-radius:30px 125px 125px 30px;display:flex;align-items:center;padding-left:44px;font:800 170px "Saira";line-height:1;white-space:nowrap}
+.etq>div:after{content:"";position:absolute;right:56px;top:101px;width:48px;height:48px;border-radius:50%;background:var(--night)}
+.etq .a{background:#46535E;color:#F5F6FA}.etq .b{background:var(--cyan);color:var(--night)}
+.mo{display:flex;gap:12px;margin-top:36px;align-items:center}.mo i{width:68px;height:68px;border-radius:50%;border:8px solid var(--cyan);display:flex;align-items:center;justify-content:center;font:800 34px "Saira";color:var(--cyan)}
+.mo span{font-size:40px;font-weight:600;margin-left:6px;white-space:nowrap}
+
+.pra{margin-top:50px;position:relative;width:860px}
+.pra .lin{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;align-items:end;height:220px;border-bottom:14px solid #5D6A75;padding:0 20px}
+.pra .lin i{display:block;height:190px;border-radius:18px 18px 6px 6px;background:#46535E}
+.pra .lin i.k{background:var(--cyan);height:100%}.pra .lin .sl{height:190px;border-radius:18px 18px 6px 6px;border:5px dashed var(--cyan);box-sizing:border-box}
+.tg{position:absolute;left:470px;top:-120px;background:#F5F6FA;color:var(--night);border-radius:20px 70px 70px 20px;padding:16px 70px 16px 30px;font:800 70px "Saira";line-height:1;white-space:nowrap}
+.tg small{display:block;font:600 28px "Geist";color:#5B6670}
+.sm{margin-top:40px;font-size:52px;font-weight:600}.sm b{color:var(--cyan)}
+
+.gav{margin-top:60px;position:relative;width:800px;height:300px}
+.gav .cx{position:absolute;inset:0;border-radius:30px;background:#46535E;box-shadow:inset 0 -26px 0 #3A454F}
+.gav .div{position:absolute;top:34px;bottom:60px;display:flex;gap:22px;left:40px;right:40px}
+.gav .div>span{flex:1;border-radius:16px;background:#2C363E;position:relative;overflow:hidden}
+.gav .div>span i{position:absolute;left:12px;right:12px;bottom:12px;border-radius:10px;background:var(--cyan)}
+.gav .pux{position:absolute;left:320px;bottom:16px;width:160px;height:22px;border-radius:11px;background:#A3AFB8}
+.gav .tg{position:absolute;left:auto;right:20px;top:-110px;background:#F5F6FA;color:var(--night);border-radius:20px 70px 70px 20px;padding:16px 70px 16px 30px;font:800 70px "Saira";line-height:1;white-space:nowrap}
+.gav .tg small{display:block;font:600 28px "Geist";color:#5B6670}
+
+.night .at .kn{color:#F5F6FA}.night .at .kn .t{background:rgba(245,246,250,.10)}.night .at .kn .t i{background:var(--cyan)}
+.mes{display:grid;grid-template-columns:repeat(12,1fr);gap:10px;margin-top:46px}
+.mes div{display:flex;flex-direction:column;align-items:center;gap:10px;font:600 30px "Geist Mono",monospace;color:#A3AFB8}
+.mes i{display:block;width:100%;height:90px;border-radius:12px;background:#46535E}
+.mes .v i{background:var(--cyan)}.mes .v{color:var(--cyan)}
+
+.maq{position:relative;width:440px;height:600px;margin:150px 0 0 0}
+.maq .cp{position:absolute;inset:0;border-radius:56px;background:#46535E;box-shadow:inset 0 -26px 0 #3A454F}
+.maq .tl{position:absolute;left:30px;right:30px;top:120px;height:150px;border-radius:22px;background:#2C363E;display:flex;flex-direction:column;justify-content:center;padding:0 26px;font:600 30px "Geist";color:#A3AFB8}
+.maq .tl b{font:800 58px "Saira";color:var(--cyan);line-height:1;white-space:nowrap;letter-spacing:-1px}
+.maq .tc{position:absolute;left:60px;right:60px;top:310px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.maq .tc i{display:block;height:54px;border-radius:14px;background:#5B6670}
+.maq .rc{position:absolute;left:400px;top:-40px;width:400px;background:#F5F6FA;color:var(--night);border-radius:18px;padding:24px 28px;font:600 32px "Geist";line-height:1.35;box-shadow:0 14px 0 rgba(0,0,0,.18)}
+.maq .rc b{display:block;font:800 40px "Saira";margin-bottom:6px}
+.maq .rc span{display:flex;justify-content:space-between;font-family:"Geist Mono"}
+.maq .rc em{font-style:normal;color:#5B6670}
+
+.jan{margin-top:36px;background:rgba(245,246,250,.06);border:2px solid rgba(245,246,250,.2);border-radius:28px;padding:26px 28px}
+.jan .tt{display:flex;justify-content:space-between;font:600 34px "Geist";color:#A3AFB8;margin-bottom:16px}
+.jan .g{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.jan .g i{height:68px;border-radius:12px;background:#3A454F;font:600 28px "Geist Mono";font-style:normal;color:#A3AFB8;display:flex;align-items:center;justify-content:center}
+.jan .g i.f{background:var(--cyan);color:var(--night)}
+.av{margin-top:44px;display:flex;flex-direction:column;gap:28px}
+.av .l{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;background:#F5F6FA;color:var(--night);border-radius:22px;padding:26px 30px}
+.av .l small{display:block;font:600 32px "Geist";color:#5B6670}
+.av .l b{display:block;font:800 80px "Saira";line-height:1;white-space:nowrap}
+.av .l em{font:800 50px "Saira";font-style:normal;text-align:center;color:#5B6670}
+.av .l.x{opacity:.55}.av .l.x b{text-decoration:line-through}
+.av .l.k{outline:6px solid var(--night)}.av .l.k .r b{color:var(--blue)}
+</style></head><body>
+<section class="cena night" data-dur="3.5" data-camera="aproxima"><div class="quadrado livre" style="width:460px;height:460px;left:860px;top:1380px;background:rgba(0,206,201,.10)" data-flutua></div><div class="camera"><img class="logo topo" src="marca/logos/mentor-logo-escuro.svg" data-in="-1">
+<div class="t1" style="font-size:100px;margin-top:40px" data-palavras data-in="-0.9" data-ritmo="0.07">Quero fechar 10 dias em janeiro. Dá tempo?</div>
+<div class="jan" data-in="-0.9"><div class="tt"><span>Janeiro de 2027</span><span>exemplo: 11 a 20</span></div><div class="g"><i style="background:transparent"></i><i style="background:transparent"></i><i style="background:transparent"></i><i style="background:transparent"></i><i class="" >1</i><i class="" >2</i><i class="" >3</i><i class="" >4</i><i class="" >5</i><i class="" >6</i><i class="" >7</i><i class="" >8</i><i class="" >9</i><i class="" >10</i><i class="f" data-in="-0.34" data-from="zoom" >11</i><i class="f" data-in="-0.30" data-from="zoom" >12</i><i class="f" data-in="-0.26" data-from="zoom" >13</i><i class="f" data-in="-0.22" data-from="zoom" >14</i><i class="f" data-in="-0.18" data-from="zoom" >15</i><i class="f" data-in="-0.14" data-from="zoom" >16</i><i class="f" data-in="-0.10" data-from="zoom" >17</i><i class="f" data-in="-0.06" data-from="zoom" >18</i><i class="f" data-in="-0.02" data-from="zoom" >19</i><i class="f" data-in="0.02" data-from="zoom" >20</i><i class="" >21</i><i class="" >22</i><i class="" >23</i><i class="" >24</i><i class="" >25</i><i class="" >26</i><i class="" >27</i><i class="" >28</i></div></div>
+<div class="sm" data-in="1.4" data-from="left" data-pulsa="2.0" data-som="impacto">Férias coletivas: <b>aviso com 15 dias.</b></div></div></section>
+<section class="cena blue" data-dur="4.2" data-trans="empurra" data-camera="desliza"><div class="bigm livre" style="right:-60px;top:1480px" data-in="0" data-flutua>15 dias</div><div class="camera"><img class="logo topo" src="marca/logos/mentor-logo-sobre-azul.svg" data-in="0">
+<div class="t2" style="font-size:92px;margin-top:50px" data-palavras data-in="0" data-ritmo="0.06">Conto 15 dias para trás.</div>
+<div class="av"><div class="l x" data-in="0.3" data-from="left"><div><small>Férias a partir de</small><b>04/01</b></div><em>→</em><div class="r"><small>Aviso até (passou)</small><b>20/12</b></div></div><div class="l k" data-in="0.9" data-from="left"><div><small>Férias a partir de</small><b>11/01</b></div><em>→</em><div class="r"><small>Aviso até amanhã</small><b>27/12</b></div></div><div class="l " data-in="1.5" data-from="left"><div><small>Férias a partir de</small><b>18/01</b></div><em>→</em><div class="r"><small>Aviso até </small><b>03/01</b></div></div></div>
+<div class="fala" style="font-size:50px;margin-top:26px;color:var(--night)" data-in="2.3" data-from="left" data-pulsa="3.0" data-som="impacto">Cada período: no mínimo 10 dias.</div>
+<p class="ap" style="font-size:30px;margin-top:14px;color:rgba(255,255,255,.95)" data-in="0.2">Fonte: CLT, art. 139. Datas de exemplo.</p></div></section>
+<section class="cena cloud" data-dur="3.6" data-trans="mascara" data-camera="afasta"><div class="camera"><img class="logo topo" src="marca/logos/mentor-logo-claro.svg" data-in="0"><div class="rot" data-in="0" style="margin-top:40px"><span class="marcador acc-bg"></span>Na prática, esta semana</div>
+<div class="passos"><div class="p" data-in="0.1" data-from="left"><span class="n">1</span><span>Escolho as datas: 10 dias ou mais</span></div><div class="p" data-in="0.7" data-from="left"><span class="n">2</span><span>Aviso a equipe e o sindicato</span></div><div class="p" data-in="1.3" data-from="left"><span class="n" data-pulsa="2.1">3</span><span>ME ou EPP: não comunico o Ministério</span></div></div>
+<p class="ap" style="font-size:30px;margin-top:40px;color:#5B6670" data-in="1.3">Fonte: Lei Complementar 123/2006, art. 51, V.</p></div></section>
+<section class="cena blue" data-dur="2.2" data-trans="zoom" data-camera="aproxima"><div class="quad livre" style="top:auto;bottom:-120px" data-flutua></div><div class="camera"><img src="marca/logos/mentor-logo-sobre-azul.svg" style="height:96px;align-self:flex-start" data-in="0"><div class="fala" style="font-size:96px;margin-top:56px" data-palavras data-in="0.05">Comente</div><div class="cta" style="font-size:180px" data-in="0.2" data-from="zoom" data-pulsa="0.9" data-som="impacto">FÉRIAS</div><div class="fala" style="font-size:64px;margin-top:24px" data-palavras data-in="0.35" data-ritmo="0.05">que eu te mando o modelo do aviso de férias coletivas.</div></div></section></body></html>

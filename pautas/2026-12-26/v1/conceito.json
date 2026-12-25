@@ -1,0 +1,27 @@
+[
+ {
+  "peca": "p1",
+  "escolhida": "lista de contas de janeiro (exemplo) com o total a ter em caixa em destaque",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "escolhida": "barras internet 7 dias × loja física; placa 'troca em 30 dias' no s3",
+  "quebra_de_padrao": "'7 dias' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3570
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "três cartões de data com o prazo do aviso",
+   "ousada": "calendário de janeiro com os 10 dias acendendo no quadro 0",
+   "estranha": "contagem regressiva de 15 dias apagando o calendário",
+   "escolhida": "ousada",
+   "por_que": "conta visual agindo no quadro 0 (problema de gancho)"
+  },
+  "quebra_de_padrao": "'15 dias' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3571
+ }
+]

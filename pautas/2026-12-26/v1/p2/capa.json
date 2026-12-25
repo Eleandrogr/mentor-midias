@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "O presente não serviu. Sou obrigado a trocar?",
+ "apoio": "Produto sem defeito. Fonte: CDC, art. 49.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Internet",
+    "valor": 7,
+    "destaque": true
+   },
+   {
+    "rotulo": "Loja física",
+    "valor": 0
+   }
+  ],
+  "sufixo": " dias"
+ },
+ "chamada": "Arraste para ver a regra"
+}

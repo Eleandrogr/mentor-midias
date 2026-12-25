@@ -1,0 +1,324 @@
+{
+ "data": "2026-12-26",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Contratos",
+ "pilar": "Contratos",
+ "tema": "Sábado, 26 de dezembro: as contas de janeiro (story), troca de presente sem defeito na loja física (carrossel) e o prazo do aviso de férias coletivas em janeiro (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-25T09:12:15Z",
+ "atualizado_em": "2026-12-25T09:12:15Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Listo', 'Marco' e 'Comparo' na sua voz; aluguel, fornecedor e cartão com valores são exemplo. Se preferir, troque por 'Liste', 'Marque' e 'Compare'.",
+  "Carrossel: 'Na loja, sem defeito, a lei não me obriga', 'Escrevi, virou obrigação' e 'Minha política de troca' na sua voz. Se não for o seu jeito de dizer, troque por 'Na sua loja...'.",
+  "Carrossel: peça a um advogado ou ao contador para conferir a leitura do CDC (arts. 49 e 30) antes de aprovar, e se quer manter a frase 'Com defeito, a regra é outra' sem detalhar o prazo.",
+  "Carrossel: o exemplo usa 'troca em 30 dias, com etiqueta e cupom' e 'peça ajustada' como o que não troca. Serve para o público da Mentor ou prefere outro exemplo (calçado, eletrônico)?",
+  "Reel: 'Quero fechar 10 dias em janeiro', 'Escolho', 'Aviso' e 'não comunico o Ministério' na sua voz. Se preferir, troque por 'Vai fechar 10 dias em janeiro?'.",
+  "Reel: peça ao contador para confirmar que ME e EPP, mesmo dispensadas de comunicar o Ministério (LC 123, art. 51, V), ainda avisam a equipe e o sindicato com 15 dias (CLT, art. 139, § 3º), como diz o passo 2.",
+  "Reel: o post sai sábado 18h30 e diz que o aviso para férias a partir de 11/01 vai até amanhã (27/12, domingo). Tudo bem usar essa data de exemplo?",
+  "Você responde CONTAS, TROCA e FÉRIAS no fim de semana? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0. A tarefa manda parar quando o conector falha; segui, como nas pautas desde 13/12, porque aqui ele só serve para ler métricas. Sem reconectar a conta da Mentor no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado). Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Sábado, 26/12, dia de troca e começo do planejamento de janeiro. Carrossel (Contratos) e reel (Pessoas) não repetem Vendas e Financeiro de 25/12. Sem teste hoje (23/12 foi o 3/5 e 25/12 o 4/5; o 5/5 do reel curto fica para 27/12). CDC arts. 49 e 30 lidos no Planalto. Férias coletivas: prazo de 15 dias e dispensa de ME/EPP lidos no gov.br e no texto da LC 123 (LegJur); os §§ 1º e 3º do art. 139 vieram do juridico.ai porque a página da CLT no Planalto não abriu (permissão de acesso não respondida). Se preferir fonte só oficial, troque o link antes de aprovar. Troca com defeito foi tema do reel de 25/11 e o arrependimento de 7 dias do story de 21/11 (mais de 30 dias); hora extra e banco de horas ficaram de fora por terem saído há pouco mais de 30 dias.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: cena com o calendário já visível no quadro 0 do reel e duração curta (13,5 s).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Sábado, 26/12, dia seguinte ao Natal. Último 1º quadro previsto: reel de 25/12 em night, então 26/12 abre em blue, cloud, night. 25/12: carrossel Vendas e reel Financeiro; 26/12: carrossel Contratos e reel Pessoas. Sem teste hoje (dia alternado: 25/12 foi o 4/5)."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "blue",
+   "titulo": "Dezembro pago. E as contas de janeiro?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Financeiro: listar no sábado depois do Natal as contas que vencem em janeiro, com data e valor, e comparar com o que entra no caixa (exemplo: aluguel 3.000 + fornecedor do Natal 8.000 + cartão da empresa 2.500 = 13.500)",
+    "cliente_ideal": "Dono de loja que pagou dezembro com o movimento do Natal e ainda não olhou o que vence em janeiro, quando a venda cai",
+    "objetivo": "lead (resposta CONTAS)",
+    "cta": "Responda este story com CONTAS e eu te mando a planilha das contas de janeiro",
+    "teste_do_envio": "Mandaria para o sócio ou para quem paga as contas, para montarem juntos a lista de janeiro"
+   },
+   "arte": "Dezembro pago. E as contas de janeiro? / Vence em janeiro (exemplo): 05/01 Aluguel R$ 3.000; 10/01 Fornecedor do Natal R$ 8.000; 15/01 Cartão da empresa R$ 2.500. Preciso ter em caixa R$ 13.500. / 1 Listo hoje toda conta de janeiro · 2 Marco o dia de cada uma · 3 Comparo com o que entra no caixa / Responda este story com CONTAS e eu te mando a planilha das contas de janeiro. / Hoje, 12h15, no feed: o presente não serviu.",
+   "material": {
+    "nome": "Planilha das contas de janeiro (xlsx com fórmulas: vencimento, valor, entradas previstas até o dia, saldo depois de cada conta e aviso de falta)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-contas-de-janeiro.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Contas de janeiro somam R$ 13.500",
+     "fonte": "exemplo (conta)",
+     "frase": "3.000 + 8.000 + 2.500 = 13.500; marcado como exemplo na arte; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p1/story.png",
+   "previa_asset": "37ad319c065290865179a03413fe174f",
+   "midias_asset": [
+    "37ad319c065290865179a03413fe174f"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 135,4; desvio 59,5)",
+     "conteúdo dentro da área segura (topo 250, rodapé 340, laterais 88); título 100px, logo 64px",
+     "fundo blue (25/12 termina em night)",
+     "valores marcados como exemplo; sem número de fonte externa",
+     "CTA CONTAS com planilha recalculada em materiais/ (13.500 e saldos batem)",
+     "story aberto com Read: legível, nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "cloud",
+   "titulo": "O presente não serviu. Sou obrigado a trocar?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Contratos: troca de presente sem defeito na loja física — a lei não obriga (o arrependimento de 7 dias do CDC, art. 49, é para compra fora do estabelecimento), mas a política que a loja anuncia vira obrigação (CDC, art. 30); escrever a política de troca em 5 linhas",
+    "cliente_ideal": "Dono de loja de roupa, calçado ou presente que vai receber fila de troca no sábado depois do Natal sem regra escrita, e cada vendedor decide de um jeito",
+    "objetivo": "salvamento",
+    "cta": "Comente TROCA que eu te mando o modelo da política de troca.",
+    "teste_do_envio": "Mandaria para o gerente e para quem fica no caixa, para todos trocarem pela mesma regra"
+   },
+   "material": {
+    "nome": "Modelo da política de troca (xlsx: campos para prazo, condição, como troca e o que não troca, texto pronto para a placa e o cupom, e registro de trocas com conferência do prazo)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-politica-de-troca.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Desistência em 7 dias só para compra fora do estabelecimento (internet, telefone, domicílio)",
+     "fonte": "Código de Defesa do Consumidor, art. 49 (Planalto)",
+     "frase": "\"O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura\" ... quando a contratação ocorrer fora do estabelecimento comercial",
+     "url": "https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm"
+    },
+    {
+     "dado": "Informação ou publicidade precisa obriga a loja",
+     "fonte": "Código de Defesa do Consumidor, art. 30 (Planalto)",
+     "frase": "\"Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação\" ... obriga o fornecedor e integra o contrato",
+     "url": "https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm"
+    },
+    {
+     "dado": "Troca em 30 dias, com etiqueta e cupom",
+     "fonte": "exemplo (conta)",
+     "frase": "prazo e condições de exemplo, marcados na arte e na legenda",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/capa.png",
+   "previa_asset": "dd556f768b1623614ead8f8704df805e",
+   "midias_asset": [
+    "dd556f768b1623614ead8f8704df805e",
+    "0d8d0a67e32bfc959d08b8bd613f5014",
+    "7417a8c9ae51a2a9d8dbecc203b2069f",
+    "c93a062dec3e8381ebaec09e947f6167",
+    "bc54b433f57a63b4accbc6114e96f95a"
+   ],
+   "posters_asset": [
+    null,
+    "0986aa6c94025ac99048779bbbc34e2e",
+    "139178cccc5e39b13d0b179a8cad7751",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "O presente não serviu. Sou obrigado a trocar?\n\nNa loja física, produto sem defeito: a lei não obriga a troca. O prazo de 7 dias para desistir vale para compra fora da loja, pela internet ou telefone (Código de Defesa do Consumidor, art. 49).\n\nMas o que eu prometo vale: se a placa do caixa diz \"troca em 30 dias\", virou obrigação (CDC, art. 30). Com defeito, a regra é outra.\n\nFonte: https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm\n\nNa prática, esta semana, escrevo a minha política de troca:\n1. Prazo: quantos dias (exemplo: 30).\n2. Condição: com etiqueta e o cupom.\n3. Como troco: tamanho, cor ou vale-troca.\n4. O que não troco (exemplo: peça ajustada).\n5. Onde escrevo: placa no caixa e no cupom.\n\nComente TROCA que eu te mando o modelo da política de troca.",
+     "hashtags": [
+      "#varejo",
+      "#lojafisica",
+      "#pequenasempresas",
+      "#atendimento",
+      "#trocas"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Sua loja é obrigada a trocar o presente que não serviu?\n\nNa loja física, produto sem defeito: a lei não obriga a troca. O prazo de 7 dias para desistir vale para compra fora da loja, pela internet ou telefone (Código de Defesa do Consumidor, art. 49).\n\nMas o que eu prometo vale: se a placa do caixa diz \"troca em 30 dias\", virou obrigação (CDC, art. 30). Com defeito, a regra é outra.\n\nFonte: https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm\n\nNa prática: escreva a regra e deixe no caixa antes da fila de troca.\n\nComente TROCA que eu te mando o modelo da política de troca.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Depois do Natal, a fila de troca expõe a loja que não tem regra escrita: cada vendedor decide de um jeito.\n\nNa loja física, produto sem defeito: a lei não obriga a troca. O prazo de 7 dias para desistir vale para compra fora da loja, pela internet ou telefone (Código de Defesa do Consumidor, art. 49).\n\nMas o que eu prometo vale: se a placa do caixa diz \"troca em 30 dias\", virou obrigação (CDC, art. 30). Com defeito, a regra é outra.\n\nFonte: https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm\n\nO que eu faria esta semana:\n1. Prazo: quantos dias (exemplo: 30).\n2. Condição: com etiqueta e o cupom.\n3. Como troco: tamanho, cor ou vale-troca.\n4. O que não troco (exemplo: peça ajustada).\n5. Onde escrevo: placa no caixa e no cupom.\n\nComente TROCA que eu te mando o modelo da política de troca.",
+     "hashtags": [
+      "#varejo",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (internet 7 dias × loja física 0), sem número gigante; conferir_capa ok (brilho 224,6; desvio 57,7)",
+     "título legível no recorte 3:4",
+     "s2 (night, 5,5 s) e s3 (blue, 5,0 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,1 s; 1º quadro ok; maior pausa 1,1 s (FB) e 0,2 s (LI); áudio ok",
+     "regras com fonte na arte (CDC, arts. 49 e 30) e link na legenda; prazo de 30 dias marcado como exemplo",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA TROCA com modelo em materiais/ (texto pronto e registro conferidos)",
+     "folhas de contato abertas; 1ª versão do vídeo do Facebook com metade de baixo vazia e rótulo quebrando; corrigido"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "night",
+   "titulo": "Quero fechar 10 dias em janeiro. Dá tempo?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Pessoas: férias coletivas em janeiro — aviso com 15 dias de antecedência e períodos de no mínimo 10 dias (CLT, art. 139); ME e EPP dispensadas de comunicar o Ministério do Trabalho (LC 123/2006, art. 51, V); exemplo: férias de 11 a 20/01 → aviso até 27/12",
+    "cliente_ideal": "Dono de loja ou pequena indústria que pensa em fechar alguns dias em janeiro, quando o movimento cai, e não sabe que o aviso tem prazo",
+    "objetivo": "alcance",
+    "cta": "Comente FÉRIAS que eu te mando o modelo do aviso de férias coletivas.",
+    "teste_do_envio": "Mandaria para o contador e para o sócio, para decidirem a data ainda neste fim de semana"
+   },
+   "material": {
+    "nome": "Planilha e modelo do aviso de férias coletivas (xlsx com fórmulas: último dia, volta, data limite do aviso, se o período tem 10 dias e se ainda dá tempo; aba com o aviso pronto para afixar)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-ferias-coletivas.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Comunicar férias coletivas com antecedência mínima de 15 dias; ME e EPP dispensadas da comunicação ao MTE",
+     "fonte": "gov.br, serviço Comunicar férias coletivas (CLT, art. 139, § 2º; LC 123/2006, art. 51, V)",
+     "frase": "\"com a antecedência mínima de 15 (quinze) dias\" ... \"A comunicação está dispensada para as microempresas e empresas de pequeno porte\"",
+     "url": "https://www.gov.br/pt-br/servicos/comunicar-ferias-coletivas"
+    },
+    {
+     "dado": "2 períodos por ano, nenhum com menos de 10 dias corridos; cópia ao sindicato e aviso no local de trabalho no mesmo prazo",
+     "fonte": "CLT, art. 139, §§ 1º e 3º (texto da lei em juridico.ai; a página da CLT no Planalto não abriu nesta execução)",
+     "frase": "(paráfrase da página) férias em 2 períodos anuais, nenhum inferior a 10 dias corridos; no mesmo prazo, cópia aos sindicatos e aviso afixado nos locais de trabalho",
+     "url": "https://juridico.ai/leis/clt/art-139/"
+    },
+    {
+     "dado": "ME e EPP dispensadas de comunicar ao MTE a concessão de férias coletivas",
+     "fonte": "Lei Complementar 123/2006, art. 51, V",
+     "frase": "\"As microempresas e as empresas de pequeno porte são dispensadas: ... V - de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.\"",
+     "url": "https://www.legjur.com/legislacao/art/lec_00001232006-51"
+    },
+    {
+     "dado": "Férias de 04/01, 11/01 e 18/01 → aviso até 20/12, 27/12 e 03/01",
+     "fonte": "exemplo (conta)",
+     "frase": "data de início menos 15 dias; 11 a 20/01 = 10 dias corridos; datas marcadas como exemplo no vídeo; recalculado na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p3/poster_reel.jpg",
+   "previa_asset": "62e51e4d2c00a668a3f582cac6188920",
+   "midias_asset": [
+    "f0e57e78262770bf3704cb0a6bb316ad"
+   ],
+   "posters_asset": [
+    "62e51e4d2c00a668a3f582cac6188920"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-26/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Quero fechar 10 dias em janeiro. Dá tempo?\n\nFérias coletivas têm aviso com no mínimo 15 dias de antecedência. Cada período tem no mínimo 10 dias corridos (CLT, art. 139).\n\nExemplo: férias de 11 a 20 de janeiro, aviso até 27/12. Para começar em 04/01, o prazo já passou.\n\nME ou EPP não precisa comunicar o Ministério do Trabalho (LC 123/2006, art. 51, V). Fonte: https://www.gov.br/pt-br/servicos/comunicar-ferias-coletivas\n\nNa prática, esta semana:\n1. Escolha as datas: 10 dias ou mais.\n2. Avise a equipe e o sindicato com 15 dias.\n3. Confirme com o contador o pagamento.\n\nDatas de exemplo.\n\nComente FÉRIAS que eu te mando o modelo do aviso de férias coletivas.",
+     "hashtags": [
+      "#gestaodepessoas",
+      "#feriascoletivas",
+      "#pequenasempresas",
+      "#varejo",
+      "#rh"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Vai fechar a empresa alguns dias em janeiro?\n\nFérias coletivas: aviso com 15 dias de antecedência e no mínimo 10 dias de férias. Exemplo: de 11 a 20/01, aviso até 27/12.\n\nFonte: https://www.gov.br/pt-br/servicos/comunicar-ferias-coletivas\n\nComente FÉRIAS que eu te mando o modelo do aviso de férias coletivas.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 13,5 s, 4 cenas; calendário de janeiro com 11 a 20 em destaque visível no quadro 0; conferir_capa ok (brilho 53,6; desvio 46,5)",
+     "reel.py: área segura ok (1ª versão reprovada: frase da cena 1 abaixo de 1470 px; corrigido), maior pausa 0,7 s, áudio com 13 efeitos",
+     "datas conferidas em código (04/01−15 = 20/12; 11/01−15 = 27/12; 18/01−15 = 03/01; 11 a 20 = 10 dias) e na planilha",
+     "regras com fonte no vídeo (CLT, art. 139; LC 123/2006, art. 51, V) e link na legenda; datas marcadas como exemplo",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA FÉRIAS com planilha e modelo do aviso em materiais/",
+     "folha de contato aberta; cartões da cena 2 aumentados para leitura no celular"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

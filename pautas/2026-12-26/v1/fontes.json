@@ -1,0 +1,56 @@
+{
+ "p1": [
+  {
+   "dado": "Contas de janeiro somam R$ 13.500",
+   "fonte": "exemplo (conta)",
+   "frase": "3.000 + 8.000 + 2.500 = 13.500; marcado como exemplo na arte; recalculado na planilha",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Desistência em 7 dias só para compra fora do estabelecimento (internet, telefone, domicílio)",
+   "fonte": "Código de Defesa do Consumidor, art. 49 (Planalto)",
+   "frase": "\"O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura\" ... quando a contratação ocorrer fora do estabelecimento comercial",
+   "url": "https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm"
+  },
+  {
+   "dado": "Informação ou publicidade precisa obriga a loja",
+   "fonte": "Código de Defesa do Consumidor, art. 30 (Planalto)",
+   "frase": "\"Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação\" ... obriga o fornecedor e integra o contrato",
+   "url": "https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm"
+  },
+  {
+   "dado": "Troca em 30 dias, com etiqueta e cupom",
+   "fonte": "exemplo (conta)",
+   "frase": "prazo e condições de exemplo, marcados na arte e na legenda",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Comunicar férias coletivas com antecedência mínima de 15 dias; ME e EPP dispensadas da comunicação ao MTE",
+   "fonte": "gov.br, serviço Comunicar férias coletivas (CLT, art. 139, § 2º; LC 123/2006, art. 51, V)",
+   "frase": "\"com a antecedência mínima de 15 (quinze) dias\" ... \"A comunicação está dispensada para as microempresas e empresas de pequeno porte\"",
+   "url": "https://www.gov.br/pt-br/servicos/comunicar-ferias-coletivas"
+  },
+  {
+   "dado": "2 períodos por ano, nenhum com menos de 10 dias corridos; cópia ao sindicato e aviso no local de trabalho no mesmo prazo",
+   "fonte": "CLT, art. 139, §§ 1º e 3º (texto da lei em juridico.ai; a página da CLT no Planalto não abriu nesta execução)",
+   "frase": "(paráfrase da página) férias em 2 períodos anuais, nenhum inferior a 10 dias corridos; no mesmo prazo, cópia aos sindicatos e aviso afixado nos locais de trabalho",
+   "url": "https://juridico.ai/leis/clt/art-139/"
+  },
+  {
+   "dado": "ME e EPP dispensadas de comunicar ao MTE a concessão de férias coletivas",
+   "fonte": "Lei Complementar 123/2006, art. 51, V",
+   "frase": "\"As microempresas e as empresas de pequeno porte são dispensadas: ... V - de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.\"",
+   "url": "https://www.legjur.com/legislacao/art/lec_00001232006-51"
+  },
+  {
+   "dado": "Férias de 04/01, 11/01 e 18/01 → aviso até 20/12, 27/12 e 03/01",
+   "fonte": "exemplo (conta)",
+   "frase": "data de início menos 15 dias; 11 a 20/01 = 10 dias corridos; datas marcadas como exemplo no vídeo; recalculado na planilha",
+   "url": null
+  }
+ ]
+}
