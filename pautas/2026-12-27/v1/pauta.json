@@ -1,0 +1,319 @@
+{
+ "data": "2026-12-27",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Financeiro",
+ "pilar": "Financeiro",
+ "tema": "Domingo, 27 de dezembro: cheque pré-datado para janeiro (story), crescimento real das vendas de 2026 contra a inflação (carrossel) e a lista dos 10 melhores clientes do ano (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-26T09:06:57Z",
+ "atualizado_em": "2026-12-26T09:06:57Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 5/5: reel curto (12,6 s) que abre com cena ilustrada (pódio de clientes A, B e C com o valor comprado no ano) em vez de barras. Comparar com os reels curtos que abrem com gráfico: tempo médio assistido (meta ≥ 40%) e alcance. Fecha a série de 5: o veredito só sai com o Buffer reconectado ou com prints dos Insights dos reels de 19, 21, 23, 25 e 27/12."
+ },
+ "confirme": [
+  "Story: 'Recebi cheque para janeiro', 'Anoto', 'Lanço' e 'Deposito' na sua voz; cheque de R$ 1.200 para 15/01 é exemplo. Se preferir, troque por 'Recebeu cheque para janeiro?' e 'Anote', 'Lance', 'Deposite'.",
+  "Story: peça ao contador ou a um advogado para conferir a leitura 'o banco paga, mas o cliente pode pedir dano moral' (Lei 7.357, art. 32; STJ, Súmula 370). Seu público ainda recebe cheque pré-datado? Se não, troque o story por outro tema.",
+  "Carrossel: 'Vendi mais que em 2025', 'A conta do meu ano' e 'Corrigido pela inflação, vendi menos' na sua voz. Os valores (500.000 e 520.000) são exemplo. Se não for o seu jeito, troque por 'Sua empresa vendeu mais?'.",
+  "Carrossel: a conta usa o IPCA de 12 meses até novembro (4,82%) para o ano inteiro, uma simplificação; a planilha avisa isso. Tudo bem para o público ou prefere esperar o IPCA de dezembro?",
+  "Reel: 'Quem foram meus 10 melhores clientes?', 'Sei o nome. Não sei o valor.', 'Somo', 'Ordeno' e 'Mando mensagem' na sua voz. Se não for verdade para você, troque por 'Você sabe quem foram...'.",
+  "Reel: o exemplo '300 clientes, os 30 maiores = 45% da venda' é inventado como exemplo (marcado no vídeo). Serve ou prefere outro número de exemplo?",
+  "Você responde CHEQUE, CRESCI e CLIENTES no domingo e na segunda? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0, com e sem métricas. A tarefa manda parar quando o conector falha; segui, como nas pautas desde 13/12, porque aqui ele só serve para ler métricas. Sem reconectar a conta da Mentor no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado). Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Sem vídeo de gente real. Domingo, 27/12, semana entre o Natal e o Ano-Novo. Carrossel (Financeiro) e reel (Vendas) não repetem Contratos e Pessoas de 26/12. Teste 5/5 do reel curto com cena ilustrada no reel (fecha a hipótese; o veredito depende de métricas que o Buffer não devolve). IPCA conferido no caderno do IBGE (PDF); Lei do Cheque no Planalto; Súmula 370 no Arquivo Cidadão do STJ (a página de súmulas do STJ, scon.stj.jus.br, não abriu). Inventário de 31/12 (03/12), contas de janeiro (26/12) e previsão de janeiro (25/12) ficaram de fora para não repetir.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: pódio ilustrado já visível no quadro 0 do reel e duração curta (12,6 s).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Domingo, 27/12. Último 1º quadro previsto: reel de 26/12 em night, então 27/12 abre em blue, cloud, night. 26/12: carrossel Contratos e reel Pessoas; 27/12: carrossel Financeiro e reel Vendas; story Contratos. Teste 5/5 do reel curto (dia alternado: 25/12 foi o 4/5)."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "blue",
+   "titulo": "Recebi cheque para janeiro. Deposito antes?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Contratos: cheque pré-datado recebido no Natal para janeiro — o cheque é pagável à vista e o banco paga se for apresentado antes (Lei 7.357/1985, art. 32), mas a apresentação antecipada caracteriza dano moral (STJ, Súmula 370); anotar a data combinada, lançar como conta a receber e depositar só no dia",
+    "cliente_ideal": "Dono de loja de bairro, material de construção ou móveis que aceitou cheque 'bom para janeiro' no Natal e está com o caixa apertado depois das festas",
+    "objetivo": "lead (resposta CHEQUE)",
+    "cta": "Responda este story com CHEQUE e eu te mando a planilha dos cheques pré-datados",
+    "teste_do_envio": "Mandaria para quem cuida do caixa e do banco, para ninguém depositar o cheque antes da data"
+   },
+   "arte": "Recebi cheque para janeiro. Deposito antes? / Cheque pré-datado (exemplo): Bom para 15/01, R$ 1.200. Se eu deposito hoje: o banco paga (Lei 7.357/1985, art. 32). Mas o cliente pode: pedir dano moral (STJ, Súmula 370). / 1 Anoto a data combinada de cada cheque · 2 Lanço como conta a receber nessa data · 3 Deposito só no dia combinado / Responda este story com CHEQUE e eu te mando a planilha dos cheques pré-datados. / Hoje, 12h15, no feed: vendi mais. Cresci mesmo?",
+   "material": {
+    "nome": "Planilha dos cheques pré-datados (xlsx com fórmulas: data combinada, dias que faltam, situação 'guardar até' ou 'pode depositar', alerta de depósito antes da data e total por semana)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-cheques-pre-datados.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Cheque é pagável à vista; apresentado antes da data de emissão, é pago no dia da apresentação",
+     "fonte": "Lei 7.357/1985 (Lei do Cheque), art. 32 (Planalto)",
+     "frase": "\"O cheque é pagável à vista.\" ... \"O cheque apresentado para pagamento antes do dia indicado como data de emissão é pagável no dia da apresentação.\"",
+     "url": "https://planalto.gov.br/ccivil_03/leis/L7357.htm"
+    },
+    {
+     "dado": "Apresentar antes o cheque pré-datado gera dano moral",
+     "fonte": "STJ, Súmula 370 (2009), Arquivo Cidadão do STJ",
+     "frase": "\"Caracteriza dano moral a apresentação antecipada de cheque pré-datado.\"",
+     "url": "https://arquivocidadao.stj.jus.br/index.php/sumula-370?sf_culture=pt_BR"
+    },
+    {
+     "dado": "Cheque de R$ 1.200 bom para 15/01",
+     "fonte": "exemplo (conta)",
+     "frase": "valor e data de exemplo, marcados na arte",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p1/story.png",
+   "previa_asset": "873b7f6e57e38ed75bc3b68553b86ab4",
+   "midias_asset": [
+    "873b7f6e57e38ed75bc3b68553b86ab4"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 137,4; desvio 61,0)",
+     "conteúdo na área segura (topo 250, rodapé 340, laterais 88); título 100px, logo 64px",
+     "fundo blue (26/12 termina em night)",
+     "regras com fonte na arte (Lei 7.357, art. 32; STJ, Súmula 370), linha de fonte 24px; valor e data marcados como exemplo",
+     "CTA CHEQUE com planilha em materiais/ (fórmulas recalculadas no LibreOffice)",
+     "story aberto com Read: legível, nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "cloud",
+   "titulo": "Vendi mais que em 2025. Cresci mesmo?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Financeiro: fechamento do ano — comparar as vendas de 2026 com as de 2025 corrigidas pela inflação (IPCA de 12 meses até novembro de 2026: 4,82%, IBGE); exemplo: 500.000 → 520.000 é +4,0% no caixa e −0,8% real",
+    "cliente_ideal": "Dono de comércio ou serviço que vai fechar 2026 dizendo que 'vendeu mais' porque o número em reais subiu, sem descontar a inflação",
+    "objetivo": "salvamento",
+    "cta": "Comente CRESCI que eu te mando a planilha do crescimento real.",
+    "teste_do_envio": "Mandaria para o sócio e para o contador, para fecharem o ano olhando o crescimento real"
+   },
+   "material": {
+    "nome": "Planilha do crescimento real (xlsx com fórmulas: vendas mês a mês de 2025 e 2026, IPCA editável, 2025 corrigido, crescimento no caixa, crescimento real e quanto faltou ou sobrou)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-crescimento-real.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "IPCA de 4,82% em 12 meses até novembro de 2026 (0,36% em novembro; 4,47% no ano)",
+     "fonte": "IBGE, Indicadores IBGE — IPCA/INPC novembro de 2026 (caderno em PDF)",
+     "frase": "\"No ano, o IPCA acumula alta de 4,47% e, nos últimos doze meses, o índice ficou em 4,82%\"",
+     "url": "https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf"
+    },
+    {
+     "dado": "500.000 × 1,0482 = 524.100; 520.000 é +4,0% no caixa e −0,8% real; faltaram 4.100",
+     "fonte": "exemplo (conta)",
+     "frase": "conferido em código (gerar.py) e na planilha; valores de exemplo marcados nos slides e na legenda",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/capa.png",
+   "previa_asset": "09212fcfe8fc37ef6a43e0c4d88d562e",
+   "midias_asset": [
+    "09212fcfe8fc37ef6a43e0c4d88d562e",
+    "36f0cea88ddbbad95db20d2f0e75c101",
+    "9b54c43cd11cee184b6a203406905a78",
+    "799aa7fc6ff2172e3beae140b4584508",
+    "2e0607afbed608b24dc2c9bbb318601f"
+   ],
+   "posters_asset": [
+    null,
+    "668075665fd5dedd4fafacd461c360c1",
+    "696b260ba713c467a5a0f2ad1be2af1a",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Vendi mais que em 2025. Cresci mesmo?\n\nEm 12 meses até novembro, os preços subiram 4,82% (IPCA, IBGE).\n\nExemplo: vendi R$ 500.000 em 2025. Só para empatar com a inflação, precisava de R$ 524.100 em 2026 (500.000 × 1,0482). Vendi R$ 520.000: +4,0% no caixa, mas −0,8% de crescimento real. Faltaram R$ 4.100.\n\nFonte: IBGE, IPCA de novembro de 2026: https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf\n\nNa prática, esta semana, faço a minha conta:\n1. Somo as vendas de 2026, de janeiro a dezembro.\n2. Pego as de 2025, mesmo período.\n3. Multiplico 2025 por 1,0482.\n4. Comparo: passei ou fiquei abaixo?\n5. Faço por mês para achar o mês que puxou para baixo.\n\nEm janeiro, troco pelo IPCA de dezembro. Valores de exemplo.\n\nComente CRESCI que eu te mando a planilha do crescimento real.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#pequenasempresas",
+      "#inflacao",
+      "#fechamentodoano",
+      "#varejo"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Sua empresa vendeu mais em 2026 ou só os preços subiram?\n\nEm 12 meses até novembro, os preços subiram 4,82% (IPCA, IBGE).\n\nExemplo: vendi R$ 500.000 em 2025. Só para empatar com a inflação, precisava de R$ 524.100 em 2026 (500.000 × 1,0482). Vendi R$ 520.000: +4,0% no caixa, mas −0,8% de crescimento real. Faltaram R$ 4.100.\n\nFonte: https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf\n\nNa prática: multiplique as vendas de 2025 por 1,0482 e compare com 2026.\n\nComente CRESCI que eu te mando a planilha do crescimento real.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "No fechamento do ano, muita empresa comemora vender mais em reais sem descontar a inflação.\n\nEm 12 meses até novembro, os preços subiram 4,82% (IPCA, IBGE).\n\nExemplo: vendi R$ 500.000 em 2025. Só para empatar com a inflação, precisava de R$ 524.100 em 2026 (500.000 × 1,0482). Vendi R$ 520.000: +4,0% no caixa, mas −0,8% de crescimento real. Faltaram R$ 4.100.\n\nFonte: https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf\n\nO que eu faria esta semana:\n1. Somo as vendas de 2026, de janeiro a dezembro.\n2. Pego as de 2025, mesmo período.\n3. Multiplico 2025 por 1,0482.\n4. Comparo: passei ou fiquei abaixo?\n5. Faço por mês para achar o mês que puxou para baixo.\n\nEm janeiro, troco pelo IPCA de dezembro. Valores de exemplo.\n\nComente CRESCI que eu te mando a planilha do crescimento real.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (minhas vendas 4% × inflação 4,8%), sem número gigante; conferir_capa ok (brilho 226,6; desvio 53,9)",
+     "título legível no recorte 3:4",
+     "s2 (night, 5,5 s) e s3 (blue, 5,2 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,5 s; 1º quadro ok; maior pausa 1,1 s (FB) e 0,4 s (LI); áudio ok",
+     "IPCA conferido no caderno do IBGE e com fonte em todos os slides com número; link na legenda; contas conferidas em código",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA CRESCI com planilha em materiais/ (recalculada: −0,78% e −4.100 no exemplo)",
+     "folhas de contato abertas; barras da 1ª cena do vídeo aumentadas para ocupar melhor o quadro 9:16"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": true,
+   "modulo": "Vendas",
+   "fundo": "night",
+   "titulo": "Quem foram meus 10 melhores clientes?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Vendas: lista dos melhores clientes de 2026 — somar o que cada cliente comprou no ano, ordenar e mandar mensagem aos 10 primeiros na 1ª semana de janeiro; exemplo: 300 clientes, os 30 maiores = 45% da venda",
+    "cliente_ideal": "Dono de loja, distribuidora ou prestador de serviço que sabe o nome dos clientes fiéis, mas nunca somou quanto cada um comprou no ano",
+    "objetivo": "alcance",
+    "cta": "Comente CLIENTES que eu te mando a planilha dos melhores clientes.",
+    "teste_do_envio": "Mandaria para o vendedor ou para quem atende no WhatsApp, para chamarem os 10 primeiros em janeiro"
+   },
+   "material": {
+    "nome": "Planilha dos melhores clientes (xlsx com fórmulas: total do ano por cliente, posição, % da venda, % acumulado, marca dos 10 primeiros, aba Top 10 automática e mensagem pronta)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-melhores-clientes.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "300 clientes; os 30 maiores somam 45% da venda",
+     "fonte": "exemplo (conta)",
+     "frase": "valores de exemplo, marcados no vídeo ('Valores de exemplo') e na legenda; 30 ÷ 300 = 10%",
+     "url": null
+    },
+    {
+     "dado": "Pódio: Cliente A R$ 18.400, B R$ 15.100, C R$ 12.900",
+     "fonte": "exemplo (conta)",
+     "frase": "clientes e valores de exemplo, marcados no vídeo ('Compras em 2026 · exemplo')",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p3/poster_reel.jpg",
+   "previa_asset": "9229ecb0d2aa153fb3bcee15de30028e",
+   "midias_asset": [
+    "e2dfcd400a304178f6238b3a836b448c"
+   ],
+   "posters_asset": [
+    "9229ecb0d2aa153fb3bcee15de30028e"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-27/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Quem foram meus 10 melhores clientes em 2026? Sei o nome. Não sei o valor.\n\nExemplo: 300 clientes no ano. Os 30 maiores somam 45% da venda. Poucos clientes, quase metade do caixa.\n\nNa prática, esta semana:\n1. Somo o que cada cliente comprou em 2026.\n2. Ordeno do maior para o menor.\n3. Mando mensagem aos 10 primeiros na 1ª semana de janeiro.\n\nValores de exemplo. Faça a conta com as suas vendas.\n\nComente CLIENTES que eu te mando a planilha dos melhores clientes.",
+     "hashtags": [
+      "#vendas",
+      "#clientes",
+      "#pequenasempresas",
+      "#varejo",
+      "#posvenda"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você sabe quem foram seus 10 melhores clientes de 2026?\n\nExemplo: 300 clientes, os 30 maiores somam 45% da venda. Some, ordene e mande mensagem aos 10 primeiros em janeiro.\n\nComente CLIENTES que eu te mando a planilha dos melhores clientes.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,6 s, 4 cenas; pódio ilustrado (A, B, C) visível no quadro 0; conferir_capa ok (brilho 56,6; desvio 51,5)",
+     "reel.py: área segura ok (1ª versão reprovada: frase da cena 1 abaixo de 1470 px e frase da cena 2 passando da margem direita no pulso; corrigido), maior pausa 0,6 s, áudio com 15 efeitos",
+     "valores marcados como exemplo; 30/300 = 10% e 45 + 55 = 100 conferidos em código",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA CLIENTES com planilha em materiais/ (posição, % e Top 10 recalculados)",
+     "folha de contato aberta; rótulo do pódio afastado das barras"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

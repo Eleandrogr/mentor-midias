@@ -1,0 +1,50 @@
+{
+ "p1": [
+  {
+   "dado": "Cheque é pagável à vista; apresentado antes da data de emissão, é pago no dia da apresentação",
+   "fonte": "Lei 7.357/1985 (Lei do Cheque), art. 32 (Planalto)",
+   "frase": "\"O cheque é pagável à vista.\" ... \"O cheque apresentado para pagamento antes do dia indicado como data de emissão é pagável no dia da apresentação.\"",
+   "url": "https://planalto.gov.br/ccivil_03/leis/L7357.htm"
+  },
+  {
+   "dado": "Apresentar antes o cheque pré-datado gera dano moral",
+   "fonte": "STJ, Súmula 370 (2009), Arquivo Cidadão do STJ",
+   "frase": "\"Caracteriza dano moral a apresentação antecipada de cheque pré-datado.\"",
+   "url": "https://arquivocidadao.stj.jus.br/index.php/sumula-370?sf_culture=pt_BR"
+  },
+  {
+   "dado": "Cheque de R$ 1.200 bom para 15/01",
+   "fonte": "exemplo (conta)",
+   "frase": "valor e data de exemplo, marcados na arte",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "IPCA de 4,82% em 12 meses até novembro de 2026 (0,36% em novembro; 4,47% no ano)",
+   "fonte": "IBGE, Indicadores IBGE — IPCA/INPC novembro de 2026 (caderno em PDF)",
+   "frase": "\"No ano, o IPCA acumula alta de 4,47% e, nos últimos doze meses, o índice ficou em 4,82%\"",
+   "url": "https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf"
+  },
+  {
+   "dado": "500.000 × 1,0482 = 524.100; 520.000 é +4,0% no caixa e −0,8% real; faltaram 4.100",
+   "fonte": "exemplo (conta)",
+   "frase": "conferido em código (gerar.py) e na planilha; valores de exemplo marcados nos slides e na legenda",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "300 clientes; os 30 maiores somam 45% da venda",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados no vídeo ('Valores de exemplo') e na legenda; 30 ÷ 300 = 10%",
+   "url": null
+  },
+  {
+   "dado": "Pódio: Cliente A R$ 18.400, B R$ 15.100, C R$ 12.900",
+   "fonte": "exemplo (conta)",
+   "frase": "clientes e valores de exemplo, marcados no vídeo ('Compras em 2026 · exemplo')",
+   "url": null
+  }
+ ]
+}

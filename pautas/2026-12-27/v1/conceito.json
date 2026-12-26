@@ -1,0 +1,40 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + regra em duas linhas",
+   "ousada": "cheque desenhado com a data 'bom para 15/01' e as duas consequências lado a lado",
+   "estranha": "calendário com o cheque 'pulando' a data",
+   "escolhida": "ousada",
+   "por_que": "o cheque com a data mostra a tensão em 1 segundo; a estranha não cabe num story estático"
+  },
+  "quebra_de_padrao": "contorno de cheque gigante sangrando pela direita",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "tabela 2025 × 2026",
+   "ousada": "barras vendas × inflação, com a inflação ganhando, e o '4,82%' gigante sangrando no s2",
+   "estranha": "nota de R$ 100 encolhendo para R$ 95,40",
+   "escolhida": "ousada",
+   "por_que": "o gráfico mostra a conclusão sem conta; a estranha confunde poder de compra com vendas"
+  },
+  "quebra_de_padrao": "'4,82%' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3580
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "barras 10% dos clientes × 45% da venda",
+   "ousada": "pódio de clientes A, B e C com o valor do ano no quadro 0",
+   "estranha": "agenda do celular rolando até achar o melhor cliente",
+   "escolhida": "ousada",
+   "por_que": "teste 5/5 pede cena ilustrada no quadro 0; a estranha depende de print de celular que não temos"
+  },
+  "quebra_de_padrao": "'10%' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3581
+ }
+]
