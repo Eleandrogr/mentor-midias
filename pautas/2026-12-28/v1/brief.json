@@ -1,0 +1,37 @@
+{
+ "contexto": "Segunda, 28/12. Último 1º quadro previsto: reel de 27/12 em night, então 28/12 abre em blue, cloud, night. 27/12: carrossel Financeiro e reel Vendas; 28/12: carrossel Pessoas e reel Estoque; story Vendas. Sem teste (27/12 fechou o 5/5).",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Vendas: orçamentos de dezembro sem resposta — listar quem não respondeu, mandar uma mensagem até sexta e anotar o motivo de quem disse não; exemplo: 30 enviados, 12 fecharam, 18 sem resposta",
+  "cliente_ideal": "Dono de prestadora de serviço, marcenaria, gráfica ou distribuidora que mandou orçamento pelo WhatsApp em dezembro e não acompanhou quem sumiu",
+  "objetivo": "lead (resposta ORÇAMENTO)",
+  "cta": "Responda este story com ORÇAMENTO e eu te mando a planilha dos orçamentos em aberto",
+  "teste_do_envio": "Mandaria para o vendedor ou para quem atende o WhatsApp, para chamarem os orçamentos parados nesta semana"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: salário mínimo de 2027 — R$ 1.743 a partir de 1º/01/2027 (Decreto nº 13.219/2026), contra R$ 1.621 em 2026 (Decreto nº 12.797/2025): +R$ 122 (7,53%); ajustar a folha de janeiro, conferir o piso da categoria e separar a diferença; exemplo com 3 pessoas: +R$ 366 por mês",
+  "cliente_ideal": "Dono de comércio, clínica ou pequena indústria com funcionários no mínimo ou perto dele, que fecha a folha sozinho ou só manda os dados ao contador",
+  "objetivo": "salvamento",
+  "cta": "Comente MÍNIMO que eu te mando a planilha da folha com o mínimo de 2027.",
+  "teste_do_envio": "Mandaria para o contador e para quem cuida do RH, para a folha de janeiro já sair com o valor novo"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: compra de janeiro feita pela venda do janeiro passado, não pela de dezembro; exemplo: vendi 200 em dezembro e 90 no janeiro passado, tenho 30 — comprar 200 deixaria 110 parados; compro 60",
+  "cliente_ideal": "Dono de loja ou distribuidora que vai repor o estoque na última semana do ano olhando o que vendeu no Natal",
+  "objetivo": "alcance",
+  "cta": "Comente COMPRA que eu te mando a planilha da compra de janeiro.",
+  "teste_do_envio": "Mandaria para o comprador ou para o sócio que faz os pedidos ao fornecedor, antes do pedido de janeiro"
+ }
+}

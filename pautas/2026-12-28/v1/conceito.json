@@ -1,0 +1,40 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 passos",
+   "ousada": "quadro dos orçamentos com '18 sem resposta' em destaque",
+   "estranha": "conversa de WhatsApp com 'visto' e sem resposta",
+   "escolhida": "ousada",
+   "por_que": "o quadro mostra o tamanho do problema em 1 segundo; a estranha pede print de celular"
+  },
+  "quebra_de_padrao": "contorno de folha de orçamento sangrando pela direita",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "tabela 2026 × 2027",
+   "ousada": "barras do mínimo 2026 × 2027 e '+122' gigante sangrando no s2",
+   "estranha": "holerite com a linha do salário riscada",
+   "escolhida": "ousada",
+   "por_que": "barras do zero mostram que a alta é pequena por pessoa, e a conta da folha mostra que pesa no total"
+  },
+  "quebra_de_padrao": "'+122' gigante sangrando no s2",
+  "fundo_inicial": "cloud",
+  "semente_trilha": 3582
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "conta 90 − 30 = 60",
+   "ousada": "barras dezembro 200 × janeiro 90 no quadro 0 e '110' gigante na cena 2",
+   "estranha": "prateleira enchendo de caixas",
+   "escolhida": "ousada",
+   "por_que": "a diferença entre as barras é o gancho; a estranha não tem tela real do Mentor"
+  },
+  "quebra_de_padrao": "'110' gigante sangrando na cena 2",
+  "fundo_inicial": "night",
+  "semente_trilha": 3583
+ }
+]

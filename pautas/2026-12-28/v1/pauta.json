@@ -1,0 +1,303 @@
+{
+ "data": "2026-12-28",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Pessoas",
+ "pilar": "Pessoas",
+ "tema": "Segunda, 28 de dezembro: orçamentos de dezembro sem resposta (story), salário mínimo de R$ 1.743 em 2027 na folha de janeiro (carrossel) e a compra de janeiro feita pelo janeiro passado, não por dezembro (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-27T09:00:59Z",
+ "atualizado_em": "2026-12-27T09:00:59Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Quem não respondeu meu orçamento?', 'Listo', 'Mando' e 'Anoto' na sua voz; 30/12/18 são exemplo. Se preferir, troque por 'Quem não respondeu seu orçamento?' e 'Liste', 'Mande', 'Anote'.",
+  "Carrossel: 'Pago salário mínimo', 'A conta da minha folha' e 'Minha folha está pronta?' na sua voz. A equipe de 3 pessoas é exemplo. Se não for o seu caso, troque por 'Você paga salário mínimo?'.",
+  "Carrossel: o passo 'Confiro o piso da categoria' e a conta 'fora encargos' estão certos para o seu público? Peça ao contador para validar a leitura.",
+  "Reel: 'Dezembro vendeu muito. Repito a compra?', 'Vejo', 'Desconto' e 'Compro' na sua voz; 200/90/30 são exemplo. Se não for verdade para você, troque por 'Vai repetir a compra?'.",
+  "Você responde ORÇAMENTO, MÍNIMO e COMPRA na segunda e na terça? As 3 planilhas já estão em materiais/.",
+  "Segunda-feira: dá para gravar os 2 vídeos de gente real (roteiros em observações)?"
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0. Segui, como nas pautas desde 13/12, porque aqui o conector só serve para ler métricas; sem reconectar a conta no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. SEGUNDA-FEIRA = PEDIDO DE GENTE REAL: 2 vídeos de celular (15 a 40 s). Roteiro 1 (Pessoas): 'O mínimo muda dia 1º. / Eu já conferi a folha de janeiro. / Comente MÍNIMO que te mando a planilha.' Roteiro 2 (Estoque): 'Dezembro vendeu muito. / Não repito a compra: olho o janeiro passado. / Comente COMPRA que te mando a planilha.' Carrossel (Pessoas) e reel (Estoque) não repetem Financeiro e Vendas de 27/12. Sem teste hoje (27/12 fechou o teste 5/5 do reel curto). Os decretos do salário mínimo foram abertos no Planalto. Temas dos últimos 30 dias evitados (estoque parado de 19/11 e orçamento de 22/11 ficaram fora da janela; ângulos novos).",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: barras já visíveis no quadro 0 do reel e duração curta (12,8 s).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Segunda, 28/12. Último 1º quadro previsto: reel de 27/12 em night, então 28/12 abre em blue, cloud, night. 27/12: carrossel Financeiro e reel Vendas; 28/12: carrossel Pessoas e reel Estoque; story Vendas. Sem teste (27/12 fechou o 5/5)."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "blue",
+   "titulo": "Quem não respondeu meu orçamento?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Vendas: orçamentos de dezembro sem resposta — listar quem não respondeu, mandar uma mensagem até sexta e anotar o motivo de quem disse não; exemplo: 30 enviados, 12 fecharam, 18 sem resposta",
+    "cliente_ideal": "Dono de prestadora de serviço, marcenaria, gráfica ou distribuidora que mandou orçamento pelo WhatsApp em dezembro e não acompanhou quem sumiu",
+    "objetivo": "lead (resposta ORÇAMENTO)",
+    "cta": "Responda este story com ORÇAMENTO e eu te mando a planilha dos orçamentos em aberto",
+    "teste_do_envio": "Mandaria para o vendedor ou para quem atende o WhatsApp, para chamarem os orçamentos parados nesta semana"
+   },
+   "arte": "Quem não respondeu meu orçamento? / Meus orçamentos de dezembro (exemplo): Enviados 30 · Fecharam 12 · Sem resposta até hoje 18. Valores de exemplo. Conte os seus. / 1 Listo quem não respondeu · 2 Mando uma mensagem até sexta · 3 Anoto o motivo de quem disse não / Responda este story com ORÇAMENTO e eu te mando a planilha dos orçamentos em aberto. / Hoje, 12h15, no feed: o salário mínimo muda em janeiro.",
+   "material": {
+    "nome": "Planilha dos orçamentos em aberto (xlsx com fórmulas: dias desde o envio, ação 'chamar esta semana' depois de 7 dias, resumo com taxa de fechamento e valor em aberto, mensagem pronta)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-orcamentos-em-aberto.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "30 orçamentos enviados, 12 fecharam, 18 sem resposta",
+     "fonte": "exemplo (conta)",
+     "frase": "valores de exemplo, marcados na arte ('exemplo' e 'Valores de exemplo. Conte os seus.'); 30 − 12 = 18",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p1/story.png",
+   "previa_asset": "226e1e1492292df507ab980a9a960685",
+   "midias_asset": [
+    "226e1e1492292df507ab980a9a960685"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 137,9; desvio 61,4)",
+     "conteúdo na área segura (topo 250, rodapé 340, laterais 88); título 100px, logo 64px",
+     "fundo blue (27/12 termina em night)",
+     "sem dado de fonte externa: números marcados como exemplo",
+     "CTA ORÇAMENTO com planilha em materiais/ (fórmulas recalculadas no LibreOffice)",
+     "story aberto com Read; título encurtado na 1ª versão porque encostava no quadro"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "cloud",
+   "titulo": "Pago salário mínimo. O que muda em janeiro?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Pessoas: salário mínimo de 2027 — R$ 1.743 a partir de 1º/01/2027 (Decreto nº 13.219/2026), contra R$ 1.621 em 2026 (Decreto nº 12.797/2025): +R$ 122 (7,53%); ajustar a folha de janeiro, conferir o piso da categoria e separar a diferença; exemplo com 3 pessoas: +R$ 366 por mês",
+    "cliente_ideal": "Dono de comércio, clínica ou pequena indústria com funcionários no mínimo ou perto dele, que fecha a folha sozinho ou só manda os dados ao contador",
+    "objetivo": "salvamento",
+    "cta": "Comente MÍNIMO que eu te mando a planilha da folha com o mínimo de 2027.",
+    "teste_do_envio": "Mandaria para o contador e para quem cuida do RH, para a folha de janeiro já sair com o valor novo"
+   },
+   "material": {
+    "nome": "Planilha da folha com o mínimo de 2027 (xlsx com fórmulas: novo salário = maior entre salário atual, mínimo de 2027 e piso da categoria; diferença por pessoa, total por mês e no ano com o 13º)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-folha-minimo-2027.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Salário mínimo de R$ 1.743 a partir de 1º/01/2027; diário R$ 58,10",
+     "fonte": "Decreto nº 13.219, de 23 de dezembro de 2026 (Planalto)",
+     "frase": "\"A partir de 1º de janeiro de 2027, o valor mensal do salário mínimo será de R$ 1.743,00\" ... \"o valor diário do salário mínimo corresponderá a R$ 58,10\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+    },
+    {
+     "dado": "Salário mínimo de R$ 1.621 em 2026",
+     "fonte": "Decreto nº 12.797, de 23 de dezembro de 2025 (Planalto)",
+     "frase": "\"A partir de 1º de janeiro de 2026, o valor do salário mínimo será de R$ 1.621,00\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+    },
+    {
+     "dado": "+R$ 122 (7,53%); 3 pessoas: 4.863 → 5.229, +366 por mês, +4.758 com o 13º",
+     "fonte": "exemplo (conta)",
+     "frase": "1.743 − 1.621 = 122; 122 ÷ 1.621 = 7,53%; conferido em código (gerar.py) e na planilha; equipe de 3 pessoas é exemplo marcado nos slides",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/capa.png",
+   "previa_asset": "0c21c0828b4ca838e501a4c5c4e7270b",
+   "midias_asset": [
+    "0c21c0828b4ca838e501a4c5c4e7270b",
+    "f2dedd56014e15a42116731debf42c61",
+    "64b048ce2a4974ce285888e565722743",
+    "4bc954028dd187e704d8247b8b262ec6",
+    "f90932d0f79787f7b8af125cce793fcf"
+   ],
+   "posters_asset": [
+    null,
+    "78c992ec3cb887c291cb991de7567030",
+    "71c2e2db0b57a329026517fdb74d0e9d",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Pago salário mínimo. O que muda em janeiro?\n\nO salário mínimo passa de R$ 1.621 para R$ 1.743 em 1º de janeiro de 2027: +R$ 122 por mês, alta de 7,53% (Decreto nº 13.219/2026). O valor diário fica em R$ 58,10.\n\nExemplo: tenho 3 pessoas no mínimo. Hoje: 3 × 1.621 = R$ 4.863. Em janeiro: 3 × 1.743 = R$ 5.229. São R$ 366 a mais por mês, fora encargos. Com o 13º, R$ 4.758 a mais em 2027.\n\nFonte: Decreto nº 13.219/2026, Planalto: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nNa prática, esta semana:\n1. Listo quem ganha o mínimo (e quem ganha perto dele).\n2. Confiro o piso da categoria: a convenção pode pagar mais.\n3. Ajusto o salário de janeiro, já com R$ 1.743.\n4. Separo a diferença no caixa.\n5. Aviso o contador antes de fechar a folha.\n\nValores de exemplo.\n\nComente MÍNIMO que eu te mando a planilha da folha com o mínimo de 2027.",
+     "hashtags": [
+      "#salariominimo",
+      "#pequenasempresas",
+      "#folhadepagamento",
+      "#gestaodepessoas",
+      "#rh"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Sua folha de janeiro já está com o salário mínimo novo?\n\nO salário mínimo passa de R$ 1.621 para R$ 1.743 em 1º de janeiro de 2027: +R$ 122 por mês, alta de 7,53% (Decreto nº 13.219/2026). O valor diário fica em R$ 58,10.\n\nExemplo: tenho 3 pessoas no mínimo. Hoje: 3 × 1.621 = R$ 4.863. Em janeiro: 3 × 1.743 = R$ 5.229. São R$ 366 a mais por mês, fora encargos. Com o 13º, R$ 4.758 a mais em 2027.\n\nFonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nNa prática: liste quem ganha o mínimo, confira o piso da categoria e ajuste a folha de janeiro.\n\nComente MÍNIMO que eu te mando a planilha da folha com o mínimo de 2027.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "O salário mínimo muda em 1º de janeiro. A folha de janeiro já precisa sair com o valor novo.\n\nO salário mínimo passa de R$ 1.621 para R$ 1.743 em 1º de janeiro de 2027: +R$ 122 por mês, alta de 7,53% (Decreto nº 13.219/2026). O valor diário fica em R$ 58,10.\n\nExemplo: tenho 3 pessoas no mínimo. Hoje: 3 × 1.621 = R$ 4.863. Em janeiro: 3 × 1.743 = R$ 5.229. São R$ 366 a mais por mês, fora encargos. Com o 13º, R$ 4.758 a mais em 2027.\n\nFonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nO que eu faria esta semana:\n1. Listo quem ganha o mínimo (e quem ganha perto dele).\n2. Confiro o piso da categoria: a convenção pode pagar mais.\n3. Ajusto o salário de janeiro, já com R$ 1.743.\n4. Separo a diferença no caixa.\n5. Aviso o contador antes de fechar a folha.\n\nValores de exemplo.\n\nComente MÍNIMO que eu te mando a planilha da folha com o mínimo de 2027.",
+     "hashtags": [
+      "#gestaodepessoas",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (mínimo 2026 × 2027), sem número gigante; conferir_capa ok (brilho 224,1; desvio 57,7)",
+     "título legível no recorte 3:4",
+     "s2 (night, 5,5 s) e s3 (blue, 5,2 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,5 s; 1º quadro ok; maior pausa 1,1 s (FB) e 0,3 s (LI); áudio ok",
+     "1ª versão do Facebook reprovada no reel.py (linha 'Janeiro: 3 × 1.743 = R$ 5.229' passava da margem direita); tirado o 'R$' da conta e marcado 'em reais'",
+     "valores conferidos nos decretos do Planalto; fonte em todos os slides com número; link na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA MÍNIMO com planilha em materiais/ (recalculada: 4.863, 5.229, 366 e 4.758)"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Dezembro vendeu muito. Repito a compra?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: compra de janeiro feita pela venda do janeiro passado, não pela de dezembro; exemplo: vendi 200 em dezembro e 90 no janeiro passado, tenho 30 — comprar 200 deixaria 110 parados; compro 60",
+    "cliente_ideal": "Dono de loja ou distribuidora que vai repor o estoque na última semana do ano olhando o que vendeu no Natal",
+    "objetivo": "alcance",
+    "cta": "Comente COMPRA que eu te mando a planilha da compra de janeiro.",
+    "teste_do_envio": "Mandaria para o comprador ou para o sócio que faz os pedidos ao fornecedor, antes do pedido de janeiro"
+   },
+   "material": {
+    "nome": "Planilha da compra de janeiro (xlsx com fórmulas: venda de dezembro, do janeiro passado e estoque atual por item; ajuste de crescimento e folga editáveis; compra sugerida e o que sobraria comprando igual a dezembro)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-compra-de-janeiro.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "1 item: 200 vendidos em dezembro, 90 no janeiro passado, 30 em estoque; sobram 110; compra de 60",
+     "fonte": "exemplo (conta)",
+     "frase": "valores de exemplo, marcados no vídeo ('1 item · valores de exemplo' e 'Valores de exemplo'); 200 − 90 = 110 e 90 − 30 = 60 conferidos em código",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p3/poster_reel.jpg",
+   "previa_asset": "636794b3203c4fa5614ec39bfad76734",
+   "midias_asset": [
+    "80d5374267d3592bb7ff99332a39a293"
+   ],
+   "posters_asset": [
+    "636794b3203c4fa5614ec39bfad76734"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-28/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Dezembro vendeu muito. Repito a compra em janeiro?\n\nExemplo de 1 item: vendi 200 em dezembro e 90 no janeiro passado. Se compro 200 de novo, sobram 110 parados na prateleira.\n\nNa prática, esta semana:\n1. Vejo quanto vendi no janeiro passado.\n2. Desconto o que já tenho: 90 − 30.\n3. Compro só a diferença: 60.\n\nValores de exemplo. Faça a conta com o seu estoque.\n\nComente COMPRA que eu te mando a planilha da compra de janeiro.",
+     "hashtags": [
+      "#estoque",
+      "#gestaodeestoque",
+      "#pequenasempresas",
+      "#varejo",
+      "#compras"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você vai repetir em janeiro a compra de dezembro?\n\nExemplo: vendi 200 em dezembro e 90 no janeiro passado. Comprando 200, sobram 110. Compre pela venda do janeiro passado, menos o que já tem.\n\nComente COMPRA que eu te mando a planilha da compra de janeiro.",
+     "hashtags": [
+      "#pequenasempresas"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,8 s, 4 cenas; barras dezembro × janeiro visíveis no quadro 0; conferir_capa ok (brilho 54,9; desvio 50,4)",
+     "reel.py: área segura ok, maior pausa 0,9 s, áudio com 17 efeitos",
+     "valores marcados como exemplo; contas conferidas em código e na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA COMPRA com planilha em materiais/ (recalculada: compra 60, sobra 110 no item A)",
+     "folha de contato aberta: nada cortado; miniatura em 1,5 s"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

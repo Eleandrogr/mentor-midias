@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Pago salário mínimo. O que muda em janeiro?",
+ "apoio": "Mínimo mensal em reais. Fonte: Decretos 12.797/2025 e 13.219/2026.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "2026",
+    "valor": 1621
+   },
+   {
+    "rotulo": "2027",
+    "valor": 1743,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para ver a conta da folha"
+}
