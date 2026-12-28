@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Sou MEI. Passei do teto em 2026?",
+ "apoio": "Teto anual do MEI em reais. Fonte: gov.br e LC nº 238/2026.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "2026",
+    "valor": 81000
+   },
+   {
+    "rotulo": "2027",
+    "valor": 110000,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para fazer a conta do ano"
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 passos",
+   "ousada": "quadro do estoque com '24 sem venda' em destaque",
+   "estranha": "prateleira com etiquetas de poeira",
+   "escolhida": "ousada",
+   "por_que": "o quadro mostra o tamanho do problema em 1 segundo; a estranha não cabe no story sem foto real"
+  },
+  "quebra_de_padrao": "contorno de caixa sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "tabela com os 3 limites",
+   "ousada": "barras 81 mil × 97,2 mil × 110 mil e '81 mil' gigante sangrando no s2",
+   "estranha": "termômetro do faturamento estourando o teto",
+   "escolhida": "ousada",
+   "por_que": "barras do zero mostram as 3 faixas de uma vez; o termômetro esconde o valor exato"
+  },
+  "quebra_de_padrao": "'81 mil' gigante sangrando no s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Sou MEI. Passei do teto em 2026?",
+   "apoio": "Teto anual do MEI em reais. Fonte: gov.br e LC nº 238/2026.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "2026",
+      "valor": 81000
+     },
+     {
+      "rotulo": "2027",
+      "valor": 110000,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para fazer a conta do ano"
+  },
+  "semente_trilha": 3632
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "conta 100 − 30% − 60 = 10",
+   "ousada": "barras preço, custo e sobra no quadro 0 e 'R$ 10' gigante na cena 2",
+   "estranha": "etiqueta de preço sendo cortada com tesoura",
+   "escolhida": "ousada",
+   "por_que": "a barra da sobra encolhendo é o gancho; a estranha repete a abertura ilustrada já testada (5/5)"
+  },
+  "quebra_de_padrao": "'R$ 10' gigante sangrando na cena 2 e selo do CTA desde o quadro 0 (teste)",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3633
+ }
+]

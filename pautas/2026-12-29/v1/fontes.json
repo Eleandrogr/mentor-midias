@@ -1,0 +1,38 @@
+{
+ "p1": [
+  {
+   "dado": "120 itens no estoque, 96 venderam em dezembro, 24 sem venda",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados na arte ('exemplo' e 'Valores de exemplo. Conte os seus.'); 120 − 96 = 24",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Teto do MEI de R$ 81 mil em 2026; até 20% acima (R$ 97.200) paga DAS complementar sobre o excedente; acima de 20%, desenquadramento retroativo ao início do ano",
+   "fonte": "gov.br, Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte — Teto do MEI",
+   "frase": "\"Atualmente, o limite de faturamento anual do Microempreendedor Individual (MEI) é de R$ 81 mil.\" ... \"Até 20% acima do teto (até R$ 97.200): Você deve recolher um DAS complementar sobre o valor excedente\" ... \"Mais de 20% acima do teto (acima de R$ 97.200): O desenquadramento é retroativo ao início do ano.\" (a página ainda fala do PLP 186/2026 como não aprovado; a lei saiu em 21/10/2026)",
+   "url": "https://www.gov.br/memp/pt-br/teto-do-mei"
+  },
+  {
+   "dado": "Teto do MEI de R$ 110 mil em 2027 (R$ 140 mil a partir de 2028); até 2 empregados",
+   "fonte": "Lei Complementar nº 238, de 21 de outubro de 2026 (Planalto)",
+   "frase": "art. 2º: limite de R$ 110.000,00 para o ano-calendário de 2027; art. 1º altera o art. 18-A, § 1º, para R$ 140.000,00; art. 10: efeitos a partir de 1º/01/2028 para o art. 18-A, §§ 1º e 2º, e a partir de 1º/01/2027 para os demais dispositivos",
+   "url": "https://www.planalto.gov.br/ccivil_03/Leis/LCP/Lcp238.htm"
+  },
+  {
+   "dado": "Faturei R$ 90.000; passei R$ 9.000 (11%)",
+   "fonte": "exemplo (conta)",
+   "frase": "90.000 − 81.000 = 9.000; 9.000 ÷ 81.000 = 11,1%; 81.000 × 1,2 = 97.200; conferido em código (gerar.py); faturamento de 90 mil é exemplo marcado no slide",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Peça de R$ 100, custo R$ 60, sobra R$ 40; com 30% de desconto, vende por R$ 70 e sobra R$ 10; 4 peças para ganhar o mesmo",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados no vídeo ('valores de exemplo' e 'Valores de exemplo. Faça a conta com o seu custo.'); 100 × 0,7 = 70; 70 − 60 = 10; 40 ÷ 10 = 4, conferidos em código e na planilha",
+   "url": null
+  }
+ ]
+}

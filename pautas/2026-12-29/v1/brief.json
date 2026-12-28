@@ -1,0 +1,40 @@
+{
+ "contexto": "Terça, 29/12. Último 1º quadro previsto: reel de 28/12 em night, então 29/12 abre em blue, cloud, night. 28/12: carrossel Pessoas e reel Estoque; 29/12: carrossel Financeiro e reel Vendas; story Estoque. Teste novo (28/12 sem teste): CTA no quadro 0 do reel.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 1/5: reel com o CTA de palavra-chave visível desde o quadro 0 (selo 'Comente DESCONTO' no topo das cenas 1 a 3), em vez de só na última cena. Comparar com os reels de CTA só no fim: comentários com a palavra-chave por 100 de alcance e tempo médio assistido (não pode cair abaixo de 25%). Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Estoque",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Estoque: itens que não venderam nenhuma vez em dezembro, o mês mais forte — tirar a lista, pôr na frente ou montar kit e não recomprar em janeiro; exemplo: 120 itens, 96 venderam, 24 sem venda",
+  "cliente_ideal": "Dono de loja, papelaria, loja de material ou distribuidora que vai fechar o ano sem saber quais itens ficaram parados no Natal",
+  "objetivo": "lead (resposta PARADO)",
+  "cta": "Responda este story com PARADO e eu te mando a planilha dos itens sem venda",
+  "teste_do_envio": "Mandaria para o comprador ou para quem arruma a loja, para separarem os itens parados antes do pedido de janeiro"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Financeiro",
+  "angulo": "educativo",
+  "tema": "Financeiro: fechar o faturamento do MEI em 2026 — teto de R$ 81 mil; até 20% acima (R$ 97.200) paga DAS complementar sobre o excesso; acima disso, desenquadramento retroativo ao início do ano (gov.br/MEMP); em 2027 o teto sobe para R$ 110 mil (LC nº 238/2026); exemplo: faturei 90 mil, passei 9 mil (11%)",
+  "cliente_ideal": "Dono de pequeno comércio ou prestador de serviço que é MEI, cresceu em 2026 e não somou o faturamento do ano",
+  "objetivo": "salvamento",
+  "cta": "Comente MEI que eu te mando a planilha do faturamento do MEI em 2026.",
+  "teste_do_envio": "Mandaria para o contador ou para o sócio, para conferirem o faturamento do ano antes de janeiro"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: liquidação de janeiro — 30% de desconto numa peça de R$ 100 com custo de R$ 60 derruba a sobra de R$ 40 para R$ 10; preciso vender 4 peças para ganhar o mesmo; desconto forte só no que está parado",
+  "cliente_ideal": "Dono de loja de roupa, calçado ou presente que vai fazer liquidação na primeira semana de janeiro e decide o desconto no olho",
+  "objetivo": "alcance",
+  "cta": "Comente DESCONTO que eu te mando a planilha do desconto que cabe na margem.",
+  "teste_do_envio": "Mandaria para o sócio ou para a gerente da loja, antes de definirem o desconto da liquidação"
+ }
+}
