@@ -1,0 +1,37 @@
+{
+ "contexto": "Quarta, 30/12. Último 1º quadro previsto: reel de 29/12 em night, então 30/12 abre em blue, cloud, night. 29/12: carrossel Financeiro e reel Vendas; 30/12: carrossel Pessoas e reel Estoque; story Financeiro. Sem teste (29/12 teve).",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Financeiro: tirar a foto do dinheiro da empresa em 31/12 — saldo de cada banco e do caixa, mais o que tem a receber, menos o que tem a pagar; é o ponto de partida de 2027; exemplo: 8.400 + 600 + 5.200 − 9.800 = 4.400",
+  "cliente_ideal": "Dono de comércio ou prestador de serviço que fecha o ano sem saber quanto a empresa tinha de fato no último dia",
+  "objetivo": "lead (resposta SALDO)",
+  "cta": "Responda este story com SALDO e eu te mando a planilha da foto de 31/12",
+  "teste_do_envio": "Mandaria para o contador ou para o sócio, para fecharem o ano com o mesmo número na mão"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: desconto do vale-transporte com o salário mínimo de 2027 — até 6% do salário básico (Lei 7.418/1985, art. 4º, par. único; Decreto 10.854/2021, art. 114), a empresa paga o excesso; com o mínimo de R$ 1.743 (Decreto 13.219/2026), 6% vai de R$ 97,26 para R$ 104,58; vale abaixo de 6% desconta só o valor do vale (art. 116); exemplo: vale de R$ 220, empresa paga R$ 115,42",
+  "cliente_ideal": "Dono de comércio, clínica ou prestadora de serviço com funcionários no mínimo ou perto dele, que faz a folha de janeiro sozinho ou com o contador",
+  "objetivo": "salvamento",
+  "cta": "Comente VALE que eu te mando a planilha do desconto do vale-transporte.",
+  "teste_do_envio": "Mandaria para quem faz a folha ou para o contador, para refazerem o desconto do vale antes do 5º dia útil de fevereiro"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Estoque",
+  "angulo": "dor",
+  "tema": "Estoque: o mesmo produto cadastrado duas vezes — a venda baixa num código (−12) e a compra entra no outro (+12); o total parece certo, cada cadastro está errado e o sistema pede compra de novo; juntar em um código só antes do inventário de 31/12",
+  "cliente_ideal": "Dono de papelaria, loja de material ou distribuidora com centenas de itens cadastrados por pessoas diferentes ao longo dos anos",
+  "objetivo": "alcance",
+  "cta": "Comente CADASTRO que eu te mando a planilha que acha produto duplicado.",
+  "teste_do_envio": "Mandaria para quem cadastra produto ou para o comprador, para limparem o cadastro antes da contagem do fim do ano"
+ }
+}

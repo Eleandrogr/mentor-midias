@@ -1,0 +1,315 @@
+{
+ "data": "2026-12-30",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Pessoas",
+ "pilar": "Pessoas",
+ "tema": "Quarta, 30 de dezembro: a foto do dinheiro da empresa em 31/12 (story), o desconto do vale-transporte com o salário mínimo de 2027 (carrossel) e o produto cadastrado duas vezes no estoque (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-29T09:06:21Z",
+ "atualizado_em": "2026-12-29T09:06:21Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Quanto tenho no dia 31?', 'Anoto', 'Somo' e 'Guardo' na sua voz; 8.400/600/5.200/9.800 são exemplo. Se preferir, troque por 'Anote', 'Some' e 'Guarde'.",
+  "Carrossel: 'Refaço a conta', 'Atualizo', 'Calculo' e 'Confiro com o contador' na sua voz. Peça ao contador para validar a leitura (6% do salário básico; vale abaixo de 6% desconta só o valor do vale; convenção pode mudar a regra).",
+  "Carrossel: no exemplo, o funcionário ganha o mínimo e o vale custa R$ 220 (2 × R$ 5 × 22 dias). Se a passagem da sua cidade for outra, quer trocar o exemplo?",
+  "Reel: 'Está na prateleira. O sistema diz que não', 'me pede para comprar' e 'Busco/Junto' na sua voz; caneta, códigos 1021/3307 e −12/+12 são exemplo. Se não for o seu caso, troque por 'Seu sistema diz que não tem, mas está na prateleira?'.",
+  "Você responde SALDO, VALE e CADASTRO na quarta e na quinta (véspera e dia de Ano Novo)? As 3 planilhas já estão em materiais/."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0. Segui, como nas pautas desde 13/12, porque aqui o conector só serve para ler métricas; sem reconectar a conta no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado); o teste de 29/12 (CTA no quadro 0) não tem leitura. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Carrossel (Pessoas) e reel (Estoque) não repetem Financeiro e Vendas de 29/12. Sem teste hoje (29/12 teve teste; regra de 1 a cada 2 dias). Vale-transporte: a página do Decreto 13.219/2026 no Planalto não abriu nesta execução (pedido de permissão expirou); o valor de R$ 1.743 foi conferido no texto do decreto em lex.com.br e já tinha sido conferido no Planalto na pauta de 28/12. O Decreto 10.854/2021 foi aberto no LegJur (texto do capítulo do vale-transporte), não no Planalto. Temas dos últimos 30 dias evitados: inventário de 31/12 (03/12) e estoque negativo (08/12) aparecem só como contexto, com ângulo novo (cadastro duplicado).",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: conteúdo já visível no quadro 0 do reel e duração curta (13 s).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Quarta, 30/12. Último 1º quadro previsto: reel de 29/12 em night, então 30/12 abre em blue, cloud, night. 29/12: carrossel Financeiro e reel Vendas; 30/12: carrossel Pessoas e reel Estoque; story Financeiro. Sem teste (29/12 teve)."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "blue",
+   "titulo": "Quanto tenho no dia 31?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Financeiro: tirar a foto do dinheiro da empresa em 31/12 — saldo de cada banco e do caixa, mais o que tem a receber, menos o que tem a pagar; é o ponto de partida de 2027; exemplo: 8.400 + 600 + 5.200 − 9.800 = 4.400",
+    "cliente_ideal": "Dono de comércio ou prestador de serviço que fecha o ano sem saber quanto a empresa tinha de fato no último dia",
+    "objetivo": "lead (resposta SALDO)",
+    "cta": "Responda este story com SALDO e eu te mando a planilha da foto de 31/12",
+    "teste_do_envio": "Mandaria para o contador ou para o sócio, para fecharem o ano com o mesmo número na mão"
+   },
+   "arte": "Quanto tenho no dia 31? / Minha foto de 31/12 (exemplo): Saldo nos bancos R$ 8.400 · Dinheiro no caixa R$ 600 · A receber + R$ 5.200 · A pagar − R$ 9.800 · Posição em 31/12 R$ 4.400. Valores de exemplo. Anote os seus. / 1 Anoto o saldo de cada banco e do caixa · 2 Somo o que recebo e o que pago · 3 Guardo: é o ponto de partida de 2027 / Responda este story com SALDO e eu te mando a planilha da foto de 31/12. / Hoje, 12h15, no feed: o vale-transporte em 2027.",
+   "material": {
+    "nome": "Planilha da foto de 31/12 (xlsx com fórmulas: onde está o dinheiro — bancos, caixa, a receber e a pagar — e resumo com a posição em 31/12)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-foto-31-12.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Bancos R$ 8.400, caixa R$ 600, a receber R$ 5.200, a pagar R$ 9.800, posição R$ 4.400",
+     "fonte": "exemplo (conta)",
+     "frase": "valores de exemplo, marcados na arte ('exemplo' e 'Valores de exemplo. Anote os seus.'); 8.400 + 600 + 5.200 − 9.800 = 4.400, conferido em código e na planilha",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p1/story.png",
+   "previa_asset": "853b8c4b2d556c2362d9a3ca7fb55119",
+   "midias_asset": [
+    "853b8c4b2d556c2362d9a3ca7fb55119"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 140,4; desvio 63,9)",
+     "conteúdo na área segura (topo 250, rodapé 340, laterais 88); título 96px, logo 64px",
+     "1ª versão com título de 3 linhas encostando no quadro; título encurtado para 2 linhas",
+     "fundo blue (29/12 termina em night)",
+     "sem dado de fonte externa: números marcados como exemplo",
+     "CTA SALDO com planilha em materiais/ (recalculada no LibreOffice: posição 4.400)",
+     "story aberto com Read: legível, nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "cloud",
+   "titulo": "Quanto desconto de vale em janeiro?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Pessoas: desconto do vale-transporte com o salário mínimo de 2027 — até 6% do salário básico (Lei 7.418/1985, art. 4º, par. único; Decreto 10.854/2021, art. 114), a empresa paga o excesso; com o mínimo de R$ 1.743 (Decreto 13.219/2026), 6% vai de R$ 97,26 para R$ 104,58; vale abaixo de 6% desconta só o valor do vale (art. 116); exemplo: vale de R$ 220, empresa paga R$ 115,42",
+    "cliente_ideal": "Dono de comércio, clínica ou prestadora de serviço com funcionários no mínimo ou perto dele, que faz a folha de janeiro sozinho ou com o contador",
+    "objetivo": "salvamento",
+    "cta": "Comente VALE que eu te mando a planilha do desconto do vale-transporte.",
+    "teste_do_envio": "Mandaria para quem faz a folha ou para o contador, para refazerem o desconto do vale antes do 5º dia útil de fevereiro"
+   },
+   "material": {
+    "nome": "Planilha do desconto do vale-transporte (xlsx com fórmulas: vale do mês, 6% do salário, desconto do funcionário — o menor dos dois — e o que a empresa paga, por funcionário)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-desconto-vale-transporte.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "O empregador paga a parcela do vale-transporte que exceder 6% do salário básico do trabalhador",
+     "fonte": "Lei nº 7.418, de 16/12/1985 (Planalto, texto compilado), art. 4º, parágrafo único",
+     "frase": "\"O empregador participará dos gastos de deslocamento do trabalhador com a ajuda de custo equivalente à parcela que exceder a 6% (seis por cento) de seu salário básico.\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l7418compilado.htm"
+    },
+    {
+     "dado": "Funcionário custeia 6% do salário básico, excluídos adicionais; desconto proporcional aos vales concedidos; vale abaixo de 6% é descontado integralmente",
+     "fonte": "Decreto nº 10.854/2021, arts. 114 a 116 (texto em LegJur)",
+     "frase": "art. 114: \"O vale-transporte será custeado: I - pelo beneficiário, na parcela equivalente a seis por cento de seu salário básico ou vencimento\" ... \"II - pelo empregador, no que exceder à parcela de que trata o inciso I\"; art. 115: desconto proporcional à quantidade de vales concedida, salvo acordo coletivo; art. 116: \"na hipótese de a despesa com o seu deslocamento ser inferior a seis por cento do salário básico ou vencimento\", o vale antecipado é integralmente descontado",
+     "url": "https://www.legjur.com/legislacao/nivel/dec_00108542021/-capitulo-xiii-do-vale-transporte"
+    },
+    {
+     "dado": "Salário mínimo de R$ 1.743 a partir de 1º/01/2027",
+     "fonte": "Decreto nº 13.219, de 23/12/2026 (texto aberto em lex.com.br nesta pauta; Planalto aberto na pauta de 28/12)",
+     "frase": "art. 1º: \"o valor mensal do salário mínimo será de R$ 1.743,00 (mil setecentos e quarenta e três reais)\"",
+     "url": "https://www.lex.com.br/decreto-no-13-219-de-23-de-dezembro-de-2026/"
+    },
+    {
+     "dado": "Salário mínimo de R$ 1.621 em 2026",
+     "fonte": "Decreto nº 12.797, de 23/12/2025 (Planalto; conferido na pauta de 28/12)",
+     "frase": "\"A partir de 1º de janeiro de 2026, o valor do salário mínimo será de R$ 1.621,00\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+    },
+    {
+     "dado": "6% de 1.621 = 97,26; 6% de 1.743 = 104,58; +7,32; vale de R$ 220 (2 × R$ 5 × 22 dias); empresa paga 115,42",
+     "fonte": "exemplo (conta)",
+     "frase": "contas conferidas em código (gerar.py, asserts) e na planilha (LibreOffice: 104,58 e 115,42 na linha 5); passagem de R$ 5 e 22 dias são exemplo marcado nos slides",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/capa.png",
+   "previa_asset": "036a373141ef949614f147279d02e48b",
+   "midias_asset": [
+    "036a373141ef949614f147279d02e48b",
+    "64e6083c5c4461beb601bc33adf129c1",
+    "5dbfac0cf38407f65a430da2edb214c0",
+    "ad688ad28a9633f50333134b59d51694",
+    "84cb69205c8b3462449e7d3c1f80c435"
+   ],
+   "posters_asset": [
+    null,
+    "a973624a595238dbb73d13f23213732e",
+    "a28aced6e12cf775e5d0aafe30d0575f",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Quanto desconto de vale-transporte em janeiro?\n\nPela lei do vale-transporte, o funcionário paga até 6% do salário básico. A empresa paga o que passar disso (Lei 7.418/1985, art. 4º; Decreto 10.854/2021, art. 114).\n\nEm 1º de janeiro, o salário mínimo vai a R$ 1.743 (Decreto 13.219/2026). Então o desconto de quem ganha o mínimo muda:\n2026: 6% de R$ 1.621 = R$ 97,26\n2027: 6% de R$ 1.743 = R$ 104,58\n\nExemplo: vale de R$ 220 no mês (2 passagens de R$ 5 × 22 dias). Desconto R$ 104,58; a empresa paga R$ 115,42.\n\nFontes: Lei 7.418/1985: https://www.planalto.gov.br/ccivil_03/leis/l7418compilado.htm\nDecreto 10.854/2021: https://www.legjur.com/legislacao/nivel/dec_00108542021/-capitulo-xiii-do-vale-transporte\nDecreto 13.219/2026: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nNa prática, esta semana:\n1. Atualizo o salário básico, sem horas extras nem adicionais.\n2. Calculo 6% de cada um.\n3. Conto os dias de trabalho de janeiro.\n4. Vale custou menos que 6%? Desconto só o valor do vale (Decreto 10.854/2021, art. 116).\n5. Confiro com o contador: a convenção coletiva pode mudar a regra.\n\nValores de exemplo.\n\nComente VALE que eu te mando a planilha do desconto do vale-transporte.",
+     "hashtags": [
+      "#valetransporte",
+      "#departamentopessoal",
+      "#pequenasempresas",
+      "#salariominimo",
+      "#gestao"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você já refez o desconto do vale-transporte com o salário de 2027?\n\nPela lei do vale-transporte, o funcionário paga até 6% do salário básico. A empresa paga o que passar disso (Lei 7.418/1985, art. 4º; Decreto 10.854/2021, art. 114).\n\nEm 1º de janeiro, o salário mínimo vai a R$ 1.743 (Decreto 13.219/2026). Então o desconto de quem ganha o mínimo muda:\n2026: 6% de R$ 1.621 = R$ 97,26\n2027: 6% de R$ 1.743 = R$ 104,58\n\nExemplo: vale de R$ 220 no mês (2 passagens de R$ 5 × 22 dias). Desconto R$ 104,58; a empresa paga R$ 115,42.\n\nFontes: https://www.planalto.gov.br/ccivil_03/leis/l7418compilado.htm e https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nNa prática: atualize o salário básico, calcule 6% de cada um e confira com o contador antes da folha de janeiro.\n\nComente VALE que eu te mando a planilha do desconto do vale-transporte.",
+     "hashtags": [
+      "#valetransporte"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "O salário mínimo muda em 1º de janeiro. Junto com ele, muda o desconto do vale-transporte de quem ganha o mínimo.\n\nPela lei do vale-transporte, o funcionário paga até 6% do salário básico. A empresa paga o que passar disso (Lei 7.418/1985, art. 4º; Decreto 10.854/2021, art. 114).\n\nEm 1º de janeiro, o salário mínimo vai a R$ 1.743 (Decreto 13.219/2026). Então o desconto de quem ganha o mínimo muda:\n2026: 6% de R$ 1.621 = R$ 97,26\n2027: 6% de R$ 1.743 = R$ 104,58\n\nExemplo: vale de R$ 220 no mês (2 passagens de R$ 5 × 22 dias). Desconto R$ 104,58; a empresa paga R$ 115,42.\n\nFontes: https://www.planalto.gov.br/ccivil_03/leis/l7418compilado.htm, https://www.legjur.com/legislacao/nivel/dec_00108542021/-capitulo-xiii-do-vale-transporte e https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm\n\nO que eu faria esta semana:\n1. Atualizo o salário básico, sem horas extras nem adicionais.\n2. Calculo 6% de cada um.\n3. Conto os dias de trabalho de janeiro.\n4. Vale custou menos que 6%? Desconto só o valor do vale (Decreto 10.854/2021, art. 116).\n5. Confiro com o contador: a convenção coletiva pode mudar a regra.\n\nValores de exemplo.\n\nComente VALE que eu te mando a planilha do desconto do vale-transporte.",
+     "hashtags": [
+      "#departamentopessoal",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (6% do mínimo 2026 × 2027), sem número gigante; conferir_capa ok (brilho 223,4; desvio 58,5)",
+     "título encurtado para 4 linhas e legível no recorte 3:4",
+     "s2 (night, 5,6 s) e s3 (blue, 5,2 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,7 s; 1º quadro ok (brilho 230,5 e 224,5); maior pausa 0,7 s (FB) e 0,2 s (LI); áudio ok",
+     "1ª versão do s2 reprovada no reel.py (linha de fonte abaixo da área segura); título e fonte do s2 encurtados",
+     "valores conferidos na Lei 7.418 (Planalto), no Decreto 10.854 (LegJur) e no Decreto 13.219; fonte em todos os slides com número; links na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA VALE com planilha em materiais/ (recalculada no LibreOffice)"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "night",
+   "titulo": "Está na prateleira. O sistema diz que não.",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Estoque: o mesmo produto cadastrado duas vezes — a venda baixa num código (−12) e a compra entra no outro (+12); o total parece certo, cada cadastro está errado e o sistema pede compra de novo; juntar em um código só antes do inventário de 31/12",
+    "cliente_ideal": "Dono de papelaria, loja de material ou distribuidora com centenas de itens cadastrados por pessoas diferentes ao longo dos anos",
+    "objetivo": "alcance",
+    "cta": "Comente CADASTRO que eu te mando a planilha que acha produto duplicado.",
+    "teste_do_envio": "Mandaria para quem cadastra produto ou para o comprador, para limparem o cadastro antes da contagem do fim do ano"
+   },
+   "material": {
+    "nome": "Planilha para achar produto duplicado (xlsx com fórmulas: nome limpo — sem espaços, pontos e hífens, em maiúsculas —, quantas vezes aparece e aviso de duplicado ou de saldo negativo)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-produto-duplicado.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Caneta azul cx 50 (cód. 1021) com −12 e CANETA AZ. CX50 (cód. 3307) com +12",
+     "fonte": "exemplo (conta)",
+     "frase": "produto, códigos e saldos de exemplo, marcados no vídeo ('exemplo' e 'Exemplo. Confira o seu cadastro.'); −12 + 12 = 0; a planilha marca os dois como possível duplicado (conferido no LibreOffice)",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p3/poster_reel.jpg",
+   "previa_asset": "a922194580b431c6b3f128f0a6cf477f",
+   "midias_asset": [
+    "bbed452657f54b699e852bcb0cc3ae48"
+   ],
+   "posters_asset": [
+    "a922194580b431c6b3f128f0a6cf477f"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-30/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Está na prateleira. O sistema diz que não tem.\n\nExemplo: a caneta azul está cadastrada duas vezes. A venda baixa no código 1021, que fica em −12. A compra entra no 3307, que fica em +12. O total parece certo, mas cada cadastro está errado. E o sistema me pede para comprar de novo.\n\nNa prática, esta semana, antes da contagem de 31/12:\n1. Busco nomes parecidos no cadastro.\n2. Junto tudo em um código só.\n3. Produto novo só com código de barras.\n\nValores de exemplo.\n\nComente CADASTRO que eu te mando a planilha que acha produto duplicado.",
+     "hashtags": [
+      "#estoque",
+      "#controledeestoque",
+      "#varejo",
+      "#pequenasempresas",
+      "#gestao"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Você tem produto cadastrado duas vezes no sistema?\n\nExemplo: a venda baixa num código (−12) e a compra entra no outro (+12). O total parece certo, cada cadastro está errado, e o sistema pede compra de novo. Antes da contagem de 31/12, junte tudo em um código só.\n\nComente CADASTRO que eu te mando a planilha que acha produto duplicado.",
+     "hashtags": [
+      "#estoque"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 13,0 s, 4 cenas; cadastro −12 visível no quadro 0; conferir_capa ok (brilho 47,2; desvio 41,5)",
+     "reel.py: área segura ok, maior pausa 0,7 s, áudio com 11 efeitos",
+     "valores marcados como exemplo; contas conferidas em código e na planilha",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA CADASTRO com planilha em materiais/ (1ª versão da fórmula não juntava 'azul' minúsculo; corrigida e recalculada: os 2 cadastros do exemplo aparecem como duplicado)",
+     "folha de contato aberta: nada cortado; miniatura em 1,5 s"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

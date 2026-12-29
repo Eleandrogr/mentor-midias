@@ -1,0 +1,63 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 passos",
+   "ousada": "ficha da foto de 31/12 com a posição em destaque",
+   "estranha": "calendário com o dia 31 circulado",
+   "escolhida": "ousada",
+   "por_que": "a ficha mostra a conta inteira em 1 segundo; o calendário entra só como contorno decorativo"
+  },
+  "quebra_de_padrao": "contorno de calendário sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "tabela 2026 × 2027",
+   "ousada": "barras vale × desconto × parte da empresa e '6%' gigante sangrando no s2",
+   "estranha": "catraca de ônibus dividindo a passagem",
+   "escolhida": "ousada",
+   "por_que": "barras do zero mostram quem paga quanto; a catraca não mostra o valor"
+  },
+  "quebra_de_padrao": "'6%' gigante sangrando no s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Quanto desconto de vale em janeiro?",
+   "apoio": "Desconto de 6% sobre o salário mínimo, em reais. Fonte: Lei 7.418/1985 e Decreto 13.219/2026.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "2026",
+      "valor": 97.26
+     },
+     {
+      "rotulo": "2027",
+      "valor": 104.58,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para refazer a conta"
+  },
+  "semente_trilha": 3642
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "lista de cadastro com dois nomes",
+   "ousada": "dois cartões de cadastro −12 e +12 no quadro 0 e '2×' gigante na cena 2",
+   "estranha": "produto com dois crachás",
+   "escolhida": "ousada",
+   "por_que": "o par −12/+12 é o gancho visual e já está na tela no quadro 0"
+  },
+  "quebra_de_padrao": "'2×' gigante sangrando na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3643
+ }
+]

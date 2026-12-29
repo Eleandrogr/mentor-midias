@@ -1,0 +1,50 @@
+{
+ "p1": [
+  {
+   "dado": "Bancos R$ 8.400, caixa R$ 600, a receber R$ 5.200, a pagar R$ 9.800, posição R$ 4.400",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados na arte ('exemplo' e 'Valores de exemplo. Anote os seus.'); 8.400 + 600 + 5.200 − 9.800 = 4.400, conferido em código e na planilha",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "O empregador paga a parcela do vale-transporte que exceder 6% do salário básico do trabalhador",
+   "fonte": "Lei nº 7.418, de 16/12/1985 (Planalto, texto compilado), art. 4º, parágrafo único",
+   "frase": "\"O empregador participará dos gastos de deslocamento do trabalhador com a ajuda de custo equivalente à parcela que exceder a 6% (seis por cento) de seu salário básico.\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7418compilado.htm"
+  },
+  {
+   "dado": "Funcionário custeia 6% do salário básico, excluídos adicionais; desconto proporcional aos vales concedidos; vale abaixo de 6% é descontado integralmente",
+   "fonte": "Decreto nº 10.854/2021, arts. 114 a 116 (texto em LegJur)",
+   "frase": "art. 114: \"O vale-transporte será custeado: I - pelo beneficiário, na parcela equivalente a seis por cento de seu salário básico ou vencimento\" ... \"II - pelo empregador, no que exceder à parcela de que trata o inciso I\"; art. 115: desconto proporcional à quantidade de vales concedida, salvo acordo coletivo; art. 116: \"na hipótese de a despesa com o seu deslocamento ser inferior a seis por cento do salário básico ou vencimento\", o vale antecipado é integralmente descontado",
+   "url": "https://www.legjur.com/legislacao/nivel/dec_00108542021/-capitulo-xiii-do-vale-transporte"
+  },
+  {
+   "dado": "Salário mínimo de R$ 1.743 a partir de 1º/01/2027",
+   "fonte": "Decreto nº 13.219, de 23/12/2026 (texto aberto em lex.com.br nesta pauta; Planalto aberto na pauta de 28/12)",
+   "frase": "art. 1º: \"o valor mensal do salário mínimo será de R$ 1.743,00 (mil setecentos e quarenta e três reais)\"",
+   "url": "https://www.lex.com.br/decreto-no-13-219-de-23-de-dezembro-de-2026/"
+  },
+  {
+   "dado": "Salário mínimo de R$ 1.621 em 2026",
+   "fonte": "Decreto nº 12.797, de 23/12/2025 (Planalto; conferido na pauta de 28/12)",
+   "frase": "\"A partir de 1º de janeiro de 2026, o valor do salário mínimo será de R$ 1.621,00\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+  },
+  {
+   "dado": "6% de 1.621 = 97,26; 6% de 1.743 = 104,58; +7,32; vale de R$ 220 (2 × R$ 5 × 22 dias); empresa paga 115,42",
+   "fonte": "exemplo (conta)",
+   "frase": "contas conferidas em código (gerar.py, asserts) e na planilha (LibreOffice: 104,58 e 115,42 na linha 5); passagem de R$ 5 e 22 dias são exemplo marcado nos slides",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Caneta azul cx 50 (cód. 1021) com −12 e CANETA AZ. CX50 (cód. 3307) com +12",
+   "fonte": "exemplo (conta)",
+   "frase": "produto, códigos e saldos de exemplo, marcados no vídeo ('exemplo' e 'Exemplo. Confira o seu cadastro.'); −12 + 12 = 0; a planilha marca os dois como possível duplicado (conferido no LibreOffice)",
+   "url": null
+  }
+ ]
+}

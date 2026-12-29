@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Quanto desconto de vale em janeiro?",
+ "apoio": "Desconto de 6% sobre o salário mínimo, em reais. Fonte: Lei 7.418/1985 e Decreto 13.219/2026.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "2026",
+    "valor": 97.26
+   },
+   {
+    "rotulo": "2027",
+    "valor": 104.58,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para refazer a conta"
+}
