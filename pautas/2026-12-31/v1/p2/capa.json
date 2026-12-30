@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Deixo o dinheiro do caixa parado na conta?",
+ "apoio": "R$ 20 mil de exemplo rendendo a Selic, antes do IR. Fonte: Banco Central, Copom (9/12/2026).",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "1 mês",
+    "valor": 216
+   },
+   {
+    "rotulo": "12 meses",
+    "valor": 2750,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para separar o caixa"
+}

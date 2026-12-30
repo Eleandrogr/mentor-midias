@@ -1,0 +1,306 @@
+{
+ "data": "2026-12-31",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Financeiro",
+ "pilar": "Financeiro",
+ "tema": "Quinta, 31 de dezembro: o obrigado de fim de ano para quem comprou (story), o dinheiro do caixa parado na conta com a Selic em 13,75% (carrossel) e o preço que mudou no caixa sem mudar na etiqueta (reel)",
+ "comentario": "",
+ "criado_em": "2026-12-30T09:12:42Z",
+ "atualizado_em": "2026-12-30T09:12:42Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 2/5: reel com o CTA de palavra-chave visível desde o quadro 0 (selo 'Comente ETIQUETA' no topo das cenas 1 a 3), em vez de só na última cena. Comparar com os reels de CTA só no fim: comentários com a palavra-chave por 100 de alcance e tempo médio assistido (não pode cair abaixo de 25%). 1/5 foi em 29/12 (DESCONTO). Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "confirme": [
+  "Story: 'Já agradeci quem comprou?', 'Pego', 'Mando' e a mensagem 'Obrigado por comprar com a gente em 2026' na sua voz. Se preferir, troque por 'Pegue', 'Mande'.",
+  "Story: a peça sai em 31/12 às 08:40. Você ou a equipe respondem ANO no dia 31 e em 1º de janeiro?",
+  "Carrossel: 'Deixo o dinheiro do caixa parado?', 'Somo', 'Deixo', 'Comparo' e 'Confiro' na sua voz. É orientação geral, com 'Não é recomendação de investimento' na arte. Se não quiser falar de aplicação, troque o s3 por 'Separo o caixa de janeiro'.",
+  "Carrossel: o exemplo usa R$ 20 mil rendendo 100% da Selic, antes do IR. Quer trocar por 'perto da Selic' ou por outro valor?",
+  "Reel: 'Subi o preço no caixa. A etiqueta ficou' e 'O reajuste que não entrou no caixa' na sua voz; 49,90/54,90 e 30 vendas são exemplo. Se não for o seu caso, troque por 'Vai subir o preço em janeiro? E a etiqueta?'.",
+  "Reel: o selo 'Comente ETIQUETA' fica no topo das cenas 1 a 3 (teste 2/5). Ok manter?"
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0. Segui, como nas pautas desde 13/12, porque aqui o conector só serve para ler métricas; sem reconectar a conta no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado); os testes de 19 a 29/12 seguem sem leitura. Sem prints do Mentor (marca/telas e marca/telas-site não existem): nenhuma peça mostra a tela do sistema. Carrossel (Financeiro) e reel (Contratos) não repetem Pessoas e Estoque de 30/12. Teste hoje (30/12 não teve). Tema descartado: o prazo de opção pelo Simples em janeiro. A LC 214/2025 mudou o art. 16, § 2º, da LC 123 para setembro, com efeitos a partir de 01/01/2027, e não consegui conferir a regra de transição; preferi não publicar. Vale perguntar ao contador se ainda há janela em janeiro de 2027. Selic: conferida na ata do Copom (cópia do PDF do Banco Central lida em 29/12). Lei 10.962/2004: conferida no Planalto (o leitor resumiu o art. 5º; o trecho 'o consumidor pagará o menor dentre eles' é literal).",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: conteúdo já visível no quadro 0 do reel e duração curta (12,6 s).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Quinta, 31/12 (véspera de Ano Novo). Último 1º quadro previsto: reel de 30/12 em night, então 31/12 abre em blue, cloud, night. 30/12: carrossel Pessoas e reel Estoque; 31/12: story Vendas, carrossel Financeiro e reel Contratos. Teste no reel (30/12 sem teste): CTA no quadro 0, 2/5."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Vendas",
+   "fundo": "blue",
+   "titulo": "Último dia do ano. Já agradeci quem comprou?",
+   "angulo": "mini-dica",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Vendas: no último dia do ano, mandar um obrigado sem oferta para os 20 clientes que mais compraram em 2026, pelo canal onde compraram, avisando o dia em que a loja volta em janeiro",
+    "cliente_ideal": "Dono de loja, clínica ou prestadora de serviço que vende para clientes conhecidos pelo WhatsApp e nunca fala com eles fora da venda",
+    "objetivo": "lead (resposta ANO)",
+    "cta": "Responda este story com ANO e eu te mando 3 mensagens prontas de Ano Novo",
+    "teste_do_envio": "Mandaria para o gerente ou para quem atende no WhatsApp, para dividirem a lista e mandarem as mensagens hoje"
+   },
+   "arte": "Último dia do ano. Já agradeci quem comprou? / Minha mensagem de hoje (modelo): Oi, [nome]. Obrigado por comprar com a gente em 2026. Feliz Ano Novo. Em janeiro, abrimos dia [dia]. / 1 Pego os 20 clientes que mais compraram · 2 Mando pelo canal onde compraram · 3 Sem oferta: hoje é só obrigado / Responda este story com ANO e eu te mando 3 mensagens prontas de Ano Novo. / Hoje, 12h15, no feed: o dinheiro parado na conta.",
+   "material": {
+    "nome": "3 mensagens prontas de Ano Novo (PDF: para quem mais comprou, para quem comprou uma vez e para cliente empresa, com o checklist de envio)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/modelo-mensagens-ano-novo.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "Sem número de fonte externa",
+     "fonte": "exemplo (conta)",
+     "frase": "a arte não tem dado; a mensagem é marcada como modelo e os campos [nome] e [dia] ficam em aberto",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p1/story.png",
+   "previa_asset": "5a8a1b2a6949771b1ce9a77c8e781983",
+   "midias_asset": [
+    "5a8a1b2a6949771b1ce9a77c8e781983"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 131,5; desvio 56,9)",
+     "conteúdo na área segura (topo 250, rodapé 340, laterais 88); título 96px, logo 64px",
+     "fundo blue (30/12 termina em night)",
+     "sem número: mensagem marcada como modelo",
+     "CTA ANO com PDF em materiais/ (1 página, aberto e conferido)",
+     "story aberto com Read: legível, nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Financeiro",
+   "fundo": "cloud",
+   "titulo": "Deixo o dinheiro do caixa parado na conta?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Financeiro: dinheiro do caixa parado na conta corrente rende zero; com a Selic em 13,75% ao ano (Copom, 9/12/2026), R$ 20 mil de exemplo renderiam cerca de R$ 216 no 1º mês e R$ 2.750 em 12 meses antes do IR; separar o que paga em 30 dias e aplicar só o que sobra, com resgate diário",
+    "cliente_ideal": "Dono de comércio ou de prestadora de serviço que fecha dezembro com saldo na conta da empresa e deixa tudo na conta corrente por medo de faltar",
+    "objetivo": "salvamento",
+    "cta": "Comente RENDE que eu te mando a planilha do caixa parado.",
+    "teste_do_envio": "Mandaria para o sócio ou para o contador, para decidirem juntos quanto fica na conta em janeiro"
+   },
+   "material": {
+    "nome": "Planilha do caixa parado (xlsx com fórmulas: saldo, contas dos próximos 30 dias, quanto fica na conta, quanto pode render e rendimento estimado em 1 e 12 meses pela Selic, antes do IR)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-caixa-parado.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "Selic em 13,75% ao ano",
+     "fonte": "Banco Central do Brasil, ata da 283ª reunião do Copom (8 e 9/12/2026), parágrafo 17",
+     "frase": "\"O Copom decidiu manter a taxa Selic em 13,75% a.a.\"",
+     "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+    },
+    {
+     "dado": "R$ 20.000 × 13,75% = R$ 2.750 em 12 meses; taxa mensal equivalente (1,1375^(1/12) − 1) = 1,079% → R$ 216 no 1º mês",
+     "fonte": "exemplo (conta)",
+     "frase": "conta conferida em código (gerar.py, assert) e na planilha (LibreOffice: 1,079% ao mês); saldo de R$ 20 mil é exemplo marcado nos slides; antes do IR",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/capa.png",
+   "previa_asset": "747a271b704ad00702d306f98c43e65a",
+   "midias_asset": [
+    "747a271b704ad00702d306f98c43e65a",
+    "75679c3e5eb7dfc51a8e19658fda7c3e",
+    "c0647c171993ae2211186fc4a715ea06",
+    "22f28d11d19f9cc28b94305af45a1c36",
+    "04b00bb1ba3f554db5b80750fb4a83b8"
+   ],
+   "posters_asset": [
+    null,
+    "2b0f849f7499673c7becd7501d45deab",
+    "1521eb67a9d4c7401183842d2b63e12b",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Deixo o dinheiro do caixa parado na conta?\n\nNa reunião de 9 de dezembro, o Banco Central manteve a Selic em 13,75% ao ano (ata da 283ª reunião do Copom).\n\nExemplo: R$ 20 mil parados na conta corrente rendem zero. Rendendo a Selic, seriam cerca de R$ 216 no 1º mês e R$ 2.750 em 12 meses, antes do imposto de renda.\n\nMas nem tudo pode ir para a aplicação. O que vou pagar em 30 dias fica na conta.\n\nFonte: Banco Central, ata do Copom: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf\n\nNa prática, esta semana:\n1. Somo o que pago em 30 dias: boletos, salários, impostos.\n2. Deixo esse valor na conta corrente.\n3. O resto vai para uma aplicação com resgate no mesmo dia.\n4. Comparo a taxa da aplicação com a Selic.\n5. Confiro IR e tarifa com o gerente e o contador.\n\nValores de exemplo. Não é recomendação de investimento: a aplicação do seu banco pode render menos que a Selic.\n\nComente RENDE que eu te mando a planilha do caixa parado.",
+     "hashtags": [
+      "#fluxodecaixa",
+      "#gestaofinanceira",
+      "#pequenasempresas",
+      "#selic",
+      "#gestao"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Você deixa o dinheiro da empresa parado na conta corrente?\n\nNa reunião de 9 de dezembro, o Banco Central manteve a Selic em 13,75% ao ano (ata da 283ª reunião do Copom).\n\nExemplo: R$ 20 mil parados na conta corrente rendem zero. Rendendo a Selic, seriam cerca de R$ 216 no 1º mês e R$ 2.750 em 12 meses, antes do imposto de renda.\n\nMas nem tudo pode ir para a aplicação. O que vou pagar em 30 dias fica na conta.\n\nFonte: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf\n\nNa prática: separe o que paga em 30 dias e aplique só o que sobra, com resgate no mesmo dia. Valores de exemplo; não é recomendação de investimento.\n\nComente RENDE que eu te mando a planilha do caixa parado.",
+     "hashtags": [
+      "#fluxodecaixa"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Fechei dezembro com saldo na conta da empresa. Deixo parado?\n\nNa reunião de 9 de dezembro, o Banco Central manteve a Selic em 13,75% ao ano (ata da 283ª reunião do Copom).\n\nExemplo: R$ 20 mil parados na conta corrente rendem zero. Rendendo a Selic, seriam cerca de R$ 216 no 1º mês e R$ 2.750 em 12 meses, antes do imposto de renda.\n\nMas nem tudo pode ir para a aplicação. O que vou pagar em 30 dias fica na conta.\n\nFonte: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf\n\nO que eu faria esta semana:\n1. Somo o que pago em 30 dias: boletos, salários, impostos.\n2. Deixo esse valor na conta corrente.\n3. O resto vai para uma aplicação com resgate no mesmo dia.\n4. Comparo a taxa da aplicação com a Selic.\n5. Confiro IR e tarifa com o gerente e o contador.\n\nValores de exemplo. Não é recomendação de investimento: a aplicação do seu banco pode render menos que a Selic.\n\nComente RENDE que eu te mando a planilha do caixa parado.",
+     "hashtags": [
+      "#gestaofinanceira",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (1 mês × 12 meses rendendo a Selic), sem número gigante; conferir_capa ok (brilho 224,9; desvio 56,7); legível no recorte 3:4",
+     "s2 (night, 5,6 s) e s3 (blue, 5,2 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s",
+     "Facebook 1080x1920 e LinkedIn 1080x1350, 20,7 s; 1º quadro ok (brilho 230,2 e 224,2); maior pausa 1,1 s (FB) e 0,2 s (LI); áudio ok",
+     "1ª versão do vídeo do Facebook reprovada no teste da pausa (2,1 s no s2); entrou pulso no 1º cartão; depois a linha de fonte passou da área segura e foi encurtada",
+     "Selic conferida na ata do Copom (PDF do Banco Central); fonte em todos os slides com número; link na legenda",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA RENDE com planilha em materiais/ (recalculada no LibreOffice)"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": true,
+   "modulo": "Contratos",
+   "fundo": "night",
+   "titulo": "Subi o preço no caixa. A etiqueta ficou.",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Contratos (direito do consumidor): no reajuste de janeiro, o preço muda no caixa e a etiqueta fica; com preços diferentes para o mesmo produto, o consumidor paga o menor (Lei 10.962/2004, art. 5º); exemplo: etiqueta R$ 49,90, caixa R$ 54,90, 30 vendas = R$ 150 do reajuste que não entraram",
+    "cliente_ideal": "Dono de loja de varejo, farmácia ou mercadinho que vai reajustar preços no começo de janeiro e troca etiquetas à mão",
+    "objetivo": "alcance",
+    "cta": "Comente ETIQUETA que eu te mando o checklist da troca de preço.",
+    "teste_do_envio": "Mandaria para o gerente da loja ou para quem cuida das etiquetas, para trocarem preço e etiqueta no mesmo dia"
+   },
+   "material": {
+    "nome": "Checklist da troca de preço (PDF: antes, no dia e depois da troca, com a conta pronta do exemplo e a fonte)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/checklist-troca-de-preco.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "Preços diferentes para o mesmo produto: o consumidor paga o menor",
+     "fonte": "Lei nº 10.962, de 11/10/2004 (Planalto), art. 5º",
+     "frase": "\"o consumidor pagará o menor dentre eles\" (divergência de preços entre os sistemas de informação de preços do estabelecimento)",
+     "url": "https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Lei/L10.962.htm"
+    },
+    {
+     "dado": "Etiqueta R$ 49,90, caixa R$ 54,90, 30 unidades → R$ 5 × 30 = R$ 150",
+     "fonte": "exemplo (conta)",
+     "frase": "preços e quantidade de exemplo, marcados no vídeo ('exemplo' e 'Exemplo. Fonte: Lei 10.962/2004, art. 5º'); conta conferida em código (assert)",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p3/poster_reel.jpg",
+   "previa_asset": "610e6dc9bf30111847fa67ed16ccb5c7",
+   "midias_asset": [
+    "4f763fbe16155785b2ff8f622c8724ec"
+   ],
+   "posters_asset": [
+    "610e6dc9bf30111847fa67ed16ccb5c7"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2026-12-31/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Subi o preço no caixa. A etiqueta ficou com o preço de dezembro.\n\nPela Lei 10.962/2004 (art. 5º), se o mesmo produto tem preços diferentes na loja, o consumidor paga o menor. Fonte: https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Lei/L10.962.htm\n\nExemplo: etiqueta R$ 49,90, caixa R$ 54,90. Vendi 30 pela etiqueta: R$ 150 do reajuste que não entraram no caixa.\n\nNa prática, esta semana:\n1. Troco preço e etiqueta no mesmo dia.\n2. Confiro 10 itens: etiqueta × caixa.\n3. Site e vitrine com o mesmo preço.\n\nValores de exemplo.\n\nComente ETIQUETA que eu te mando o checklist da troca de preço.",
+     "hashtags": [
+      "#varejo",
+      "#precificacao",
+      "#direitodoconsumidor",
+      "#pequenasempresas",
+      "#gestao"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Vai reajustar preço em janeiro? A etiqueta muda junto?\n\nSe o mesmo produto tem dois preços na loja, o cliente paga o menor (Lei 10.962/2004, art. 5º): https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Lei/L10.962.htm\n\nExemplo: etiqueta R$ 49,90 e caixa R$ 54,90. Em 30 vendas, R$ 150 a menos. Troque preço e etiqueta no mesmo dia.\n\nComente ETIQUETA que eu te mando o checklist da troca de preço.",
+     "hashtags": [
+      "#varejo"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,6 s, 4 cenas; etiqueta 49,90 e selo 'Comente ETIQUETA' visíveis no quadro 0; conferir_capa ok (brilho 48,1; desvio 42,7)",
+     "reel.py: área segura ok, maior pausa 0,9 s, áudio com 13 efeitos",
+     "1ª versão: o selo do teste não aparecia (o estilo herdado escondia .chip) e a cena 1 tinha metade de baixo vazia; corrigido (selo visível e pergunta 'Qual o cliente paga?')",
+     "lei conferida no Planalto; fonte na cena 2 e link na legenda; valores marcados como exemplo",
+     "fundo night no 1º quadro; logo ≥ 48px em todas as cenas",
+     "CTA ETIQUETA com checklist em materiais/ (1 página)",
+     "folha de contato aberta: nada cortado; miniatura em 1,5 s"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 passos",
+   "ousada": "cartão da mensagem pronta com os campos [nome] e [dia] em destaque",
+   "estranha": "balão de conversa gigante",
+   "escolhida": "ousada",
+   "por_que": "o modelo da mensagem já é a dica; o balão entra só como contorno decorativo"
+  },
+  "quebra_de_padrao": "contorno de balão de conversa sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "tabela parado × aplicado",
+   "ousada": "barras R$ 0 × R$ 2.750 e 'R$ 0' gigante sangrando no s2",
+   "estranha": "cofre vazio",
+   "escolhida": "ousada",
+   "por_que": "barras do zero mostram o que o dinheiro parado deixa de render"
+  },
+  "quebra_de_padrao": "'R$ 0' gigante sangrando no s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Deixo o dinheiro do caixa parado na conta?",
+   "apoio": "R$ 20 mil de exemplo rendendo a Selic, antes do IR. Fonte: Banco Central, Copom (9/12/2026).",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "1 mês",
+      "valor": 216
+     },
+     {
+      "rotulo": "12 meses",
+      "valor": 2750,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para separar o caixa"
+  },
+  "semente_trilha": 3644
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "lista de preços",
+   "ousada": "duas etiquetas 49,90 × 54,90 no quadro 0 e 'menor' gigante na cena 2",
+   "estranha": "etiqueta descolando",
+   "escolhida": "ousada",
+   "por_que": "o par de preços é o gancho visual e já está na tela no quadro 0, junto do selo do teste"
+  },
+  "quebra_de_padrao": "'menor' gigante sangrando na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3645
+ }
+]

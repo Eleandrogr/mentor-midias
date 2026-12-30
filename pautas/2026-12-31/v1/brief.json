@@ -1,0 +1,40 @@
+{
+ "contexto": "Quinta, 31/12 (véspera de Ano Novo). Último 1º quadro previsto: reel de 30/12 em night, então 31/12 abre em blue, cloud, night. 30/12: carrossel Pessoas e reel Estoque; 31/12: story Vendas, carrossel Financeiro e reel Contratos. Teste no reel (30/12 sem teste): CTA no quadro 0, 2/5.",
+ "teste": {
+  "peca": "p3",
+  "descricao": "Teste 2/5: reel com o CTA de palavra-chave visível desde o quadro 0 (selo 'Comente ETIQUETA' no topo das cenas 1 a 3), em vez de só na última cena. Comparar com os reels de CTA só no fim: comentários com a palavra-chave por 100 de alcance e tempo médio assistido (não pode cair abaixo de 25%). 1/5 foi em 29/12 (DESCONTO). Só dá para ler o resultado com o Buffer reconectado ou com prints dos Insights."
+ },
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Vendas",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Vendas: no último dia do ano, mandar um obrigado sem oferta para os 20 clientes que mais compraram em 2026, pelo canal onde compraram, avisando o dia em que a loja volta em janeiro",
+  "cliente_ideal": "Dono de loja, clínica ou prestadora de serviço que vende para clientes conhecidos pelo WhatsApp e nunca fala com eles fora da venda",
+  "objetivo": "lead (resposta ANO)",
+  "cta": "Responda este story com ANO e eu te mando 3 mensagens prontas de Ano Novo",
+  "teste_do_envio": "Mandaria para o gerente ou para quem atende no WhatsApp, para dividirem a lista e mandarem as mensagens hoje"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Financeiro",
+  "angulo": "educativo",
+  "tema": "Financeiro: dinheiro do caixa parado na conta corrente rende zero; com a Selic em 13,75% ao ano (Copom, 9/12/2026), R$ 20 mil de exemplo renderiam cerca de R$ 216 no 1º mês e R$ 2.750 em 12 meses antes do IR; separar o que paga em 30 dias e aplicar só o que sobra, com resgate diário",
+  "cliente_ideal": "Dono de comércio ou de prestadora de serviço que fecha dezembro com saldo na conta da empresa e deixa tudo na conta corrente por medo de faltar",
+  "objetivo": "salvamento",
+  "cta": "Comente RENDE que eu te mando a planilha do caixa parado.",
+  "teste_do_envio": "Mandaria para o sócio ou para o contador, para decidirem juntos quanto fica na conta em janeiro"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Contratos",
+  "angulo": "dor",
+  "tema": "Contratos (direito do consumidor): no reajuste de janeiro, o preço muda no caixa e a etiqueta fica; com preços diferentes para o mesmo produto, o consumidor paga o menor (Lei 10.962/2004, art. 5º); exemplo: etiqueta R$ 49,90, caixa R$ 54,90, 30 vendas = R$ 150 do reajuste que não entraram",
+  "cliente_ideal": "Dono de loja de varejo, farmácia ou mercadinho que vai reajustar preços no começo de janeiro e troca etiquetas à mão",
+  "objetivo": "alcance",
+  "cta": "Comente ETIQUETA que eu te mando o checklist da troca de preço.",
+  "teste_do_envio": "Mandaria para o gerente da loja ou para quem cuida das etiquetas, para trocarem preço e etiqueta no mesmo dia"
+ }
+}

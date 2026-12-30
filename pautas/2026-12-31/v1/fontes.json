@@ -1,0 +1,38 @@
+{
+ "p1": [
+  {
+   "dado": "Sem número de fonte externa",
+   "fonte": "exemplo (conta)",
+   "frase": "a arte não tem dado; a mensagem é marcada como modelo e os campos [nome] e [dia] ficam em aberto",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "Selic em 13,75% ao ano",
+   "fonte": "Banco Central do Brasil, ata da 283ª reunião do Copom (8 e 9/12/2026), parágrafo 17",
+   "frase": "\"O Copom decidiu manter a taxa Selic em 13,75% a.a.\"",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "dado": "R$ 20.000 × 13,75% = R$ 2.750 em 12 meses; taxa mensal equivalente (1,1375^(1/12) − 1) = 1,079% → R$ 216 no 1º mês",
+   "fonte": "exemplo (conta)",
+   "frase": "conta conferida em código (gerar.py, assert) e na planilha (LibreOffice: 1,079% ao mês); saldo de R$ 20 mil é exemplo marcado nos slides; antes do IR",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "Preços diferentes para o mesmo produto: o consumidor paga o menor",
+   "fonte": "Lei nº 10.962, de 11/10/2004 (Planalto), art. 5º",
+   "frase": "\"o consumidor pagará o menor dentre eles\" (divergência de preços entre os sistemas de informação de preços do estabelecimento)",
+   "url": "https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Lei/L10.962.htm"
+  },
+  {
+   "dado": "Etiqueta R$ 49,90, caixa R$ 54,90, 30 unidades → R$ 5 × 30 = R$ 150",
+   "fonte": "exemplo (conta)",
+   "frase": "preços e quantidade de exemplo, marcados no vídeo ('exemplo' e 'Exemplo. Fonte: Lei 10.962/2004, art. 5º'); conta conferida em código (assert)",
+   "url": null
+  }
+ ]
+}
