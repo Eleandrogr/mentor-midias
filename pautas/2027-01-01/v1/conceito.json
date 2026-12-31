@@ -1,0 +1,63 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 itens",
+   "ousada": "cartão 'Meu painel de segunda' com os 3 números",
+   "estranha": "relógio gigante",
+   "escolhida": "ousada",
+   "por_que": "o cartão já é a dica; o contorno de relógio entra só como decoração"
+  },
+  "quebra_de_padrao": "contorno de relógio sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "lista de datas",
+   "ousada": "barras 7 dia útil × 3 sábado e '2027' gigante sangrando no s2",
+   "estranha": "calendário rasgado",
+   "escolhida": "ousada",
+   "por_que": "as barras mostram de cara quantos feriados mexem na escala"
+  },
+  "quebra_de_padrao": "'2027' gigante sangrando no s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Vou montar a escala de 2027. Que feriado cai em dia útil?",
+   "apoio": "Feriados nacionais do calendário oficial de 2027. Fonte: Portaria MGI nº 10.334/2026.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Sábado",
+      "valor": 3
+     },
+     {
+      "rotulo": "Dia útil",
+      "valor": 7,
+      "destaque": true
+     }
+    ]
+   },
+   "chamada": "Arraste para fechar a escala"
+  },
+  "semente_trilha": 3646
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "tabela por hora",
+   "ousada": "barras por hora no quadro 0 com a 1ª hora em destaque e '8h' gigante na cena 2",
+   "estranha": "relógio girando",
+   "escolhida": "ousada",
+   "por_que": "a barra curta das 8h é o gancho visual e está na tela no quadro 0"
+  },
+  "quebra_de_padrao": "'8h' gigante sangrando na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3647
+ }
+]

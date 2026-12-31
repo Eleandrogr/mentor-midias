@@ -1,0 +1,20 @@
+{
+ "fundo": "cloud",
+ "titulo": "Vou montar a escala de 2027. Que feriado cai em dia útil?",
+ "apoio": "Feriados nacionais do calendário oficial de 2027. Fonte: Portaria MGI nº 10.334/2026.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Sábado",
+    "valor": 3
+   },
+   {
+    "rotulo": "Dia útil",
+    "valor": 7,
+    "destaque": true
+   }
+  ]
+ },
+ "chamada": "Arraste para fechar a escala"
+}

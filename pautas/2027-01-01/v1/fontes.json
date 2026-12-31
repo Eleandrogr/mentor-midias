@@ -1,0 +1,32 @@
+{
+ "p1": [
+  {
+   "dado": "Sem número de fonte externa",
+   "fonte": "exemplo (conta)",
+   "frase": "a arte não tem dado; '5 minutos' e '7 dias' são a proposta do painel, não estatística",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "10 feriados nacionais em 2027 (1/1, 26/3, 21/4, 1/5, 7/9, 12/10, 2/11, 15/11, 20/11, 25/12); Carnaval 8 e 9/2 e Corpus Christi 27/5 como ponto facultativo",
+   "fonte": "Ministério da Gestão e da Inovação em Serviços Públicos, Portaria MGI nº 10.334, de 28/12/2026, art. 1º (DOU de 29/12/2026)",
+   "frase": "\"Ficam divulgados os dias de feriados nacionais e estabelecidos os dias de ponto facultativo no ano de 2027\" (art. 1º, seguido da lista de datas)",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+  },
+  {
+   "dado": "7 em dia útil, 3 no sábado, 3 na terça, 3 na sexta ou segunda",
+   "fonte": "exemplo (conta)",
+   "frase": "dia da semana calculado em código (gerar.py, assert) e por fórmula na planilha (LibreOffice: 10, 7, 3, 3)",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "8h às 9h R$ 180, 11h às 12h R$ 820, 16h às 17h R$ 1.050; 3 pessoas → R$ 60 e R$ 350 por pessoa",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados no vídeo ('exemplo' e 'Exemplo: vendas de um sábado'); conta conferida em código (assert) e na planilha (LibreOffice: R$ 60 e R$ 350)",
+   "url": null
+  }
+ ]
+}

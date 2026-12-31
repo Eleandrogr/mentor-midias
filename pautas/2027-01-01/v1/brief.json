@@ -1,0 +1,37 @@
+{
+ "contexto": "Sexta, 1º/1/2027 (feriado). Último 1º quadro previsto: reel de 31/12 em night, então 1º/1 abre em blue, cloud, night. 31/12: story Vendas, carrossel Financeiro e reel Contratos; 1º/1: story Financeiro, carrossel Pessoas e reel Vendas. Sem teste (31/12 teve o 2/5).",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Financeiro",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Financeiro: começar 2027 com um painel de segunda-feira de 5 minutos (caixa hoje, vendas da semana, contas dos próximos 7 dias)",
+  "cliente_ideal": "Dono de comércio ou de prestadora de serviço que só olha o caixa quando falta dinheiro e quer começar o ano com uma rotina simples",
+  "objetivo": "lead (resposta SEGUNDA)",
+  "cta": "Responda este story com SEGUNDA e eu te mando o painel de 5 números da semana",
+  "teste_do_envio": "Mandaria para o sócio ou para quem cuida do financeiro, para combinarem o horário do painel toda segunda"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Pessoas",
+  "angulo": "educativo",
+  "tema": "Pessoas: os 10 feriados nacionais de 2027 (Portaria MGI nº 10.334/2026), 7 em dia útil e 3 no sábado; 3 na terça (ponte); Carnaval é ponto facultativo; montar a escala do ano em janeiro",
+  "cliente_ideal": "Dono de loja, clínica ou prestadora de serviço com 3 a 20 funcionários que monta a escala mês a mês e descobre o feriado na véspera",
+  "objetivo": "salvamento",
+  "cta": "Comente FERIADOS que eu te mando o calendário de 2027 para a escala.",
+  "teste_do_envio": "Mandaria para o gerente ou para quem faz a escala, e para o contador conferir a convenção coletiva"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Vendas",
+  "angulo": "dor",
+  "tema": "Vendas: olhar as vendas por hora do dia para pôr a equipe onde a venda está; exemplo de um sábado: 8h às 9h R$ 180 com 3 pessoas (R$ 60 por pessoa) × 16h às 17h R$ 1.050 com 3 pessoas (R$ 350 por pessoa)",
+  "cliente_ideal": "Dono de loja de rua, padaria ou farmácia que abre cedo com a equipe toda e sente a loja vazia na primeira hora",
+  "objetivo": "alcance",
+  "cta": "Comente HORA que eu te mando a planilha de vendas por hora.",
+  "teste_do_envio": "Mandaria para o gerente da loja, para revisarem juntos a escala de entrada e de almoço de janeiro"
+ }
+}
