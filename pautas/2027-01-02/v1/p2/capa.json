@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Arrumei a gaveta. Jogo fora as notas de 2021?",
+ "apoio": "Regra geral dos impostos. Fonte: CTN (Lei 5.172/1966), arts. 173 e 174.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Lançar",
+    "valor": 5
+   },
+   {
+    "rotulo": "Cobrar",
+    "valor": 5,
+    "destaque": true
+   }
+  ],
+  "sufixo": " anos"
+ },
+ "chamada": "Arraste antes de jogar fora"
+}

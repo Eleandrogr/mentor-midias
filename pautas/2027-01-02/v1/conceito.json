@@ -1,0 +1,65 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 itens",
+   "ousada": "cartão 'Reunião antes de abrir' com os 3 pontos",
+   "estranha": "relógio marcando 10 minutos",
+   "escolhida": "ousada",
+   "por_que": "o cartão já é a pauta; o contorno de relógio entra só como decoração"
+  },
+  "quebra_de_padrao": "contorno de relógio sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "lista de prazos",
+   "ousada": "linha do tempo 2021 → 2026 com o 5º ano em destaque e '5 anos' gigante no fundo do s2",
+   "estranha": "gaveta abrindo",
+   "escolhida": "ousada",
+   "por_que": "a linha do tempo mostra de cara onde o prazo começa e termina"
+  },
+  "quebra_de_padrao": "'5 anos' gigante sangrando na base do s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Arrumei a gaveta. Jogo fora as notas de 2021?",
+   "apoio": "Regra geral dos impostos. Fonte: CTN (Lei 5.172/1966), arts. 173 e 174.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Lançar",
+      "valor": 5
+     },
+     {
+      "rotulo": "Cobrar",
+      "valor": 5,
+      "destaque": true
+     }
+    ],
+    "sufixo": " anos"
+   },
+   "chamada": "Arraste antes de jogar fora"
+  },
+  "semente_trilha": 3648
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "texto da lei",
+   "ousada": "cartão do orçamento no quadro 0 com 'Válido até: ?' pulsando e calendário de 20 a 30/12 na cena 2",
+   "estranha": "orçamento rasgando",
+   "escolhida": "ousada",
+   "por_que": "o campo vazio do 'válido até' é o gancho e está na tela no quadro 0"
+  },
+  "quebra_de_padrao": "'10' gigante sangrando na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 3649,
+  "teste": "selo 'Comente VALIDADE' nas cenas 1 a 3"
+ }
+]

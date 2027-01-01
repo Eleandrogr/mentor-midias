@@ -1,0 +1,50 @@
+{
+ "p1": [
+  {
+   "dado": "Sem número de fonte externa",
+   "fonte": "exemplo (conta)",
+   "frase": "a arte não tem dado; '10 minutos' é a proposta da reunião, não estatística",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "5 anos para o fisco lançar, contados do 1º dia do ano seguinte",
+   "fonte": "Código Tributário Nacional (Lei 5.172/1966), art. 173, I (Planalto)",
+   "frase": "\"O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/L5172compilado.htm"
+  },
+  {
+   "dado": "mais 5 anos para cobrar o imposto lançado; livros e comprovantes guardados até a prescrição",
+   "fonte": "CTN, art. 174 e art. 195, parágrafo único (Planalto)",
+   "frase": "art. 174: \"A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.\" art. 195, p. único: os livros obrigatórios e os comprovantes dos lançamentos devem ser conservados até a prescrição dos créditos",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/L5172compilado.htm"
+  },
+  {
+   "dado": "Simples: guardar os documentos da apuração enquanto não decorrido o prazo decadencial e não prescritas as ações",
+   "fonte": "Lei Complementar 123/2006, art. 26, II (texto atualizado, Câmara dos Deputados)",
+   "frase": "ME e EPP do Simples devem manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos enquanto não decorrido o prazo decadencial e não prescritas eventuais ações",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.pdf"
+  },
+  {
+   "dado": "Nota de março de 2021 → prazo até 31/12/2026",
+   "fonte": "exemplo (conta)",
+   "frase": "exemplo de data aplicando o art. 173, I (começa em 1º/1/2022, 5 anos); marcado 'Exemplo de data' no slide",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "orçamento sem prazo combinado vale 10 dias do recebimento; aprovado, só muda com acordo",
+   "fonte": "Código de Defesa do Consumidor (Lei 8.078/1990), art. 40, §§ 1º e 2º (Planalto)",
+   "frase": "§ 1º: salvo estipulação em contrário, o valor orçado terá validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor; § 2º: uma vez aprovado, o orçamento obriga os contraentes e só pode ser alterado mediante livre negociação das partes",
+   "url": "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  {
+   "dado": "Pintura da fachada R$ 4.800, entregue em 20/12, vencido em 30/12",
+   "fonte": "exemplo (conta)",
+   "frase": "valores e datas de exemplo, marcados no vídeo ('exemplo'); 20/12 + 10 dias = 30/12 conferido em código (assert) e na planilha (LibreOffice)",
+   "url": null
+  }
+ ]
+}
