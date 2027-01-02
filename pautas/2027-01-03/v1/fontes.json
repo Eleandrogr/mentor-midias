@@ -1,0 +1,32 @@
+{
+ "p1": [
+  {
+   "dado": "Sem número de fonte externa",
+   "fonte": "exemplo (conta)",
+   "frase": "a arte não tem dado; '5 minutos' é a proposta de leitura, não estatística",
+   "url": null
+  }
+ ],
+ "p2": [
+  {
+   "dado": "4 por dia × 20 dias = 80 peças; tenho 40; peço 40; acaba no 10º dia",
+   "fonte": "exemplo (conta)",
+   "frase": "valores de exemplo, marcados em todos os slides ('Valores de exemplo'); contas conferidas em código (assert) e na planilha (LibreOffice)",
+   "url": null
+  }
+ ],
+ "p3": [
+  {
+   "dado": "contrato de experiência de no máximo 90 dias; prorrogado mais de uma vez passa a valer sem prazo",
+   "fonte": "CLT (Decreto-Lei 5.452/1943), art. 445, parágrafo único, e art. 451 (Planalto)",
+   "frase": "art. 445, parágrafo único: \"O contrato de experiência não poderá exceder de 90 (noventa) dias.\" art. 451: \"O contrato de trabalho por prazo determinado que, tácita ou expressamente, for prorrogado mais de uma vez passará a vigorar sem determinação de prazo.\"",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "dado": "Início em 1º/12/2026, 45 + 45 dias: 1º prazo vence em 14/01/2027, limite em 28/02/2027",
+   "fonte": "exemplo (conta)",
+   "frase": "datas de exemplo, marcadas no vídeo ('exemplo'); contadas em dias corridos incluindo o dia do início, conferidas em código (assert) e na planilha (LibreOffice)",
+   "url": null
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+[
+ {
+  "peca": "p1",
+  "big_ideas": {
+   "segura": "pergunta + 3 itens",
+   "ousada": "cartão 'Olho a apólice hoje' com os 3 pontos",
+   "estranha": "escudo rachado",
+   "escolhida": "ousada",
+   "por_que": "o cartão já é o checklist; o contorno de escudo entra só como decoração"
+  },
+  "quebra_de_padrao": "contorno de escudo sangrando pela direita",
+  "formato": "story",
+  "fundo_inicial": "blue"
+ },
+ {
+  "peca": "p2",
+  "big_ideas": {
+   "segura": "lista de passos",
+   "ousada": "barras 'preciso 80 × tenho 40' e 20 quadradinhos de dias, com 10 vazios, e '20 dias' gigante no fundo do s2",
+   "estranha": "prateleira esvaziando",
+   "escolhida": "ousada",
+   "por_que": "os dias vazios mostram de cara o buraco na prateleira"
+  },
+  "quebra_de_padrao": "'20 dias' gigante sangrando na base do s2",
+  "formato": "carrossel",
+  "fundo_inicial": "cloud",
+  "capa": {
+   "fundo": "cloud",
+   "titulo": "Meu fornecedor vai dar férias coletivas. Meu estoque aguenta?",
+   "apoio": "Vendo 4 por dia e ele volta em 20 dias. Valores de exemplo.",
+   "previa": {
+    "tipo": "barras",
+    "series": [
+     {
+      "rotulo": "Preciso",
+      "valor": 80
+     },
+     {
+      "rotulo": "Tenho",
+      "valor": 40,
+      "destaque": true
+     }
+    ],
+    "sufixo": " peças"
+   },
+   "chamada": "Arraste e faça a conta"
+  },
+  "semente_trilha": 32
+ },
+ {
+  "peca": "p3",
+  "big_ideas": {
+   "segura": "texto da lei",
+   "ousada": "cartão do contrato no quadro 0 com 'Vence em: ?' pulsando e linha do tempo 45 + 45 dias na cena 2",
+   "estranha": "cronômetro de 90 dias",
+   "escolhida": "ousada",
+   "por_que": "o campo vazio do vencimento é o gancho e está na tela no quadro 0"
+  },
+  "quebra_de_padrao": "'90' gigante sangrando na cena 2",
+  "formato": "reel",
+  "fundo_inicial": "night",
+  "semente_trilha": 33
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "fundo": "cloud",
+ "titulo": "Meu fornecedor vai dar férias coletivas. Meu estoque aguenta?",
+ "apoio": "Vendo 4 por dia e ele volta em 20 dias. Valores de exemplo.",
+ "previa": {
+  "tipo": "barras",
+  "series": [
+   {
+    "rotulo": "Preciso",
+    "valor": 80
+   },
+   {
+    "rotulo": "Tenho",
+    "valor": 40,
+    "destaque": true
+   }
+  ],
+  "sufixo": " peças"
+ },
+ "chamada": "Arraste e faça a conta"
+}

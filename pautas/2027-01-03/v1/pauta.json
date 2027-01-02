@@ -1,0 +1,297 @@
+{
+ "data": "2027-01-03",
+ "versao": 1,
+ "status": "pendente",
+ "regras": "v2",
+ "volume": "v3",
+ "modulo": "Estoque",
+ "pilar": "Estoque",
+ "tema": "Domingo, 3 de janeiro de 2027: quando vence o seguro da loja (story), o estoque até a volta do fornecedor em férias coletivas (carrossel) e o prazo do contrato de experiência de quem entrou em dezembro (reel)",
+ "comentario": "",
+ "criado_em": "2027-01-02T09:12:14Z",
+ "atualizado_em": "2027-01-02T09:12:14Z",
+ "prazo_texto": "Aprove até as 21h de hoje",
+ "teste": null,
+ "confirme": [
+  "Story: 'Quando vence o seguro da minha loja?', 'Olho a apólice hoje' e 'Ligo para o corretor na segunda' na sua voz. Você revisa o seguro assim? Se não, troque por 'Você sabe quando vence o seguro da sua loja?'.",
+  "Story: a peça sai no domingo, 3/1, às 08:40. Você ou a equipe respondem SEGURO no domingo?",
+  "Carrossel: 'A conta que eu faço antes de ele fechar', 'Pergunto aos 5 principais fornecedores' na sua voz; 4 por dia, 20 dias e 40 peças são exemplo. Se preferir, troque por 'A conta para fazer antes de ele fechar'.",
+  "Reel: 'Contratei em 1º/12 com 45 dias de experiência' na sua voz; datas de exemplo. Se não for o seu caso, troque por 'Contratou em 1º/12 com 45 dias de experiência?'.",
+  "Reel (trabalhista): 'Passou de 90 dias, vira contrato sem prazo' e 'prorrogo por escrito' (recomendação, não exigência da lei). Quer que o contador revise antes de publicar?",
+  "Produto: o Mentor mostra a venda média por dia de cada produto e o estoque de hoje? E avisa o vencimento do contrato de experiência no módulo Pessoas? Se sim, posso pôr a tela no slide 3 do carrossel ou no passo 1 do reel, se você mandar o print."
+ ],
+ "observacoes": "As 3 peças foram produzidas. BUFFER: list_posts na organização da Mentor (6aefab98f8cdcb8bed5e3fe8) devolveu de novo 'GraphQL error: Account is not allowed to perform this action' (HTTP 403), com saldo de créditos da API em 0. Segui, como nas pautas desde 13/12, porque aqui o conector só serve para ler métricas; sem reconectar a conta no Buffer, esta pauta também não será agendada. Sem métricas novas: usados os aprendizados de 10/12 (config/aprendizados não foi regravado); os testes de 19/12 a 2/1 seguem sem leitura. Sem prints do Mentor (marca/telas e marca/telas-site não existem) e sem vídeo de gente real novo: nenhuma peça mostra a tela do sistema. Carrossel (Estoque) e reel (Pessoas) não repetem Financeiro e Contratos de 2/1. Dia sem teste (3/5 foi em 2/1; o 4/5 do CTA no quadro 0 fica para 4/1). Ponto de pedido geral já saiu em 21/11; aqui o ângulo é o fornecedor que para em janeiro. Reel: conteúdo trabalhista geral (CLT, arts. 445 e 451); 'passou de 90 dias vira contrato sem prazo' é a leitura corrente desses artigos: vale o contador de vocês olhar antes de aprovar.",
+ "aprendizados_usados": [
+  "Story acima do carrossel em todos os dias comparáveis (confiança média): story PNG com CTA de resposta e chamada para o carrossel.",
+  "Story em PNG (story em vídeo descartado em 07/12).",
+  "Problema de gancho: conteúdo já visível no quadro 0 do reel e duração curta (12,6 s).",
+  "Teste de 1 post a cada 2 dias: 3/1 sem teste (3/5 em 2/1).",
+  "Aprendizados de 10/12 (sem leitura nova: Buffer 403)."
+ ],
+ "brief": {
+  "contexto": "Domingo, 3/1/2027. Último 1º quadro previsto: reel de 2/1 em night, então 3/1 abre em blue, cloud, night. 2/1: story Pessoas, carrossel Financeiro e reel Contratos; 3/1: story Contratos, carrossel Estoque e reel Pessoas. Sem teste (3/5 do CTA no quadro 0 em 2/1)."
+ },
+ "pecas": [
+  {
+   "id": "p1",
+   "ordem": 1,
+   "formato": "story",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Contratos",
+   "fundo": "blue",
+   "titulo": "Domingo, 3/1. Quando vence o seguro da minha loja?",
+   "angulo": "pergunta do dia",
+   "brief": {
+    "angulo": "pergunta do dia / mini-dica",
+    "tema": "Contratos: ler a apólice do seguro da loja no começo do ano — fim da vigência, valor segurado comparado com o estoque e os equipamentos de hoje, franquia e exclusões",
+    "cliente_ideal": "Dono de loja, oficina ou clínica que contratou o seguro há anos, renova sem ler e não sabe se o valor segurado ainda cobre o estoque e os equipamentos",
+    "objetivo": "lead (resposta SEGURO)",
+    "cta": "Responda este story com SEGURO e eu te mando o checklist da apólice",
+    "teste_do_envio": "Mandaria para o sócio ou para o corretor, para revisarem a apólice juntos na segunda"
+   },
+   "arte": "Domingo, 3/1. Quando vence o seguro da minha loja? / Olho a apólice hoje (5 minutos): 1 A data de fim da vigência · 2 Valor segurado × estoque e equipamentos de hoje · 3 O que não cobre: franquia e exclusões / Dúvida? Ligo para o corretor na segunda. / Responda este story com SEGURO e eu te mando o checklist da apólice. / Hoje, 12h15, no feed: fornecedor de férias e o meu estoque.",
+   "material": {
+    "nome": "Checklist da apólice do seguro da loja (PDF: vigência e renovação, valor segurado × estoque e equipamentos, coberturas, franquia, exclusões e mensagem pronta para o corretor)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/checklist-apolice-do-seguro.pdf"
+   },
+   "fontes": [
+    {
+     "dado": "Sem número de fonte externa",
+     "fonte": "exemplo (conta)",
+     "frase": "a arte não tem dado; '5 minutos' é a proposta de leitura, não estatística",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p1/story.png",
+   "previa_asset": "87a56881c478014a77f2f5d128c4d11e",
+   "midias_asset": [
+    "87a56881c478014a77f2f5d128c4d11e"
+   ],
+   "posters_asset": [
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p1/story.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p1/story.png",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "08:40",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "facebook": {
+     "horario": "08:45",
+     "legenda": "",
+     "hashtags": [],
+     "tipo": "story"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "PNG 1080x1920; conferir_capa ok (brilho 134,9; desvio 59,1)",
+     "conteúdo na área segura (topo 250, rodapé 340, laterais 88); título 96px, logo 64px",
+     "fundo blue (2/1 termina em night)",
+     "sem número de fonte externa",
+     "CTA SEGURO com o checklist da apólice em PDF (1 página) em materiais/",
+     "story aberto com Read: legível, nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "ordem": 2,
+   "formato": "carrossel",
+   "linkedin": true,
+   "teste": false,
+   "modulo": "Estoque",
+   "fundo": "cloud",
+   "titulo": "Meu fornecedor vai dar férias coletivas. Meu estoque aguenta?",
+   "angulo": "educativo",
+   "brief": {
+    "angulo": "educativo",
+    "tema": "Estoque: fornecedor que para em janeiro (férias coletivas, inventário) — venda por dia × dias até a próxima entrega − estoque de hoje = quanto pedir antes de ele fechar; exemplo 4/dia × 20 dias = 80, tenho 40, peço 40 (o estoque acaba no 10º dia)",
+    "cliente_ideal": "Dono de loja, distribuidora ou pequena indústria que repõe com poucos fornecedores e descobre em janeiro, com o pedido já feito, que a entrega só volta no fim do mês",
+    "objetivo": "salvamento",
+    "cta": "Comente FORNECEDOR que eu te mando a planilha do estoque até a volta do fornecedor.",
+    "teste_do_envio": "Mandaria para quem faz as compras e para o gerente da loja, para fazerem a conta dos 20 produtos antes de segunda"
+   },
+   "material": {
+    "nome": "Planilha do estoque até a volta do fornecedor (xlsx: uma linha por produto com venda por dia, estoque, data da volta e prazo de entrega; calcula dias até a entrega, quanto preciso, quanto pedir, quantos dias o estoque aguenta, data em que acaba e situação)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-estoque-ate-a-volta-do-fornecedor.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "4 por dia × 20 dias = 80 peças; tenho 40; peço 40; acaba no 10º dia",
+     "fonte": "exemplo (conta)",
+     "frase": "valores de exemplo, marcados em todos os slides ('Valores de exemplo'); contas conferidas em código (assert) e na planilha (LibreOffice)",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/capa.png",
+   "previa_asset": "d7b589cbdb1eb256c5256f802db35d16",
+   "midias_asset": [
+    "d7b589cbdb1eb256c5256f802db35d16",
+    "392ba07482930789e478d87c0716e11c",
+    "1fb81b73076bd84de4035a7bd2e165bb",
+    "8776e18c1ab0564496189dded0a29e30",
+    "630a70174f5ae148a83d472145647e4a"
+   ],
+   "posters_asset": [
+    null,
+    "0acb76230732c5b231c5e4ae2cf75436",
+    "c52cf75930091efa4296226961388a3a",
+    null,
+    null
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/capa.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/ig_s2.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/ig_s3.mp4",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/s4.png",
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/s5.png"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/facebook.mp4",
+    "linkedin": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p2/linkedin.mp4"
+   },
+   "redes": {
+    "instagram": {
+     "horario": "12:15",
+     "legenda": "Meu fornecedor vai dar férias coletivas. Meu estoque aguenta?\n\nExemplo: vendo 4 peças por dia e o fornecedor só volta a entregar em 20 dias. Até a próxima entrega preciso de 4 × 20 = 80 peças. Tenho 40: o estoque acaba no 10º dia e a prateleira fica 10 dias vazia.\n\nA conta que eu faço antes de ele fechar: venda por dia × dias até a próxima entrega − estoque de hoje = quanto pedir antes. No exemplo, 80 − 40 = 40 peças. Dias até a entrega = dias fechado + prazo de entrega.\n\nNa prática, esta semana:\n1. Pergunto aos 5 principais fornecedores quando fecham e quando volta a entrega.\n2. Listo os 20 produtos que mais vendo, com a venda média por dia.\n3. Faço a conta de cada um.\n4. Faço o pedido antes de ele fechar, com o prazo de entrega confirmado.\n5. Marco a volta na agenda e confiro o estoque toda segunda.\n\nValores de exemplo.\n\nComente FORNECEDOR que eu te mando a planilha do estoque até a volta do fornecedor.",
+     "hashtags": [
+      "#estoque",
+      "#gestaodeestoque",
+      "#compras",
+      "#pequenasempresas",
+      "#varejo"
+     ],
+     "tipo": "post"
+    },
+    "facebook": {
+     "horario": "12:30",
+     "legenda": "Seu fornecedor vai parar em janeiro. O seu estoque aguenta até ele voltar?\n\nExemplo: vendo 4 peças por dia e o fornecedor só volta a entregar em 20 dias. Até a próxima entrega preciso de 4 × 20 = 80 peças. Tenho 40: o estoque acaba no 10º dia e a prateleira fica 10 dias vazia.\n\nA conta que eu faço antes de ele fechar: venda por dia × dias até a próxima entrega − estoque de hoje = quanto pedir antes. No exemplo, 80 − 40 = 40 peças. Dias até a entrega = dias fechado + prazo de entrega.\n\nNa prática: pergunte a data de volta aos 5 principais fornecedores e faça a conta dos produtos que mais vendem antes de eles fecharem.\n\nComente FORNECEDOR que eu te mando a planilha do estoque até a volta do fornecedor.",
+     "hashtags": [
+      "#estoque"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": {
+     "horario": "12:45",
+     "legenda": "Janeiro é mês de férias coletivas em muito fornecedor. O seu estoque aguenta até a próxima entrega?\n\nExemplo: vendo 4 peças por dia e o fornecedor só volta a entregar em 20 dias. Até a próxima entrega preciso de 4 × 20 = 80 peças. Tenho 40: o estoque acaba no 10º dia e a prateleira fica 10 dias vazia.\n\nA conta que eu faço antes de ele fechar: venda por dia × dias até a próxima entrega − estoque de hoje = quanto pedir antes. No exemplo, 80 − 40 = 40 peças. Dias até a entrega = dias fechado + prazo de entrega.\n\nO que eu faria esta semana:\n1. Pergunto aos 5 principais fornecedores quando fecham e quando volta a entrega.\n2. Listo os 20 produtos que mais vendo, com a venda média por dia.\n3. Faço a conta de cada um.\n4. Faço o pedido antes de ele fechar, com o prazo de entrega confirmado.\n5. Marco a volta na agenda e confiro o estoque toda segunda.\n\nValores de exemplo.\n\nComente FORNECEDOR que eu te mando a planilha do estoque até a volta do fornecedor.",
+     "hashtags": [
+      "#gestaodeestoque",
+      "#pequenasempresas",
+      "#gestao"
+     ]
+    }
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "capa.png pelo capa.py: pergunta em 1ª pessoa + barras (preciso 80 × tenho 40 peças, exemplo), sem número gigante; conferir_capa ok (brilho 219,4; desvio 64,2); legível no recorte 3:4",
+     "s2 (night, 5,4 s) e s3 (blue, 5,4 s) animados, conteúdo e som no quadro 0; conferir_capa ok; maior pausa 0,5 s e 0,4 s",
+     "Facebook 1080x1920: 1ª versão reprovada pelo reel.py ('FORNECEDOR' fora da área segura e depois pausa de 1,7 s); corrigido com a palavra em 124px e cenas 2 e 3 mais curtas; final 18,9 s, maior pausa 1,1 s; LinkedIn 1080x1350, 18,9 s, maior pausa 0,2 s; barras já cheias no quadro 0; conferir_capa ok (brilho 223,1 e 213,8); áudio ok",
+     "contas de exemplo conferidas em código (assert): 4 × 20 = 80; 80 − 40 = 40; 40 ÷ 4 = 10 dias; 'Valores de exemplo' em todos os slides com número",
+     "fundo cloud no 1º quadro; logo ≥ 48px",
+     "CTA FORNECEDOR com planilha em materiais/ (recalculada no LibreOffice: produto A pede 44, B ok, C pede 80)",
+     "folhas de contato abertas: nada cortado"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "ordem": 3,
+   "formato": "reel",
+   "linkedin": false,
+   "teste": false,
+   "modulo": "Pessoas",
+   "fundo": "night",
+   "titulo": "Contratei em 1º/12 com 45 dias de experiência. E agora?",
+   "angulo": "dor",
+   "brief": {
+    "angulo": "dor",
+    "tema": "Pessoas: contrato de experiência de quem entrou em dezembro — no máximo 90 dias (CLT, art. 445, parágrafo único) e uma só prorrogação (art. 451); exemplo: início em 1º/12 com 45 dias vence em 14/01, +45 dias vai até 28/02",
+    "cliente_ideal": "Dono de loja ou serviço que contratou para o fim de ano em experiência e não anotou quando vence cada prazo",
+    "objetivo": "lead (comentário PRAZO)",
+    "cta": "Comente PRAZO que eu te mando a planilha dos prazos de experiência.",
+    "teste_do_envio": "Mandaria para o contador ou para quem cuida da folha, para conferirem os vencimentos de janeiro"
+   },
+   "material": {
+    "nome": "Planilha dos prazos de experiência (xlsx: uma linha por pessoa com início, 1º prazo e prorrogação; calcula vencimentos, limite de 90 dias, dias que faltam e situação)",
+    "url": "https://eleandrogr.github.io/mentor-midias/materiais/planilha-prazos-de-experiencia.xlsx"
+   },
+   "fontes": [
+    {
+     "dado": "contrato de experiência de no máximo 90 dias; prorrogado mais de uma vez passa a valer sem prazo",
+     "fonte": "CLT (Decreto-Lei 5.452/1943), art. 445, parágrafo único, e art. 451 (Planalto)",
+     "frase": "art. 445, parágrafo único: \"O contrato de experiência não poderá exceder de 90 (noventa) dias.\" art. 451: \"O contrato de trabalho por prazo determinado que, tácita ou expressamente, for prorrogado mais de uma vez passará a vigorar sem determinação de prazo.\"",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+     "dado": "Início em 1º/12/2026, 45 + 45 dias: 1º prazo vence em 14/01/2027, limite em 28/02/2027",
+     "fonte": "exemplo (conta)",
+     "frase": "datas de exemplo, marcadas no vídeo ('exemplo'); contadas em dias corridos incluindo o dia do início, conferidas em código (assert) e na planilha (LibreOffice)",
+     "url": null
+    }
+   ],
+   "capa": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p3/poster_reel.jpg",
+   "previa_asset": "f30e52afdad0679350f800a5d5cd9ae6",
+   "midias_asset": [
+    "a3a293aa7fae8e66cc9a74d3370c499b"
+   ],
+   "posters_asset": [
+    "f30e52afdad0679350f800a5d5cd9ae6"
+   ],
+   "arquivos": {
+    "instagram": [
+     "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p3/reel.mp4"
+    ],
+    "facebook": "https://eleandrogr.github.io/mentor-midias/pautas/2027-01-03/v1/p3/reel.mp4",
+    "linkedin": null
+   },
+   "redes": {
+    "instagram": {
+     "horario": "18:30",
+     "legenda": "Contratei em 1º/12 com 45 dias de experiência. O que acontece em janeiro?\n\nO contrato de experiência não pode passar de 90 dias (CLT, art. 445, parágrafo único) e só pode ser prorrogado uma vez: na segunda prorrogação, passa a valer sem prazo (CLT, art. 451). No exemplo, o 1º prazo vence em 14/01 e o limite é 28/02.\n\nFonte: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm\n\nNa prática, esta semana:\n1. Anoto quando vence cada contrato.\n2. Decido antes se prorrogo, por escrito.\n3. Passou de 90 dias, vira contrato sem prazo.\n\nDatas de exemplo. Na dúvida, confirme com o contador.\n\nComente PRAZO que eu te mando a planilha dos prazos de experiência.",
+     "hashtags": [
+      "#contratodeexperiencia",
+      "#clt",
+      "#departamentopessoal",
+      "#pequenasempresas",
+      "#gestao"
+     ],
+     "tipo": "reel"
+    },
+    "facebook": {
+     "horario": "18:45",
+     "legenda": "Quem você contratou em dezembro em experiência: você sabe quando vence?\n\nNo máximo 90 dias e uma só prorrogação (CLT, arts. 445 e 451). Quem entrou em 1º/12 com 45 dias tem o 1º prazo vencendo em 14/01 (exemplo).\n\nFonte: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm\n\nComente PRAZO que eu te mando a planilha dos prazos de experiência.",
+     "hashtags": [
+      "#departamentopessoal"
+     ],
+     "tipo": "reel"
+    },
+    "linkedin": null
+   },
+   "conferencia": {
+    "ok": true,
+    "itens": [
+     "1080x1920, 12,6 s, 4 cenas; título e cartão do contrato ('Vence em ?') visíveis no quadro 0; conferir_capa ok (brilho 75,3; desvio 79,2)",
+     "reel.py: área segura ok, maior pausa 0,9 s, áudio com 12 efeitos",
+     "90 dias e prorrogação única conferidos na CLT no Planalto (art. 445, parágrafo único, e art. 451); fonte na cena 2 e link na legenda; 1º/12 e 45 + 45 dias marcados como exemplo; 1º/12 + 45 dias = 14/01 e limite 28/02 conferidos em código (assert) e na planilha (LibreOffice)",
+     "fundo night no 1º quadro; logo ≥ 48px",
+     "CTA PRAZO com a planilha dos prazos de experiência em materiais/",
+     "miniatura em 1,5 s conferida; folha de contato aberta: nada cortado"
+    ]
+   }
+  }
+ ],
+ "buffer": {}
+}

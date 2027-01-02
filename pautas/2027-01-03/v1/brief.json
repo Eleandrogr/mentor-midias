@@ -1,0 +1,37 @@
+{
+ "contexto": "Domingo, 3/1/2027. Último 1º quadro previsto: reel de 2/1 em night, então 3/1 abre em blue, cloud, night. 2/1: story Pessoas, carrossel Financeiro e reel Contratos; 3/1: story Contratos, carrossel Estoque e reel Pessoas. Sem teste (3/5 do CTA no quadro 0 em 2/1).",
+ "teste": null,
+ "p1": {
+  "formato": "story",
+  "fundo": "blue",
+  "modulo": "Contratos",
+  "angulo": "pergunta do dia / mini-dica",
+  "tema": "Contratos: ler a apólice do seguro da loja no começo do ano — fim da vigência, valor segurado comparado com o estoque e os equipamentos de hoje, franquia e exclusões",
+  "cliente_ideal": "Dono de loja, oficina ou clínica que contratou o seguro há anos, renova sem ler e não sabe se o valor segurado ainda cobre o estoque e os equipamentos",
+  "objetivo": "lead (resposta SEGURO)",
+  "cta": "Responda este story com SEGURO e eu te mando o checklist da apólice",
+  "teste_do_envio": "Mandaria para o sócio ou para o corretor, para revisarem a apólice juntos na segunda"
+ },
+ "p2": {
+  "formato": "carrossel",
+  "fundo": "cloud",
+  "modulo": "Estoque",
+  "angulo": "educativo",
+  "tema": "Estoque: fornecedor que para em janeiro (férias coletivas, inventário) — venda por dia × dias até a próxima entrega − estoque de hoje = quanto pedir antes de ele fechar; exemplo 4/dia × 20 dias = 80, tenho 40, peço 40 (o estoque acaba no 10º dia)",
+  "cliente_ideal": "Dono de loja, distribuidora ou pequena indústria que repõe com poucos fornecedores e descobre em janeiro, com o pedido já feito, que a entrega só volta no fim do mês",
+  "objetivo": "salvamento",
+  "cta": "Comente FORNECEDOR que eu te mando a planilha do estoque até a volta do fornecedor.",
+  "teste_do_envio": "Mandaria para quem faz as compras e para o gerente da loja, para fazerem a conta dos 20 produtos antes de segunda"
+ },
+ "p3": {
+  "formato": "reel",
+  "fundo": "night",
+  "modulo": "Pessoas",
+  "angulo": "dor",
+  "tema": "Pessoas: contrato de experiência de quem entrou em dezembro — no máximo 90 dias (CLT, art. 445, parágrafo único) e uma só prorrogação (art. 451); exemplo: início em 1º/12 com 45 dias vence em 14/01, +45 dias vai até 28/02",
+  "cliente_ideal": "Dono de loja ou serviço que contratou para o fim de ano em experiência e não anotou quando vence cada prazo",
+  "objetivo": "lead (comentário PRAZO)",
+  "cta": "Comente PRAZO que eu te mando a planilha dos prazos de experiência.",
+  "teste_do_envio": "Mandaria para o contador ou para quem cuida da folha, para conferirem os vencimentos de janeiro"
+ }
+}
